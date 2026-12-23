@@ -15,6 +15,9 @@
     pitch = clamp(nextPitch, -7, 7);
     stage.style.setProperty('--tour-yaw', yaw.toFixed(2) + 'deg');
     stage.style.setProperty('--tour-pitch', pitch.toFixed(2) + 'deg');
+    // Preserve the whole facade at rest; zoom in slightly only while tilting.
+    var angle = Math.max(Math.abs(yaw) / 11, Math.abs(pitch) / 7);
+    stage.style.setProperty('--tour-zoom', (1 + angle * 0.075).toFixed(3));
     stage.style.setProperty('--tour-pan-x', (-yaw * 0.7).toFixed(2) + 'px');
     stage.style.setProperty('--tour-pan-y', (pitch * 0.7).toFixed(2) + 'px');
     stage.style.setProperty('--tour-spot-x', clamp(spotX === undefined ? 50 : spotX, 0, 100) + '%');
