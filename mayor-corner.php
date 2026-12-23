@@ -38,7 +38,7 @@ function mcInitials($name) {
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 
   <link rel="stylesheet" href="city-portal.css?v=20261120-9" />
-  <link rel="stylesheet" href="portal-theme.css?v=20261223-2">
+  <link rel="stylesheet" href="portal-theme.css?v=20261223-3">
 </head>
 <body class="mc-page">
 
@@ -184,35 +184,35 @@ function mcInitials($name) {
                 </div>
             </div>
 
-            <div class="formal-section">
+            <section class="formal-section mc-governance-section" aria-labelledby="mcPillarsHeading">
                 <div class="formal-heading">
-                    <div class="formal-heading-text">The <span class="hl">Three Pillars</span> of Governance</div>
+                    <h2 id="mcPillarsHeading" class="formal-heading-text">The <span class="hl">Three Pillars</span> of Governance</h2>
                     <div class="formal-heading-line"></div>
                 </div>
                 <div class="epa-grid">
-                    <div class="epa-card epa-e">
-                        <div class="epa-letter-box">E</div>
+                    <article class="epa-card epa-e">
+                        <div class="epa-letter-box" aria-hidden="true">E</div>
                         <div class="epa-body">
                             <h3><span class="mc-epa-initial">E</span>mpowered by Faith</h3>
                             <p>Every action and decision is anchored on a strong and unwavering faith in God. This serves as the source of strength, guidance, and purpose in all government undertakings. Public service is regarded as a sacred duty, where integrity, moral values, and respect for all creation are always upheld. Faith stands as the firm foundation in facing challenges and ensuring that all endeavors are carried out for the common good and for the greater glory of God.</p>
                         </div>
-                    </div>
-                    <div class="epa-card epa-p">
-                        <div class="epa-letter-box">P</div>
+                    </article>
+                    <article class="epa-card epa-p">
+                        <div class="epa-letter-box" aria-hidden="true">P</div>
                         <div class="epa-body">
                             <h3><span class="mc-epa-initial">P</span>eople-Centered Governance</h3>
                             <p>The utmost priority is the welfare and well-being of every constituent. All programs, projects, and services are designed and implemented based on the genuine needs and aspirations of the people. Every individual&mdash;regardless of status or standing in society&mdash;is accorded equal opportunity, respect, and attention. The administration constantly listens to the voice of the public and strives to address their concerns, necessities, and dreams. The progress of the city is measured by the tangible improvement in the quality of life of each and every resident.</p>
                         </div>
-                    </div>
-                    <div class="epa-card epa-a">
-                        <div class="epa-letter-box">A</div>
+                    </article>
+                    <article class="epa-card epa-a">
+                        <div class="epa-letter-box" aria-hidden="true">A</div>
                         <div class="epa-body">
                             <h3><span class="mc-epa-initial">A</span>ccountable Governance</h3>
                             <p>Leadership is exercised with transparency, honesty, and full responsibility for all actions and decisions. Public resources are utilized wisely, efficiently, and solely for purposes that benefit the greater majority. All processes are clear and accessible, allowing the people to monitor and inquire about government transactions at any time. Officials and public servants are always ready to explain their actions and answer inquiries, while errors are promptly corrected to prevent recurrence. The trust given by the people is deeply valued and continuously nurtured through consistent truthfulness, accuracy, and uprightness in all official dealings.</p>
                         </div>
-                    </div>
+                    </article>
                 </div>
-            </div>
+            </section>
 
             <div class="formal-quote">
                 <div class="formal-quote-text">Governance Brand: &ldquo;Serbisyong Totoo. EPAdayon.&rdquo;</div>
@@ -228,39 +228,39 @@ function mcInitials($name) {
                 <p>The administration's development agenda focuses on five connected sectors: social development, economic opportunities, environmental protection, infrastructure, and accountable governance. These are stated priorities, not announcements of newly approved projects or funding.</p>
             </div>
 
-            <div class="formal-section">
+            <section class="formal-section mc-sectors-section" aria-labelledby="mcSectorsHeading">
                 <div class="formal-heading">
-                    <div class="formal-heading-text">5 Integrated <span class="hl">Development Sectors</span></div>
+                    <h2 id="mcSectorsHeading" class="formal-heading-text">5 Integrated <span class="hl">Development Sectors</span></h2>
                     <div class="formal-heading-line"></div>
                 </div>
                 <div class="sectors-grid">
-                    <div class="sector-card">
-                        <div class="sector-icon si-social"><i class="fas fa-heart"></i></div>
-                        <h4>Social Development</h4>
+                    <article class="sector-card">
+                        <div class="sector-icon si-social" aria-hidden="true"><i class="fas fa-heart"></i></div>
+                        <h3>Social Development</h3>
                         <p>Strengthening health, education, social welfare, and cultural development while promoting discipline, inclusivity, and empowered communities.</p>
-                    </div>
-                    <div class="sector-card">
-                        <div class="sector-icon si-economic"><i class="fas fa-coins"></i></div>
-                        <h4>Economic Development</h4>
+                    </article>
+                    <article class="sector-card">
+                        <div class="sector-icon si-economic" aria-hidden="true"><i class="fas fa-coins"></i></div>
+                        <h3>Economic Development</h3>
                         <p>Advancing inclusive growth through agriculture, MSMEs, and tourism, while fostering productivity, innovation, and sustainable livelihoods.</p>
-                    </div>
-                    <div class="sector-card">
-                        <div class="sector-icon si-environment"><i class="fas fa-leaf"></i></div>
-                        <h4>Environmental Sustainability</h4>
+                    </article>
+                    <article class="sector-card">
+                        <div class="sector-icon si-environment" aria-hidden="true"><i class="fas fa-leaf"></i></div>
+                        <h3>Environmental Sustainability</h3>
                         <p>Promoting climate resilience, environmental protection, and responsible resource management through community participation and shared stewardship.</p>
-                    </div>
-                    <div class="sector-card">
-                        <div class="sector-icon si-infrastructure"><i class="fas fa-road"></i></div>
-                        <h4>Infrastructure & Urban Development</h4>
+                    </article>
+                    <article class="sector-card">
+                        <div class="sector-icon si-infrastructure" aria-hidden="true"><i class="fas fa-road"></i></div>
+                        <h3>Infrastructure & Urban Development</h3>
                         <p>Delivering safe, resilient, inclusive, and future-ready infrastructure and public service systems that support long-term urban growth.</p>
-                    </div>
-                    <div class="sector-card">
-                        <div class="sector-icon si-institutional"><i class="fas fa-landmark"></i></div>
-                        <h4>Institutional Strengthening & Governance</h4>
+                    </article>
+                    <article class="sector-card">
+                        <div class="sector-icon si-institutional" aria-hidden="true"><i class="fas fa-landmark"></i></div>
+                        <h3>Institutional Strengthening & Governance</h3>
                         <p>Enhancing transparency, efficiency, digital governance, and citizen engagement to build trust and improve public service delivery.</p>
-                    </div>
+                    </article>
                 </div>
-            </div>
+            </section>
 
             <div class="formal-section">
                 <div class="formal-heading">
