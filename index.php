@@ -54,7 +54,7 @@ if (is_array($officialsData)) {
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
 
 <link rel="stylesheet" href="city-portal.css?v=20261119-17" />
-  <link rel="stylesheet" href="civic-redesign.css?v=20261223-7" />
+  <link rel="stylesheet" href="civic-redesign.css?v=20261223-8" />
 </head>
 
 <body class="portal-home-page civic-v2">
@@ -96,7 +96,7 @@ if (is_array($officialsData)) {
       <div class="civic-hero-inner">
         <div class="civic-hero-copy">
           <p class="civic-welcome">Maayong Adlaw, Koronadaleño</p>
-          <h1 id="gatewayHeading">Explore, Transact and Connect with Koronadal</h1>
+          <h1 id="gatewayHeading"><span class="civic-title-line">Explore, Transact and Connect with</span> <span class="civic-title-city">Koronadal</span></h1>
           <div class="civic-search" role="search">
             <input id="serviceSearch" type="search" aria-label="Search city services" placeholder="Search city services..." autocomplete="off">
             <button id="clearSearch" type="button" aria-label="Clear search"><i class="fas fa-xmark" aria-hidden="true"></i></button>
@@ -105,7 +105,7 @@ if (is_array($officialsData)) {
         </div>
         <div class="civic-hero-art civic-hall-tour">
           <a class="civic-tour-preview" href="city-hall-tour.html">
-            <img src="city-hall-tour-preview.jpg" alt="Blender-rendered conceptual Koronadal City Hall public lobby" width="960" height="540" decoding="async">
+            <img src="city-hall-tour-preview.jpg?v=2" alt="Blender recreation of the public City Hall lobby inspired by the supplied photographs" width="960" height="540" decoding="async">
             <span class="civic-tour-overlay">
               <span class="civic-tour-copy"><strong>Explore 3D City Hall</strong><small>Walk through the virtual public lobby</small></span>
               <span class="civic-tour-action" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
@@ -138,10 +138,6 @@ if (is_array($officialsData)) {
                 aria-hidden="true"></i></span>
             <span class="civic-shortcut-label">Jobs</span><span class="civic-shortcut-description">Find employment opportunities</span><?php if (cityServiceUnavailable('job-portal', $serviceStatus)): ?><small>Unavailable</small><?php endif; ?>
           </a>
-          <a class="civic-shortcut" href="emergency-contacts">
-            <span class="civic-shortcut-icon"><i class="fas fa-phone-volume" aria-hidden="true"></i></span>
-            <span class="civic-shortcut-label">Emergency</span><span class="civic-shortcut-description">Find emergency contact numbers</span>
-          </a>
           <a class="civic-shortcut" href="https://koronadal.gov.ph/27-barangay/" target="_blank" rel="noopener noreferrer">
             <span class="civic-shortcut-icon"><i class="fas fa-map-location-dot" aria-hidden="true"></i></span>
             <span class="civic-shortcut-label">Barangays</span><span class="civic-shortcut-description">View the official barangay directory</span>
@@ -151,6 +147,10 @@ if (is_array($officialsData)) {
             <span class="civic-shortcut-icon"><i class="fas fa-motorcycle"
                 aria-hidden="true"></i></span>
             <span class="civic-shortcut-label">Transport</span><span class="civic-shortcut-description">Verify MTOP and transport permits</span><?php if (cityServiceUnavailable('mtop-verification', $serviceStatus)): ?><small>Unavailable</small><?php endif; ?>
+          </a>
+          <a class="civic-shortcut" href="emergency-contacts">
+            <span class="civic-shortcut-icon"><i class="fas fa-phone-volume" aria-hidden="true"></i></span>
+            <span class="civic-shortcut-label">Emergency</span><span class="civic-shortcut-description">Find emergency contact numbers</span>
           </a>
         </nav>
     </section>

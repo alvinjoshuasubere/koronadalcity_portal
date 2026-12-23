@@ -7,7 +7,7 @@
 <title>Virtual City Hall | Koronadal Digital Gateway</title>
 <link rel="icon" href="Logo.png">
 <link rel="stylesheet" href="city-hall-tour.css?v=1">
-<script defer src="city-hall-interior-data.js?v=1"></script>
+<script defer src="city-hall-interior-data.js?v=2"></script>
 <script defer src="city-hall-tour.js?v=1"></script>
 </head>
 <body>
@@ -17,14 +17,14 @@
 </header>
 <main class="tour-main">
   <div class="tour-heading">
-    <div><h1>Explore City Hall</h1><p>A conceptual public lobby created in Blender. This is not the actual building's floor plan.</p></div>
+    <div><h1>Explore City Hall</h1><p>A photo-inspired reconstruction of Koronadal City Hall’s public lobby. The layout is illustrative, not a surveyed floor plan.</p></div>
   </div>
   <section class="tour-stage" id="tourStage" aria-label="Interactive virtual city hall">
     <canvas id="tourCanvas" tabindex="0" aria-label="First-person virtual lobby. Use W A S D or on-screen controls to move, and drag to look around."></canvas>
     <button id="fullscreen" type="button" class="tour-button" hidden>Fullscreen</button>
     <div class="tour-location" id="tourLocation" hidden><span class="location-dot"></span><span id="zoneName">Public lobby</span></div>
     <div class="tour-reticle" aria-hidden="true"></div>
-    <div id="tourLoading" class="tour-overlay"><div><h2>Loading virtual lobby</h2><p>Preparing the Blender model...</p><a id="tourFallback" href="city-hall-tour-preview.jpg" hidden>View lobby preview</a></div></div>
+    <div id="tourLoading" class="tour-overlay"><div><h2>Loading virtual lobby</h2><p>Preparing the Blender model...</p><a id="tourFallback" href="city-hall-tour-preview.jpg?v=2" hidden>View lobby preview</a></div></div>
     <div class="tour-hud" id="tourControls" hidden>
       <div class="move-pad" aria-label="Movement controls">
         <button class="move-up" type="button" data-move="forward" aria-label="Move forward">↑</button>
