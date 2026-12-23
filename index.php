@@ -106,22 +106,15 @@ if (is_array($officialsData)) {
         </div>
         <div class="civic-hero-art civic-hall-tour">
           <article class="civic-tour-preview" aria-labelledby="cityHallTourTitle">
-            <div class="civic-tour-photo" data-tour-preview>
+            <div class="civic-tour-photo">
               <div class="civic-tour-viewport" id="cityHallPreviewView">
-                <img src="city-hall-tour-preview.jpg" alt="Rendered preview of the virtual City Hall public lobby" decoding="async">
+                <img src="koronadal_city.png" alt="Exterior of Koronadal City Hall" decoding="async">
                 <span class="civic-tour-light" aria-hidden="true"></span>
               </div>
-              <div class="civic-tour-controls" hidden>
-                <span class="civic-tour-hint"><i class="fas fa-hand-pointer" aria-hidden="true"></i> Drag to tilt</span>
-                <div class="civic-tour-control-buttons" role="group" aria-label="City Hall preview controls">
-                  <button type="button" data-tour-action="left" aria-label="Tilt preview left" aria-controls="cityHallPreviewView"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
-                  <button type="button" data-tour-action="reset" aria-label="Reset preview angle" aria-controls="cityHallPreviewView"><i class="fas fa-rotate-left" aria-hidden="true"></i></button>
-                  <button type="button" data-tour-action="right" aria-label="Tilt preview right" aria-controls="cityHallPreviewView"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
-                </div>
-              </div>
+              
             </div>
             <a class="civic-tour-overlay" href="city-hall-tour">
-              <span class="civic-tour-copy"><strong id="cityHallTourTitle">Explore 3D City Hall</strong><small>Open the full virtual lobby tour</small></span>
+              <span class="civic-tour-copy"><strong id="cityHallTourTitle">Explore 3D City Hall</strong><small>Explore the virtual City Hall tour</small></span>
               <span class="civic-tour-action" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
             </a>
           </article>
@@ -614,7 +607,6 @@ if (is_array($officialsData)) {
     })();
   </script>
 
-  <script defer src="city-hall-preview.js?v=3"></script>
   <script defer src="portal-chat.js?v=20261119-7"></script>
   <script>
     (function () {
