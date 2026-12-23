@@ -38,7 +38,7 @@ if (is_array($officialsData)) {
 
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
   <meta name="theme-color" content="#0b2c54" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -55,7 +55,7 @@ if (is_array($officialsData)) {
 
 
   <link rel="stylesheet" href="city-portal.css?v=20261119-17" />
-  <link rel="stylesheet" href="civic-redesign.css?v=20261223-2" />
+  <link rel="stylesheet" href="civic-redesign.css?v=20261223-3" />
 </head>
 
 <body class="portal-home-page civic-v2">
@@ -365,17 +365,22 @@ if (is_array($officialsData)) {
     <?php include __DIR__ . '/city-live-panel.php'; ?>
   </main>
   <?php include __DIR__ . '/shared-footer.php'; ?>
-  <nav class="bottom-nav" aria-label="Portal navigation"><a href="#home" class="active" aria-current="location"
-      aria-label="Home"><i class="fas fa-house"></i><span>Home</span></a><a href="city-officials"
-      aria-label="City leadership"><i class="fas fa-users"></i><span>Officials</span></a><a href="#services"
-      class="center" aria-label="Services"><svg class="kd-services-scan-icon" xmlns="http://www.w3.org/2000/svg"
-        width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1766b1" stroke-width="2.2"
-        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-        <path d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4" />
-        <path d="M7 12h10M9 9h6M9 15h6" />
-      </svg><span>Services</span></a><a href="https://koronadal.gov.ph/" target="_blank" rel="noopener noreferrer"
-      aria-label="City information"><i class="fas fa-city"></i><span>City</span></a><a href="emergency-contacts"
-      aria-label="Emergency contacts"><i class="fas fa-phone-volume"></i><span>Help</span></a>
+  <nav class="bottom-nav civic-app-nav" aria-label="Portal navigation">
+    <a href="#home" class="active civic-app-tab" aria-current="location" aria-label="Home">
+      <i class="fas fa-house" aria-hidden="true"></i><span>Home</span>
+    </a>
+    <a href="city-officials" class="civic-app-tab" aria-label="City leadership">
+      <i class="fas fa-users" aria-hidden="true"></i><span>Officials</span>
+    </a>
+    <a href="#services" class="civic-app-tab" aria-label="Services">
+      <i class="fas fa-grip" aria-hidden="true"></i><span>Services</span>
+    </a>
+    <a href="https://koronadal.gov.ph/" target="_blank" rel="noopener noreferrer" class="civic-app-tab" aria-label="City information">
+      <i class="fas fa-city" aria-hidden="true"></i><span>City</span>
+    </a>
+    <a href="emergency-contacts" class="civic-app-tab" aria-label="Emergency contacts">
+      <i class="fas fa-phone-volume" aria-hidden="true"></i><span>Help</span>
+    </a>
   </nav>
   <div class="kd-floating-controls" aria-label="Display and assistant controls">
     <!-- Resolution adjuster hidden from the interface; code retained for future use. -->
