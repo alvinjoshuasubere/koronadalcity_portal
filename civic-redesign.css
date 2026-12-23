@@ -438,3 +438,28 @@ html body.portal-home-page.civic-v2 .civic-hall-tour::after {display:none}
   html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab[href="emergency-contacts"].active>i {color:#fff!important;background:transparent!important}
 }
 @media(prefers-reduced-motion:reduce){.civic-v2 .civic-tour-preview {transition:none!important;transform:none!important}}
+
+/* Keep the official portal wordmark and both welcome lines white against navy.
+   The specificity also overrides the legacy shared-header stylesheet. */
+html body.portal-home-page.civic-v2 .portal-header .brand > span > strong,
+html body.portal-home-page.civic-v2 .portal-header .brand > span > small {
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  opacity:1!important;
+}
+html body.portal-home-page.civic-v2 .civic-hero .civic-welcome {
+  color:#fff!important;
+  font-weight:650;
+  font-size:clamp(17px,1.6vw,23px);
+}
+html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading {
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  font-size:clamp(32px,3.2vw,51px)!important;
+  line-height:1.16!important;
+  overflow-wrap:break-word;
+}
+@media(max-width:640px) {
+  html body.portal-home-page.civic-v2 .civic-hero .civic-welcome {font-size:16px;line-height:1.4;margin-bottom:9px}
+  html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading {font-size:clamp(25px,6.8vw,33px)!important;line-height:1.2!important}
+}

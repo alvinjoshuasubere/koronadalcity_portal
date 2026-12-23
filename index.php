@@ -54,7 +54,7 @@ if (is_array($officialsData)) {
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
 
 <link rel="stylesheet" href="city-portal.css?v=20261119-17" />
-  <link rel="stylesheet" href="civic-redesign.css?v=20261223-6" />
+  <link rel="stylesheet" href="civic-redesign.css?v=20261223-7" />
 </head>
 
 <body class="portal-home-page civic-v2">
@@ -95,9 +95,8 @@ if (is_array($officialsData)) {
     <section class="civic-hero" aria-labelledby="gatewayHeading">
       <div class="civic-hero-inner">
         <div class="civic-hero-copy">
-          <p class="civic-welcome civic-desktop-text">Welcome to</p>
-          <h1 id="gatewayHeading"><span class="civic-desktop-text">Koronadal Digital Gateway</span><span class="civic-mobile-text">Maayong Adlaw, Koronadaleño!</span></h1>
-          <p class="civic-lead"><span class="civic-desktop-text">Access your city government services online, anytime and anywhere.</span><span class="civic-mobile-text">How can we help you today?</span></p>
+          <p class="civic-welcome">Maayong Adlaw, Koronadaleño</p>
+          <h1 id="gatewayHeading">Explore, Transact and Connect with Koronadal</h1>
           <div class="civic-search" role="search">
             <input id="serviceSearch" type="search" aria-label="Search city services" placeholder="Search city services..." autocomplete="off">
             <button id="clearSearch" type="button" aria-label="Clear search"><i class="fas fa-xmark" aria-hidden="true"></i></button>
