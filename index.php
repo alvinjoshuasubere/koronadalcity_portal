@@ -56,6 +56,7 @@ if (is_array($officialsData)) {
 
   <link rel="stylesheet" href="city-portal.css?v=20261119-17" />
   <link rel="stylesheet" href="home-showcase.css?v=20261120-12" />
+  <link rel="stylesheet" href="civic-redesign.css?v=20261223-1" />
 </head>
 
 <body class="portal-home-page">
@@ -94,6 +95,7 @@ if (is_array($officialsData)) {
   </header>
   <main class="portal-shell" id="home">
     <section class="home-hero kd-showcase-hero" aria-labelledby="gatewayHeading">
+      <div class="civic-hero-feature">
       <div class="hero-content kd-showcase-content">
         <div class="kd-showcase-intro">
           <span class="kd-hero-eyebrow"><i class="fas fa-circle-check" aria-hidden="true"></i> CITY GOVERNMENT OF
@@ -156,6 +158,38 @@ if (is_array($officialsData)) {
               aria-hidden="true"></i></a>
         </article>
       </div>
+      </div>
+    </section>
+    <section class="civic-quick-panel" aria-labelledby="civicQuickHeading">
+      <div class="civic-section-top">
+        <div><span class="civic-section-overline">YOUR CITY, ONLINE</span><h2 id="civicQuickHeading">Quick Access to City Services</h2><p>Start with the service you need. Access your city from any device.</p></div>
+        <a class="civic-all-link" href="#services">View all services <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+      <div id="civicQuickMount"></div>
+    </section>
+    <section class="civic-news-layout" aria-label="City information and updates">
+      <article class="civic-news-card">
+        <div class="civic-news-banner">
+          <div><small>CITY GOVERNMENT OF KORONADAL</small><h2>Stay connected to your city.</h2><p>Explore city leadership, local programs, and public service information.</p><a href="mayor-corner">Visit Mayor's Corner <i class="fas fa-arrow-right" aria-hidden="true"></i></a></div>
+          <img src="header-koronadal.png" alt="City of Koronadal civic banner" loading="lazy">
+        </div>
+        <div class="civic-news-inner"><div class="civic-section-top"><div><span class="civic-section-overline">CITY INFORMATION</span><h2>Explore Koronadal</h2></div></div>
+          <div class="civic-link-list">
+            <a href="city-officials"><i class="fas fa-users" aria-hidden="true"></i><span>Meet Your City Officials</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+            <a href="#city-info"><i class="fas fa-map-location-dot" aria-hidden="true"></i><span>City and Barangay Information</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </article>
+      <article class="civic-news-card"><div class="civic-news-inner">
+        <div class="civic-section-top"><div><span class="civic-section-overline">HOW CAN WE HELP?</span><h2>Citizen Resources</h2><p>Helpful links for your next transaction.</p></div></div>
+        <div class="civic-link-list">
+          <a href="#services"><i class="fas fa-file-circle-check" aria-hidden="true"></i><span>Online Applications and Services</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+          <a href="https://citizen.koronadalcityonlineservices.com/register" target="_blank" rel="noopener noreferrer"><i class="fas fa-id-card" aria-hidden="true"></i><span>Citizen Registration</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+          <a href="emergency-contacts"><i class="fas fa-phone-volume" aria-hidden="true"></i><span>Emergency Hotlines</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+          <a href="#live-city-data"><i class="fas fa-cloud-sun" aria-hidden="true"></i><span>Weather and Barangay Map</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+          <a href="https://koronadal.gov.ph/" target="_blank" rel="noopener noreferrer"><i class="fas fa-landmark" aria-hidden="true"></i><span>City Government Website</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+        </div>
+      </div></article>
     </section>
     <section class="portal-section services-section" id="services">
       <div class="services-title"><span class="kd-section-mark"></span>
@@ -438,6 +472,13 @@ if (is_array($officialsData)) {
       </section>
     </div>
   </div>
+  <script>
+    (function () {
+      var tiles = document.querySelector('.kd-showcase-tiles');
+      var mount = document.getElementById('civicQuickMount');
+      if (tiles && mount) mount.appendChild(tiles);
+    })();
+  </script>
   <script>
     (function () {
       var body = document.body;
