@@ -54,7 +54,7 @@ if (is_array($officialsData)) {
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
 
 <link rel="stylesheet" href="city-portal.css?v=20261119-17" />
-  <link rel="stylesheet" href="civic-redesign.css?v=20261223-14" />
+  <link rel="stylesheet" href="civic-redesign.css?v=20261223-15" />
   <link rel="stylesheet" href="portal-theme.css?v=20261223-8">
 </head>
 
@@ -108,7 +108,7 @@ if (is_array($officialsData)) {
           <article class="civic-tour-preview" aria-labelledby="cityHallTourTitle">
             <div class="civic-tour-photo" data-tour-preview>
               <div class="civic-tour-viewport" id="cityHallPreviewView">
-                <img src="koronadal_city.png" alt="Illustrated exterior of Koronadal City Hall" width="1674" height="940" decoding="async">
+                <img src="city-hall-sky.png" alt="Architectural rendering of the full Koronadal City Hall under a blue sky" width="1672" height="941" decoding="async">
                 <span class="civic-tour-light" aria-hidden="true"></span>
               </div>
               <div class="civic-tour-controls" hidden>
@@ -614,7 +614,7 @@ if (is_array($officialsData)) {
     })();
   </script>
 
-  <script defer src="city-hall-preview.js?v=1"></script>
+  <script defer src="city-hall-preview.js?v=2"></script>
   <script defer src="portal-chat.js?v=20261119-7"></script>
   <script>
     (function () {

@@ -410,8 +410,8 @@ html body.portal-home-page.civic-v2 .civic-hall-tour::after {display:none}
    loads only after clicking the tour link; no WebGL payload on the home page. */
 html body.portal-home-page.civic-v2 .civic-tour-photo {
   position:relative!important;display:block!important;box-sizing:border-box!important;
-  width:100%!important;aspect-ratio:1674/940;flex:0 0 auto!important;overflow:hidden!important;
-  background:#132f53 url('koronadal_city.png') center/contain no-repeat!important;
+  width:100%!important;aspect-ratio:1672/941;flex:0 0 auto!important;overflow:hidden!important;
+  background:#132f53 url('city-hall-sky.png') center/contain no-repeat!important;
   --tour-pitch:0deg;--tour-yaw:0deg;--tour-pan-x:0px;--tour-pan-y:0px;
   --tour-spot-x:50%;--tour-spot-y:50%;
 }
@@ -434,7 +434,7 @@ html body.portal-home-page.civic-v2 .civic-tour-photo.is-enhanced .civic-tour-vi
   outline:3px solid #d6e9ff!important;outline-offset:-4px!important;
 }
 html body.portal-home-page.civic-v2 .civic-tour-photo.is-enhanced .civic-tour-viewport>img {
-  transform:translate3d(var(--tour-pan-x),var(--tour-pan-y),0) perspective(1000px) rotateX(var(--tour-pitch)) rotateY(var(--tour-yaw)) scale(1.08);
+  transform:translate3d(var(--tour-pan-x),var(--tour-pan-y),0) perspective(1000px) rotateX(var(--tour-pitch)) rotateY(var(--tour-yaw)) scale(var(--tour-zoom,1));
   transform-origin:center;transition:transform .42s cubic-bezier(.2,.8,.2,1);will-change:transform;
 }
 html body.portal-home-page.civic-v2 .civic-tour-photo.is-tracking .civic-tour-viewport>img {
