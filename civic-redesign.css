@@ -406,26 +406,96 @@ html body.portal-home-page.civic-v2 .civic-hall-tour::after {display:none}
   border:1px solid #91b6df80;background:#132f53;text-decoration:none;
   box-shadow:0 12px 30px #0a1d3740;transition:transform .18s ease,border-color .18s ease;
 }
+/* Lightweight, image-based perspective preview. The full real-time lobby still
+   loads only after clicking the tour link; no WebGL payload on the home page. */
 html body.portal-home-page.civic-v2 .civic-tour-photo {
   position:relative!important;display:block!important;box-sizing:border-box!important;
   width:100%!important;aspect-ratio:1674/940;flex:0 0 auto!important;overflow:hidden!important;
   background:#132f53 url('koronadal_city.png') center/contain no-repeat!important;
+  --tour-pitch:0deg;--tour-yaw:0deg;--tour-pan-x:0px;--tour-pan-y:0px;
+  --tour-spot-x:50%;--tour-spot-y:50%;
 }
-html body.portal-home-page.civic-v2 .civic-tour-photo>img {
+html body.portal-home-page.civic-v2 .civic-tour-viewport {
+  position:absolute;inset:0;overflow:hidden;isolation:isolate;touch-action:pan-y;
+}
+html body.portal-home-page.civic-v2 .civic-tour-viewport>img {
   position:absolute!important;inset:0!important;display:block!important;
   width:100%!important;height:100%!important;max-width:none!important;
-  object-fit:contain!important;object-position:center!important;
+  object-fit:contain!important;object-position:center!important;pointer-events:none;
+  user-select:none;-webkit-user-drag:none;
+}
+html body.portal-home-page.civic-v2 .civic-tour-photo.is-enhanced {
+  background:#132f53!important;
+}
+html body.portal-home-page.civic-v2 .civic-tour-photo.is-enhanced .civic-tour-viewport {
+  cursor:grab;outline:none;
+}
+html body.portal-home-page.civic-v2 .civic-tour-photo.is-enhanced .civic-tour-viewport:focus-visible {
+  outline:3px solid #d6e9ff!important;outline-offset:-4px!important;
+}
+html body.portal-home-page.civic-v2 .civic-tour-photo.is-enhanced .civic-tour-viewport>img {
+  transform:translate3d(var(--tour-pan-x),var(--tour-pan-y),0) perspective(1000px) rotateX(var(--tour-pitch)) rotateY(var(--tour-yaw)) scale(1.08);
+  transform-origin:center;transition:transform .42s cubic-bezier(.2,.8,.2,1);will-change:transform;
+}
+html body.portal-home-page.civic-v2 .civic-tour-photo.is-tracking .civic-tour-viewport>img {
+  transition:transform .10s ease-out;
+}
+html body.portal-home-page.civic-v2 .civic-tour-photo.is-dragging .civic-tour-viewport {
+  cursor:grabbing;
+}
+html body.portal-home-page.civic-v2 .civic-tour-photo.is-dragging .civic-tour-viewport>img {
+  transition:none;
+}
+.civic-v2 .civic-tour-light {
+  position:absolute;inset:0;pointer-events:none;z-index:1;opacity:0;
+  background:radial-gradient(circle at var(--tour-spot-x) var(--tour-spot-y),#e6f5ff40 0%,transparent 58%);
+  mix-blend-mode:screen;transition:opacity .25s ease;
+}
+.civic-v2 .civic-tour-photo:is(.is-tracking,.is-dragging) .civic-tour-light {opacity:.5}
+.civic-v2 .civic-tour-controls {
+  position:absolute;z-index:2;left:10px;right:10px;bottom:10px;
+  display:flex;align-items:center;justify-content:space-between;gap:8px;pointer-events:none;
+}
+.civic-v2 .civic-tour-controls[hidden]{display:none!important}
+.civic-v2 .civic-tour-hint {
+  display:flex;align-items:center;gap:6px;padding:9px 10px;color:#fff;
+  background:#0d2345ed;border:1px solid #b3d0ed55;border-radius:10px;
+  font:650 clamp(10px,1vw,12px)/1.25 Sora,system-ui,sans-serif;white-space:nowrap;
+}
+.civic-v2 .civic-tour-control-buttons {
+  display:flex;align-items:center;gap:3px;padding:3px;border-radius:12px;
+  background:#0d2345ed;border:1px solid #b3d0ed65;pointer-events:auto;
+}
+html body.portal-home-page.civic-v2 .civic-tour-control-buttons>button {
+  display:grid!important;place-items:center!important;width:44px!important;height:44px!important;
+  min-width:44px!important;min-height:44px!important;padding:0!important;margin:0!important;
+  border:1px solid transparent!important;border-radius:8px!important;background:transparent!important;
+  color:#fff!important;font-size:15px!important;cursor:pointer;touch-action:manipulation;
+}
+html body.portal-home-page.civic-v2 .civic-tour-control-buttons>button:is(:hover,:focus-visible) {
+  background:#315b86!important;border-color:#b3d0ed80!important;
 }
 .civic-v2 .civic-tour-overlay {
   position:static;display:flex;align-items:center;justify-content:space-between;
   gap:12px;padding:15px 18px;background:linear-gradient(120deg,#0c2349,#254c78);
-  border-top:1px solid #91b6df55;
+  border-top:1px solid #91b6df55;text-decoration:none!important;color:#fff!important;
+}
+.civic-v2 .civic-tour-overlay:focus-visible {outline:3px solid #d6e9ff!important;outline-offset:-4px!important}
+@media(max-width:380px){
+  .civic-v2 .civic-tour-controls {left:6px;right:6px;bottom:6px;gap:4px}
+  .civic-v2 .civic-tour-hint {font-size:10px;padding:8px 6px}
+  .civic-v2 .civic-tour-control-buttons {gap:0;padding:2px}
+}
+@media(prefers-reduced-motion:reduce){
+  html body.portal-home-page.civic-v2 .civic-tour-photo.is-enhanced .civic-tour-viewport>img {transition:none!important}
+  .civic-v2 .civic-tour-light{transition:none!important;opacity:0!important}
 }
 .civic-v2 .civic-tour-copy {display:block;min-width:0}
 .civic-v2 .civic-tour-copy strong {display:block;color:#fff;font-size:clamp(16px,1.45vw,21px);line-height:1.25;font-weight:750}
 .civic-v2 .civic-tour-copy small {display:block;color:#e0edff;font-size:12px;line-height:1.35;margin-top:4px}
 .civic-v2 .civic-tour-action {display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;border-radius:10px;background:#fff;color:#122b50;font-size:16px}
-.civic-v2 .civic-tour-preview:hover {border-color:#a2c6ef;transform:translateY(-2px)}
+.civic-v2 .civic-tour-preview:hover {border-color:#a2c6ef}
+.civic-v2 .civic-tour-overlay:hover .civic-tour-action {background:#e2edfa;color:#122b50}
 @media(max-width:640px){
   html body.portal-home-page.civic-v2 .civic-hall-tour {
     position:relative;z-index:0;inset:auto;width:100%;height:auto;min-height:0;opacity:1;padding:0 var(--civic-gutter) 18px;background:none;
