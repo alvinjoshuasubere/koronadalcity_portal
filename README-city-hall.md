@@ -1,6 +1,6 @@
 # Virtual Koronadal City Hall
 
-This is an original **concept public lobby**, not a surveyed or verified floor plan of the actual building. The portal links to `city-hall-tour.html` and does not load its model until the visitor opens the tour.
+This is a **photo-inspired public lobby**, based on five reference views of Koronadal City Hall, including the cream and tan floor, feature wall, wood and greenery, ceiling lights, waiting seats and seasonal floral centerpiece. The scene contains no people, and it is not a surveyed or verified floor plan of the actual building. The portal links to `city-hall-tour.html` and does not load its model until the visitor opens the tour.
 
 ## Controls
 
@@ -18,4 +18,4 @@ To modify the tour, edit the .blend file in Blender, save it, and export its upd
 blender -b city-hall-interior.blend --python export-city-hall.py
 ```
 
-The exporter writes `city-hall-interior-data.js` next to the .blend file. Re-render the saved camera in Blender to refresh `city-hall-tour-preview.jpg`. Maintain the conceptual scene's collision tags and `tour_bounds`, `tour_spawn`, and `tour_zones` scene properties as needed. `build-city-hall.py` can regenerate the original lobby from scratch (not required for editing the model). Serve the root files through the portal's existing web server.
+The exporter writes `city-hall-interior-data.js` next to the .blend file. Re-render the saved camera in Blender to refresh `city-hall-tour-preview.jpg`. Maintain the conceptual scene's collision tags and `tour_bounds`, `tour_spawn`, and `tour_zones` scene properties as needed. `build-city-hall.py` can regenerate the photo-inspired lobby from scratch using the existing `Logo.png` asset (not required for editing the model). Serve the root files through the portal's existing web server.

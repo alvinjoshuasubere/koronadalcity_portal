@@ -117,8 +117,8 @@ html body.civic-v2 .civic-section-top h2 {font-size:clamp(23px,2vw,30px)!importa
 .civic-v2 .civic-shortcut:nth-child(2) {--tile-icon:#1b6774;--tile-background:#e7f2f4}
 .civic-v2 .civic-shortcut:nth-child(3) {--tile-icon:#244d84;--tile-background:#e9eff8}
 .civic-v2 .civic-shortcut[href="emergency-contacts"] {--tile-icon:#a3433c;--tile-background:#fbeeea}
-.civic-v2 .civic-shortcut:nth-child(5) {--tile-icon:#2a7162;--tile-background:#e8f3ef}
-.civic-v2 .civic-shortcut:nth-child(6) {--tile-icon:#315d8d;--tile-background:#eaf1f8}
+.civic-v2 .civic-shortcut:nth-child(4) {--tile-icon:#2a7162;--tile-background:#e8f3ef}
+.civic-v2 .civic-shortcut:nth-child(5) {--tile-icon:#315d8d;--tile-background:#eaf1f8}
 .civic-v2 .civic-shortcut-icon {
   display:grid;place-items:center;flex:0 0 62px;width:62px;height:62px;
   border-radius:17px;background:var(--tile-background);color:var(--tile-icon);font-size:30px;
@@ -462,4 +462,32 @@ html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading {
 @media(max-width:640px) {
   html body.portal-home-page.civic-v2 .civic-hero .civic-welcome {font-size:16px;line-height:1.4;margin-bottom:9px}
   html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading {font-size:clamp(25px,6.8vw,33px)!important;line-height:1.2!important}
+}
+
+/* City artwork header and emphasized Koronadal wordmark. */
+html body.portal-home-page.civic-v2 .portal-shell>.civic-hero {
+  background:linear-gradient(90deg,rgba(12,35,67,.98) 0%,rgba(17,46,82,.93) 40%,rgba(17,46,82,.72) 74%,rgba(14,37,65,.69) 100%),url('desktop.png') center 29%/cover no-repeat!important;
+}
+html body.portal-home-page.civic-v2 .portal-header {
+  background:linear-gradient(90deg,#122b50f5,#122b50eb 62%,#122b50cf),url('desktop.png') right 6%/cover no-repeat!important;
+}
+html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading .civic-title-line {display:block;font-size:clamp(25px,2.6vw,43px);line-height:1.22;letter-spacing:-.035em}
+html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading .civic-title-city {
+  display:block;width:max-content;max-width:100%;font-size:clamp(48px,5.5vw,88px);line-height:1.12;letter-spacing:-.058em;
+  color:#ffd274!important;-webkit-text-fill-color:#ffd274!important;font-weight:850;text-shadow:0 3px 16px rgba(0,0,0,.22);overflow-wrap:anywhere;
+}
+.civic-v2 .civic-tour-preview::before {
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(90deg,transparent 55%,#12375d55 100%),url('header-koronadal.png') right top/auto 68% no-repeat;
+  mask-image:linear-gradient(115deg,transparent 46%,#000 100%);
+  opacity:.34;mix-blend-mode:normal;
+}
+.civic-v2 .civic-tour-overlay {z-index:2}
+html body.portal-home-page.civic-v2 .civic-tour-preview {border-color:#a9c9ed66;box-shadow:0 12px 30px #0a1d3755}
+@media(max-width:640px){
+  html body.portal-home-page.civic-v2 .portal-shell>.civic-hero {
+    background:linear-gradient(90deg,#0d2645f7,#183b62da),url('desktop.png') right top/cover no-repeat!important;
+  }
+  html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading .civic-title-line {font-size:clamp(23px,6.1vw,31px);line-height:1.24}
+  html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading .civic-title-city {font-size:clamp(43px,11vw,63px)}
 }
