@@ -54,7 +54,7 @@ if (is_array($officialsData)) {
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
 
 <link rel="stylesheet" href="city-portal.css?v=20261119-17" />
-  <link rel="stylesheet" href="civic-redesign.css?v=20261223-10" />
+  <link rel="stylesheet" href="civic-redesign.css?v=20261223-11" />
   <link rel="stylesheet" href="portal-theme.css?v=20261223-7">
 </head>
 

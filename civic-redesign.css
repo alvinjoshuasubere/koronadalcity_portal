@@ -79,7 +79,7 @@ html body.civic-v2 .civic-hero h1 {
 .civic-v2 .civic-lead {font-size:clamp(14px,1.15vw,17px);line-height:1.6;color:#e5edf7;margin:12px 0 0;max-width:610px}
 .civic-v2 .civic-hero-art {
   min-width:0;min-height:100%;position:relative;
-  background:var(--civic-hero) url('koronadal_city.png') center/cover no-repeat;
+  background:var(--civic-hero) url('desktop.png') center/cover no-repeat;
 }
 .civic-v2 .civic-hero-art::after {
   content:"";position:absolute;inset:0;pointer-events:none;
@@ -472,16 +472,16 @@ html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading {
   html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading {font-size:clamp(25px,6.8vw,33px)!important;line-height:1.2!important}
 }
 
-/* Feature the real City Hall photo behind the welcome section. Darken the
-   copy side more strongly, leaving the building visible on the right. */
+/* Use the desktop city artwork for the welcome background. Keep the
+   separate City Hall photograph in the Explore 3D preview. */
 html body.portal-home-page.civic-v2 {
-  --kd-header-photo:url('koronadal_city.png');
+  --kd-header-photo:url('desktop.png');
 }
 html body.portal-home-page.civic-v2 .portal-shell>.civic-hero {
-  background:linear-gradient(90deg,#0c2345f2 0%,#102b4fe8 31%,#17365ac9 53%,#193b6585 77%,#122b5059 100%),url('koronadal_city.png') center 46%/cover no-repeat!important;
+  background:linear-gradient(90deg,#0c2345f2 0%,#102b4fe8 31%,#17365ac9 53%,#193b6585 77%,#122b5059 100%),url('desktop.png') center 46%/cover no-repeat!important;
 }
 html body.portal-home-page.civic-v2 .portal-header {
-  background:linear-gradient(90deg,#122b50ee,#122b50bd),url('koronadal_city.png') center 28%/cover no-repeat!important;
+  background:linear-gradient(90deg,#122b50ee,#122b50bd),url('desktop.png') center 28%/cover no-repeat!important;
 }
 html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading .civic-title-line {display:block;font-size:clamp(25px,2.6vw,43px);line-height:1.22;letter-spacing:-.035em}
 html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading .civic-title-city {
@@ -493,7 +493,7 @@ html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading .civic-title-cit
 html body.portal-home-page.civic-v2 .civic-tour-preview {border-color:#a9c9ed66;box-shadow:0 12px 30px #0a1d3755}
 @media(max-width:640px){
   html body.portal-home-page.civic-v2 .portal-shell>.civic-hero {
-    background:linear-gradient(155deg,#0d2645ec 0%,#122b50dc 48%,#16395b9c 100%),url('koronadal_city.png') 62% center/cover no-repeat!important;
+    background:linear-gradient(155deg,#0d2645ec 0%,#122b50dc 48%,#16395b9c 100%),url('desktop.png') 62% center/cover no-repeat!important;
   }
   html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading .civic-title-line {font-size:clamp(23px,6.1vw,31px);line-height:1.24}
   html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading .civic-title-city {font-size:clamp(43px,11vw,63px)}
