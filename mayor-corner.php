@@ -17,8 +17,11 @@ function mcInitials($name) {
     $name = preg_replace('/^(Hon\.\s*)/i', '', $name);
     $name = preg_replace('/["\']/', '', $name);
     $parts = preg_split('/\s+/', trim($name));
-    if (count($parts) >= 2) return mb_strtoupper(mb_substr($parts[0], 0, 1) . mb_substr(end($parts), 0, 1));
-    return mb_strtoupper(mb_substr($name, 0, 2));
+    $slice = static function ($value, $length) {
+        return function_exists('mb_substr') ? mb_substr($value, 0, $length, 'UTF-8') : substr($value, 0, $length);
+    };
+    $initials = count($parts) >= 2 ? $slice($parts[0], 1) . $slice(end($parts), 1) : $slice($name, 2);
+    return function_exists('mb_strtoupper') ? mb_strtoupper($initials, 'UTF-8') : strtoupper($initials);
 }
 ?>
 <!DOCTYPE html>
@@ -26,7 +29,7 @@ function mcInitials($name) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0d2e59">
+    <meta name="theme-color" content="#122b50">
     <title>Mayor's Corner — Koronadal City</title>
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,6 +38,7 @@ function mcInitials($name) {
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 
   <link rel="stylesheet" href="city-portal.css?v=20261120-9" />
+  <link rel="stylesheet" href="portal-theme.css?v=20261223-1">
 </head>
 <body class="mc-page">
 
@@ -60,11 +64,11 @@ function mcInitials($name) {
         <div class="hero-photo-wrap">
             <div class="hero-photo-ring">
                 <div class="hero-photo-inner">
-                    <?php if (!empty($mayorData['image'])): ?>
-                        <img src="Mayor.png" alt="<?= htmlspecialchars($mayorData['name'] ?? 'City Mayor', ENT_QUOTES, 'UTF-8') ?>" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-                        <div class="hero-photo-initials" style="display:none"><?= mcInitials($mayorData['name'] ?? 'M') ?></div>
+                    <?php if (is_file(__DIR__ . '/Mayor.png')): ?>
+                        <img src="Mayor.png" alt="<?= htmlspecialchars($mayorData['name'] ?? 'City Mayor', ENT_QUOTES, 'UTF-8') ?>" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <div class="hero-photo-initials" hidden><?= htmlspecialchars(mcInitials($mayorData['name'] ?? 'M'), ENT_QUOTES, 'UTF-8') ?></div>
                     <?php else: ?>
-                        <div class="hero-photo-initials"><?= mcInitials($mayorData['name'] ?? 'M') ?></div>
+                        <div class="hero-photo-initials"><?= htmlspecialchars(mcInitials($mayorData['name'] ?? 'M'), ENT_QUOTES, 'UTF-8') ?></div>
                     <?php endif; ?>
                 </div>
             </div>

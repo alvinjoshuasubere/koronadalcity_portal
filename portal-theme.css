@@ -1,0 +1,154 @@
+/* Shared portal header and Mayor's Corner colour theme.
+   Loaded after the legacy page styles so the navigation stays consistent. */
+:root {
+  --portal-header-navy:#122b50;
+  --portal-header-art:linear-gradient(90deg,#122b50f5,#122b50eb 62%,#122b50cf),url('desktop.png') right 6%/cover no-repeat;
+  --portal-header-ink:#fff;
+  --portal-header-muted:#e4edf9;
+  --portal-emergency:#8b1525;
+  --portal-emergency-hover:#a51d30;
+}
+html body.portal-home-page.civic-v2 .portal-header,
+html body.mc-page #nav.nav,
+html body.officials-page .cg-header,
+html body.emergency-page .navbar,
+html body .tour-header {
+  background:var(--portal-header-art)!important;
+  background-color:var(--portal-header-navy)!important;
+  color:var(--portal-header-ink)!important;
+  border:0!important;border-bottom:1px solid #ffffff24!important;
+  box-shadow:none!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+html body.portal-home-page.civic-v2 .portal-header::before,
+html body.mc-page #nav.nav::before,
+html body.officials-page .cg-header::before,
+html body.emergency-page .navbar::before {content:none!important}
+html body.mc-page #nav.nav {position:sticky!important;top:0!important;min-height:78px!important;padding:10px max(24px,calc((100% - 1600px)/2))!important;box-sizing:border-box!important}
+html body.officials-page .cg-header-in,
+html body.emergency-page .navbar-in {width:min(calc(100% - 80px),1600px)!important;max-width:1600px!important;margin-inline:auto!important;min-height:78px!important;padding:10px 0!important}
+html body.portal-home-page.civic-v2 .portal-header .brand strong,
+html body.mc-page #nav.nav .nav-brand-text strong,
+html body.officials-page .cg-header .cg-brand strong,
+html body.emergency-page .navbar .brand-text strong,
+html body .tour-header .tour-brand strong {color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important}
+html body.portal-home-page.civic-v2 .portal-header .brand small,
+html body.mc-page #nav.nav .nav-brand-text small,
+html body.officials-page .cg-header .cg-brand small,
+html body.emergency-page .navbar .brand-text small,
+html body .tour-header .tour-brand small {color:var(--portal-header-muted)!important;-webkit-text-fill-color:var(--portal-header-muted)!important;opacity:1!important}
+html body:is(.portal-home-page.civic-v2,.mc-page,.officials-page,.emergency-page) :is(.portal-header,#nav.nav,.cg-header,.navbar) :is(.desktop-nav,.mc-nav-links,.cg-nav,.emergency-nav-actions)>a {
+  color:#fff!important;background:transparent!important;border:1px solid transparent!important;
+  box-shadow:none!important;text-decoration:none!important;
+}
+html body:is(.portal-home-page.civic-v2,.mc-page,.officials-page,.emergency-page) :is(.portal-header,#nav.nav,.cg-header,.navbar) :is(.desktop-nav,.mc-nav-links,.cg-nav,.emergency-nav-actions)>a :is(i,span) {color:inherit!important}
+html body:is(.portal-home-page.civic-v2,.mc-page,.officials-page,.emergency-page) :is(.portal-header,#nav.nav,.cg-header,.navbar) :is(.desktop-nav,.mc-nav-links,.cg-nav,.emergency-nav-actions)>a:is(.active,[aria-current="page"],:hover,:focus-visible) {
+  background:#ffffff26!important;color:#fff!important;border-color:#ffffff38!important;box-shadow:none!important;
+}
+html body:is(.portal-home-page.civic-v2,.mc-page,.officials-page,.emergency-page) :is(.portal-header,#nav.nav,.cg-header,.navbar) :is(.desktop-nav,.mc-nav-links,.cg-nav,.emergency-nav-actions)>a.kd-nav-emergency {
+  background:var(--portal-emergency)!important;color:#fff!important;border-color:#ffffff27!important;
+}
+html body:is(.portal-home-page.civic-v2,.mc-page,.officials-page,.emergency-page) :is(.portal-header,#nav.nav,.cg-header,.navbar) :is(.desktop-nav,.mc-nav-links,.cg-nav,.emergency-nav-actions)>a.kd-nav-emergency:is(:hover,:focus-visible) {background:var(--portal-emergency-hover)!important;color:#fff!important}
+html body:is(.mc-page,.officials-page,.emergency-page) :is(#nav.nav,.cg-header,.navbar) .kd-page-select {
+  background:#ffffff1b!important;color:#fff!important;border-color:#ffffff47!important;min-width:0!important
+}
+html body:is(.mc-page,.officials-page,.emergency-page) :is(#nav.nav,.cg-header,.navbar) .kd-page-select>i,
+html body:is(.mc-page,.officials-page,.emergency-page) :is(#nav.nav,.cg-header,.navbar) .kd-page-select>select {color:#fff!important}
+html body:is(.mc-page,.officials-page,.emergency-page) .kd-page-select option{color:#122b50!important;background:#fff!important}
+html body .tour-header .back-link {background:#ffffff15!important;border-color:#ffffff42!important;color:#fff!important}
+html body .tour-header .back-link:hover {background:#ffffff26!important}
+@media(min-width:761px) and (max-width:1120px){
+  html body:is(.mc-page,.officials-page,.emergency-page) :is(#nav.nav,.cg-header,.navbar) :is(.mc-nav-links,.cg-nav,.emergency-nav-actions){display:none!important}
+  html body:is(.mc-page,.officials-page,.emergency-page) :is(#nav.nav,.cg-header,.navbar) .kd-page-select{display:inline-flex!important;margin-left:auto!important}
+}
+@media(min-width:1121px){
+  html body:is(.mc-page,.officials-page,.emergency-page) :is(#nav.nav,.cg-header,.navbar) .kd-page-select{display:none!important}
+}
+@media(max-width:760px) {
+  html body.mc-page #nav.nav {flex-wrap:wrap!important;gap:8px!important;min-height:0!important;padding:9px 14px!important}
+  html body.officials-page .cg-header-in,html body.emergency-page .navbar-in {width:calc(100% - 28px)!important;min-height:0!important;padding:9px 0!important;gap:8px!important;flex-wrap:wrap!important}
+  html body:is(.mc-page,.officials-page,.emergency-page) :is(#nav.nav,.cg-header,.navbar) :is(.nav-brand,.cg-brand,.brand) {flex:1 1 0!important;min-width:0!important;max-width:none!important}
+  html body:is(.mc-page,.officials-page,.emergency-page) :is(#nav.nav,.cg-header,.navbar) .kd-page-select {max-width:42%!important;min-width:0!important;padding-inline:7px!important}
+  html body:is(.mc-page,.officials-page,.emergency-page) :is(#nav.nav,.cg-header,.navbar) .kd-page-select>select {width:min(106px,26vw)!important;min-width:0!important;font-size:10px!important}
+  html body:is(.mc-page,.officials-page,.emergency-page) :is(#nav.nav,.cg-header,.navbar) :is(.mc-nav-links,.cg-nav,.emergency-nav-actions) {display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;width:100%!important;order:3!important;gap:5px!important}
+  html body:is(.mc-page,.officials-page,.emergency-page) :is(#nav.nav,.cg-header,.navbar) :is(.mc-nav-links,.cg-nav,.emergency-nav-actions)>a{min-height:49px!important}
+}
+
+/* Rose, ivory and deep burgundy are confined to Mayor's Corner content. */
+html body.mc-page{
+  --mc-rose:#ad356d;--mc-rose-deep:#7b244e;--mc-rose-ink:#55223e;
+  --mc-blush:#fff3f8;--mc-light:#fbe1ed;--mc-line:#efd0e0;
+  --mc-text:#48303d;--mc-blue:#ad356d;
+  background:#fff7fa!important;color:var(--mc-text)!important;
+}
+html body.mc-page .hero {
+  margin:0!important;min-height:0!important;position:relative!important;
+  padding:clamp(36px,5vw,66px) clamp(19px,4vw,62px)!important;
+  background:radial-gradient(ellipse at 88% 10%,#ecadcc19 0%,transparent 52%),linear-gradient(118deg,#79234d 0%,#92305f 57%,#a43b72 100%)!important;
+  color:#fff!important;border:0!important;border-bottom:1px solid #c35c90!important;
+  box-shadow:0 8px 25px #73274720!important;
+}
+html body.mc-page .hero::before,html body.mc-page .hero::after{content:none!important}
+html body.mc-page .hero-inner{max-width:1130px!important;display:flex!important;flex-direction:row!important;gap:clamp(24px,4.5vw,58px)!important;align-items:center!important;justify-content:center!important;text-align:left!important;min-width:0!important}
+html body.mc-page .hero-photo-wrap{display:flex!important;width:clamp(200px,24vw,258px)!important;flex:0 0 clamp(200px,24vw,258px)!important;justify-content:center!important}
+html body.mc-page .hero-photo-ring{width:100%!important;aspect-ratio:1!important;height:auto!important;flex:none!important;background:#fff6fa!important;border:5px solid #fce5f0!important;border-radius:24px!important;box-shadow:0 16px 30px #54133540!important}
+html body.mc-page .hero-photo-inner{width:100%!important;height:100%!important;border-radius:18px!important;background:#fff4f8!important;border:0!important;box-shadow:none!important}
+html body.mc-page .hero-photo-inner img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center bottom!important;background:#fff3f8!important}
+html body.mc-page .hero-photo-inner img[hidden],html body.mc-page .hero-photo-initials[hidden]{display:none!important}
+html body.mc-page .hero-photo-initials{color:var(--mc-rose-deep)!important;background:#fbe4ee!important}
+html body.mc-page .hero .hero-name,html body.mc-page .hero h1 {
+  font:800 clamp(28px,3.4vw,46px)/1.17 Sora,system-ui,sans-serif!important;letter-spacing:-.035em!important;
+  text-transform:none!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:none!important;
+}
+html body.mc-page .hero .hero-title{color:#fff3f7!important;font-weight:650!important;opacity:1!important}
+html body.mc-page .hero .hero-label{background:#fff0f6!important;color:var(--mc-rose-deep)!important;border:1px solid #ffe6f2!important;font-weight:750!important}
+html body.mc-page .hero .hero-label i{color:inherit!important}
+html body.mc-page .hero .hero-motto-line{border-color:#ffe5f1!important;color:#fff!important}
+html body.mc-page .hero .hero-motto-text{color:#fff!important}
+html body.mc-page .tabs-section{width:min(1130px,calc(100% - 40px))!important;max-width:1130px!important;margin:28px auto 52px!important;padding:0!important}
+html body.mc-page .tabs-section .tabs-nav{background:#fff!important;border:1px solid var(--mc-line)!important;box-shadow:0 6px 18px #7b244e0a!important}
+html body.mc-page .tabs-section .tab-btn{min-width:0!important;background:transparent!important;color:var(--mc-rose-deep)!important;border-color:transparent!important}
+html body.mc-page .tabs-section .tab-btn i{color:inherit!important}
+html body.mc-page .tabs-section .tab-btn:hover{background:var(--mc-light)!important;color:var(--mc-rose-deep)!important;border-color:var(--mc-line)!important}
+html body.mc-page .tabs-section .tab-btn:is(.active,[aria-selected="true"]){background:var(--mc-rose-deep)!important;color:#fff!important;border-color:var(--mc-rose-deep)!important}
+html body.mc-page .tabs-section .tab-btn:is(.active,[aria-selected="true"]) i {color:#fff!important}
+html body.mc-page .tab-panel[hidden]{display:none!important}
+html body.mc-page .tabs-section .mc-bio-intro{background:linear-gradient(135deg,#fce4ef,#fff9fc 78%)!important;border:1px solid var(--mc-line)!important;box-shadow:0 5px 18px #7b244e0c!important}
+html body.mc-page .tabs-section .mc-bio-eyebrow{color:var(--mc-rose-deep)!important}
+html body.mc-page .tabs-section .mc-bio-intro h2,html body.mc-page .tabs-section .formal-heading-text{color:var(--mc-rose-ink)!important}
+html body.mc-page .tabs-section .formal-heading-text .hl{color:var(--mc-rose)!important}
+html body.mc-page .tabs-section .formal-heading-line{background:linear-gradient(90deg,#c9568c,#f1cbdf)!important;border-color:var(--mc-line)!important}
+html body.mc-page .tabs-section :is(.formal-card,.formal-letter,.epa-card,.sector-card,.outcome-block){
+  background:#fff!important;color:var(--mc-text)!important;border:1px solid var(--mc-line)!important;
+  box-shadow:0 5px 19px #7b244e0b!important;
+}
+html body.mc-page .tabs-section :is(.formal-card,.formal-letter,.epa-card,.sector-card,.outcome-block):hover {border-color:#dc9fbf!important;box-shadow:0 8px 22px #7b244e12!important}
+html body.mc-page .tabs-section :is(.mc-bio-intro,.formal-card,.formal-letter,.epa-card,.sector-card,.outcome-block) p{color:var(--mc-text)!important}
+html body.mc-page .tabs-section :is(.formal-card,.formal-letter,.epa-card,.sector-card,.outcome-block) strong,
+html body.mc-page .tabs-section :is(.epa-body h3,.sector-card h4){color:var(--mc-rose-ink)!important}
+html body.mc-page .tabs-section .formal-quote{background:linear-gradient(120deg,#78254d,#a4376f)!important;color:#fff!important;border:1px solid #a83a74!important;box-shadow:0 5px 18px #78254d15!important}
+html body.mc-page .tabs-section .formal-quote-text{color:#fff!important}
+html body.mc-page .tabs-section .formal-quote-attr{color:#ffe7f2!important}
+html body.mc-page .tabs-section .epa-letter-box{background:var(--mc-rose-deep)!important;color:white!important;border-color:var(--mc-rose-deep)!important}
+html body.mc-page .tabs-section :is(.mc-epa-highlight,.mc-epa-initial){color:var(--mc-rose-deep)!important}
+html body.mc-page .tabs-section .mc-epa-highlight span,html body.mc-page .tabs-section .sector-icon{background:var(--mc-light)!important;border-color:var(--mc-line)!important;color:var(--mc-rose-deep)!important}
+html body.mc-page .tabs-section .sector-icon i{color:var(--mc-rose-deep)!important}
+html body.mc-page .tabs-section :is(.tab-btn,a,button):focus-visible{outline:3px solid #b54279!important;outline-offset:3px!important}
+html body.mc-page .kd-live-section .kd-live-intro h2{color:var(--mc-rose-ink)!important}
+html body.mc-page .kd-live-section .kd-live-intro p{color:var(--mc-text)!important}
+html body.mc-page .kd-live-section .kd-weather-card{border-color:var(--mc-line)!important;box-shadow:0 8px 24px #78254d0b!important}
+@media(max-width:760px){
+  html body.mc-page .hero{padding:30px 18px 34px!important}
+  html body.mc-page .hero-inner{flex-direction:column!important;text-align:center!important;gap:21px!important}
+  html body.mc-page .hero-photo-wrap{width:min(186px,56vw)!important;flex:0 0 auto!important}
+  html body.mc-page .hero-photo-ring{border-radius:21px!important}
+  html body.mc-page .hero .hero-name{font-size:clamp(25px,7vw,34px)!important}
+  html body.mc-page .hero .hero-motto-line{justify-content:center!important}
+  html body.mc-page .tabs-section{width:calc(100% - 24px)!important;margin:18px auto 35px!important}
+  html body.mc-page .tabs-section .tabs-nav{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:5px!important;padding:6px!important}
+  html body.mc-page .tabs-section .tab-btn{font-size:11px!important;min-height:50px!important;padding:8px 3px!important;white-space:normal!important}
+}
+
+/* Shared developer attribution: legible and consistent on every page. */
+html body .kd-shared-footer-bottom .kd-shared-footer-developer{font:600 12px/1.5 Sora,system-ui,sans-serif!important;color:#d6e5f6!important}
+html body .tour-footer{width:100%;padding:18px 20px;border-top:1px solid #ffffff24;background:var(--portal-header-navy);color:#d6e5f6;text-align:center;font:600 12px/1.5 system-ui,sans-serif}

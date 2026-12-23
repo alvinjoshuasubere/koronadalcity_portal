@@ -56,13 +56,14 @@ function officialPhoto(array $official): string {
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#123f74">
+<meta name="theme-color" content="#122b50">
 <title>City Government & Officials | City of Koronadal</title>
 <meta name="description" content="Know the executive and legislative branches and elected officials of the City Government of Koronadal.">
 <link rel="icon" href="favicon.ico">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
   <link rel="stylesheet" href="city-portal.css?v=20261120-9" />
+  <link rel="stylesheet" href="portal-theme.css?v=20261223-1">
 </head>
 <body class="officials-page civic-government-page">
 <header class="cg-header">
