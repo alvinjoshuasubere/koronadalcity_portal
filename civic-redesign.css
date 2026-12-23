@@ -393,7 +393,7 @@ html body.portal-home-page.civic-v2 #serviceGrid>.service-card:not([aria-disable
   html body.portal-home-page.civic-v2 #serviceGrid .kd-aborlan-icon {transition:none!important;transform:none!important}
 }
 
-/* Blender-rendered tour preview; the full WebGL lobby loads only when opened. */
+/* City Hall photo preview; the full WebGL lobby loads only when opened. */
 html body.portal-home-page.civic-v2 .civic-hall-tour {
   display:flex;align-items:center;justify-content:center;
   min-width:0;padding:18px 0 18px 10px;
@@ -401,17 +401,19 @@ html body.portal-home-page.civic-v2 .civic-hall-tour {
 }
 html body.portal-home-page.civic-v2 .civic-hall-tour::after {display:none}
 .civic-v2 .civic-tour-preview {
-  display:block;position:relative;isolation:isolate;width:100%;
-  min-height:214px;aspect-ratio:16/9;overflow:hidden;border-radius:13px;
-  border:1px solid #91b6df60;background:#132f53;text-decoration:none;
+  display:flex;flex-direction:column;position:relative;isolation:isolate;width:100%;
+  min-height:0;overflow:hidden;border-radius:16px;
+  border:1px solid #91b6df80;background:#132f53;text-decoration:none;
   box-shadow:0 12px 30px #0a1d3740;transition:transform .18s ease,border-color .18s ease;
 }
 .civic-v2 .civic-tour-preview img {
-  position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center;
+  position:static;display:block;width:100%;height:auto;aspect-ratio:1674/940;
+  flex:0 0 auto;object-fit:contain;object-position:center;background:#132f53;
 }
 .civic-v2 .civic-tour-overlay {
-  position:absolute;inset:auto 0 0;display:flex;align-items:center;justify-content:space-between;
-  gap:12px;padding:36px 18px 16px;background:linear-gradient(0deg,#0c2349f5,#0c2349ce 65%,transparent);
+  position:static;display:flex;align-items:center;justify-content:space-between;
+  gap:12px;padding:15px 18px;background:linear-gradient(120deg,#0c2349,#254c78);
+  border-top:1px solid #91b6df55;
 }
 .civic-v2 .civic-tour-copy {display:block;min-width:0}
 .civic-v2 .civic-tour-copy strong {display:block;color:#fff;font-size:clamp(16px,1.45vw,21px);line-height:1.25;font-weight:750}
@@ -422,8 +424,8 @@ html body.portal-home-page.civic-v2 .civic-hall-tour::after {display:none}
   html body.portal-home-page.civic-v2 .civic-hall-tour {
     position:relative;z-index:0;inset:auto;width:100%;height:auto;min-height:0;opacity:1;padding:0 var(--civic-gutter) 18px;background:none;
   }
-  .civic-v2 .civic-tour-preview {aspect-ratio:16/9;min-height:0}
-  .civic-v2 .civic-tour-overlay {padding:32px 13px 12px}
+  .civic-v2 .civic-tour-preview {min-height:0}
+  .civic-v2 .civic-tour-overlay {padding:13px}
   .civic-v2 .civic-tour-copy strong {font-size:17px}
   html body.portal-home-page.civic-v2 .civic-hero-copy {padding-bottom:14px}
   html body.portal-home-page.civic-v2 #serviceGrid {gap:14px!important}
@@ -476,13 +478,8 @@ html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading .civic-title-cit
   display:block;width:max-content;max-width:100%;font-size:clamp(48px,5.5vw,88px);line-height:1.12;letter-spacing:-.058em;
   color:#ffd274!important;-webkit-text-fill-color:#ffd274!important;font-weight:850;text-shadow:0 3px 16px rgba(0,0,0,.22);overflow-wrap:anywhere;
 }
-.civic-v2 .civic-tour-preview::before {
-  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
-  background:linear-gradient(90deg,transparent 55%,#12375d55 100%),url('header-koronadal.png') right top/auto 68% no-repeat;
-  mask-image:linear-gradient(115deg,transparent 46%,#000 100%);
-  opacity:.34;mix-blend-mode:normal;
-}
-.civic-v2 .civic-tour-overlay {z-index:2}
+/* Do not place a second city image over the requested City Hall photo. */
+.civic-v2 .civic-tour-preview::before {content:none;display:none}
 html body.portal-home-page.civic-v2 .civic-tour-preview {border-color:#a9c9ed66;box-shadow:0 12px 30px #0a1d3755}
 @media(max-width:640px){
   html body.portal-home-page.civic-v2 .portal-shell>.civic-hero {

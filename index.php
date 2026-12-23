@@ -54,8 +54,8 @@ if (is_array($officialsData)) {
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
 
 <link rel="stylesheet" href="city-portal.css?v=20261119-17" />
-  <link rel="stylesheet" href="civic-redesign.css?v=20261223-8" />
-  <link rel="stylesheet" href="portal-theme.css?v=20261223-5">
+  <link rel="stylesheet" href="civic-redesign.css?v=20261223-9" />
+  <link rel="stylesheet" href="portal-theme.css?v=20261223-6">
 </head>
 
 <body class="portal-home-page civic-v2">
@@ -72,7 +72,7 @@ if (is_array($officialsData)) {
           alt="City of Koronadal official seal"><span><strong>Koronadal Digital Gateway</strong><small>City of Koronadal
             Online Services</small></span></a>
       <nav class="desktop-nav" id="desktopNav" aria-label="Main navigation"><a href="#home" class="active"
-          aria-current="page"><i class="fas fa-house" aria-hidden="true"></i><span>Home</span></a><a href="#services"><i
+          aria-current="location"><i class="fas fa-house" aria-hidden="true"></i><span>Home</span></a><a href="#services"><i
             class="fas fa-grip" aria-hidden="true"></i><span>Services</span></a><a href="mayor-corner"><i
             class="fas fa-landmark" aria-hidden="true"></i><span>Mayor's Corner</span></a><a href="city-officials"><i
             class="fas fa-users" aria-hidden="true"></i><span>Leadership</span></a><a class="kd-nav-emergency"
@@ -106,7 +106,7 @@ if (is_array($officialsData)) {
         </div>
         <div class="civic-hero-art civic-hall-tour">
           <a class="civic-tour-preview" href="city-hall-tour">
-            <img src="koronadal_city.png" alt="Exterior of Koronadal City Hall" width="960" height="540" decoding="async">
+            <img src="koronadal_city.png" alt="Exterior of Koronadal City Hall" width="1674" height="940" decoding="async">
             <span class="civic-tour-overlay">
               <span class="civic-tour-copy"><strong>Explore 3D City Hall</strong><small>Walk through the virtual public lobby</small></span>
               <span class="civic-tour-action" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
@@ -468,31 +468,44 @@ if (is_array($officialsData)) {
       document.getElementById('submitSearch').onclick = function () { search.oninput(); document.getElementById('services').scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }) };
       search.addEventListener('keydown', function (event) { if (event.key === 'Enter') { event.preventDefault(); document.getElementById('submitSearch').click() } });
       document.querySelectorAll('a[href^="#"]').forEach(function (a) { a.onclick = function (e) { var hash = a.getAttribute('href'); if (!hash || hash === '#') return; var t = document.getElementById(hash.slice(1)); if (t) { e.preventDefault(); t.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); if (body.classList.contains('header-collapsed')) menuBtn.click() } } });
-      // Track the section under the viewport focus line during manual or smooth scrolling.
-      var sectionIds = ['services', 'emergency', 'leadership', 'city-info'];
+      // Exactly one current link in each navigation group. Update visual state and
+      // aria-current together so the initial Home state never remains highlighted.
+      var sectionIds = ['city-info', 'services', 'leadership', 'emergency'];
       var sectionLinks = {
-        services: '#services', emergency: 'emergency-contacts',
-        leadership: 'city-officials', 'city-info': 'https://koronadal.gov.ph/'
+        'city-info': 'https://koronadal.gov.ph/',
+        services: '#services', leadership: 'city-officials',
+        emergency: 'emergency-contacts'
       };
-      function syncActiveNavigation() {
-        var focusY = Math.min(window.innerHeight * 0.35, 220);
-        var currentId = 'home';
-        sectionIds.forEach(function (id) {
-          var section = document.getElementById(id);
-          if (!section) return;
-          var bounds = section.getBoundingClientRect();
-          if (bounds.top <= focusY && bounds.bottom > focusY) currentId = id;
-        });
-        var activeHref = currentId === 'home' ? '#home' : sectionLinks[currentId];
-        document.querySelectorAll('.bottom-nav a').forEach(function (link) {
-          var active = link.getAttribute('href') === activeHref;
+      function setCurrentNavLink(nav, href) {
+        if (!nav) return;
+        var links = Array.from(nav.querySelectorAll('a[href]'));
+        var current = links.find(function (link) { return link.getAttribute('href') === href; })
+          || links.find(function (link) { return link.getAttribute('href') === '#home'; })
+          || links[0];
+        links.forEach(function (link) {
+          var active = link === current;
           link.classList.toggle('active', active);
           if (active) link.setAttribute('aria-current', 'location');
           else link.removeAttribute('aria-current');
         });
-        document.querySelectorAll('.desktop-nav a').forEach(function (link) {
-          link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
+      }
+      function syncActiveNavigation() {
+        var header = document.getElementById('portalHeader');
+        var headerBottom = header ? header.getBoundingClientRect().bottom : 0;
+        var focusY = Math.min(window.innerHeight - 1, Math.max(headerBottom + 12, Math.min(window.innerHeight * 0.35, 220)));
+        var currentId = 'home', closestTop = -Infinity;
+        sectionIds.forEach(function (id) {
+          var section = document.getElementById(id);
+          if (!section) return;
+          var top = section.getBoundingClientRect().top;
+          if (top <= focusY && top >= closestTop) {
+            currentId = id;
+            closestTop = top;
+          }
         });
+        var activeHref = sectionLinks[currentId] || '#home';
+        setCurrentNavLink(document.getElementById('desktopNav'), activeHref);
+        setCurrentNavLink(document.querySelector('.bottom-nav'), activeHref);
       }
       var navScrollQueued = false;
       function queueNavigationSync() {
@@ -505,6 +518,8 @@ if (is_array($officialsData)) {
       }
       window.addEventListener('scroll', queueNavigationSync, { passive: true });
       window.addEventListener('resize', queueNavigationSync, { passive: true });
+      window.addEventListener('hashchange', queueNavigationSync);
+      window.addEventListener('pageshow', queueNavigationSync);
       syncActiveNavigation();
 
       // Auto follows screen size. Manual modes persist across reloads and device widths.
