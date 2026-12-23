@@ -38,7 +38,7 @@ function mcInitials($name) {
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 
   <link rel="stylesheet" href="city-portal.css?v=20261120-9" />
-  <link rel="stylesheet" href="portal-theme.css?v=20261223-6">
+  <link rel="stylesheet" href="portal-theme.css?v=20261223-8">
 </head>
 <body class="mc-page">
 
