@@ -39,7 +39,7 @@ if (is_array($officialsData)) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <meta name="theme-color" content="#123c78" />
+  <meta name="theme-color" content="#0b2c54" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Koronadal City" />
@@ -55,11 +55,10 @@ if (is_array($officialsData)) {
 
 
   <link rel="stylesheet" href="city-portal.css?v=20261119-17" />
-  <link rel="stylesheet" href="home-showcase.css?v=20261120-12" />
-  <link rel="stylesheet" href="civic-redesign.css?v=20261223-1" />
+  <link rel="stylesheet" href="civic-redesign.css?v=20261223-2" />
 </head>
 
-<body class="portal-home-page">
+<body class="portal-home-page civic-v2">
   <div class="kd-utility">
     <div class="kd-utility-inner"><span class="kd-utility-name"><i class="fas fa-landmark"></i> CITY GOVERNMENT OF
         KORONADAL</span>
@@ -94,106 +93,95 @@ if (is_array($officialsData)) {
     </div>
   </header>
   <main class="portal-shell" id="home">
-    <section class="home-hero kd-showcase-hero" aria-labelledby="gatewayHeading">
-      <div class="civic-hero-feature">
-      <div class="hero-content kd-showcase-content">
-        <div class="kd-showcase-intro">
-          <span class="kd-hero-eyebrow"><i class="fas fa-circle-check" aria-hidden="true"></i> CITY GOVERNMENT OF
-            KORONADAL</span>
-          <span class="kd-showcase-greeting">Maayong Adlaw, Koronadaleño!</span>
-          <h1 id="gatewayHeading">Explore, Transact, and Connect with <span>Koronadal!</span></h1>
-          <p>Your city services, opportunities, and information in one convenient place.</p>
+    <section class="civic-hero" aria-labelledby="gatewayHeading">
+      <div class="civic-hero-copy">
+        <p class="civic-welcome">Maayong Adlaw, Koronadaleño!</p>
+        <h1 id="gatewayHeading">Your city.<br>Your services.</h1>
+        <p class="civic-lead">Explore, transact, and connect with the City of Koronadal. Access your government services in one convenient place.</p>
+        <div class="civic-hero-actions">
+          <a class="civic-button civic-button-light" href="#services">Explore online services <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="civic-button civic-button-outline" href="mayor-corner">Mayor's Corner</a>
         </div>
-        <div class="portal-search kd-showcase-search" role="search">
+        <div class="civic-search" role="search">
           <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
-          <input id="serviceSearch" type="search" aria-label="Search city services"
-            placeholder="Search for a service, requirement, or information..." autocomplete="off">
-          <button id="clearSearch" type="button" aria-label="Clear search"><i class="fas fa-xmark"
-              aria-hidden="true"></i></button>
-          <button id="submitSearch" type="button" class="portal-search-submit">Search</button>
+          <input id="serviceSearch" type="search" aria-label="Search city services" placeholder="Search city services..." autocomplete="off">
+          <button id="clearSearch" type="button" aria-label="Clear search"><i class="fas fa-xmark" aria-hidden="true"></i></button>
+          <button id="submitSearch" type="button">Search</button>
         </div>
-        <nav class="kd-showcase-tiles" aria-label="Popular city services">
-          <a class="kd-showcase-tile<?= cityServiceUnavailable('business-permits', $serviceStatus) ? ' kd-showcase-unavailable' : '' ?>"
+      </div>
+      <div class="civic-hero-art" role="img" aria-label="Illustration of Koronadal City Hall and the surrounding community"></div>
+    </section>
+    <section class="civic-quick-panel" aria-labelledby="civicQuickHeading">
+      <div class="civic-section-top">
+        <h2 id="civicQuickHeading">Quick Access</h2>
+        <a class="civic-all-link" href="#services">All services <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+      <nav class="civic-shortcuts" aria-label="Popular city services">
+          <a class="civic-shortcut<?= cityServiceUnavailable('business-permits', $serviceStatus) ? ' civic-shortcut-unavailable' : '' ?>"
             <?= cityServiceUnavailable('business-permits', $serviceStatus) ? 'aria-disabled="true" tabindex="-1"' : 'href="https://koronadalcityportal.com/login" target="_blank" rel="noopener noreferrer"' ?>>
-            <span class="kd-showcase-tile-icon kd-showcase-permits"><i class="fas fa-file-circle-check"
+            <span class="civic-shortcut-icon"><i class="fas fa-file-circle-check"
                 aria-hidden="true"></i></span>
-            <span>Business<br>Permits</span><?php if (cityServiceUnavailable('business-permits', $serviceStatus)): ?><small>Unavailable</small><?php endif; ?>
+            <span>Business Permits</span><?php if (cityServiceUnavailable('business-permits', $serviceStatus)): ?><small>Unavailable</small><?php endif; ?>
           </a>
-          <a class="kd-showcase-tile<?= cityServiceUnavailable('citizen-services', $serviceStatus) ? ' kd-showcase-unavailable' : '' ?>"
+          <a class="civic-shortcut<?= cityServiceUnavailable('citizen-services', $serviceStatus) ? ' civic-shortcut-unavailable' : '' ?>"
             <?= cityServiceUnavailable('citizen-services', $serviceStatus) ? 'aria-disabled="true" tabindex="-1"' : 'href="https://citizen.koronadalcityonlineservices.com/register" target="_blank" rel="noopener noreferrer"' ?>>
-            <span class="kd-showcase-tile-icon kd-showcase-citizen"><i class="fas fa-users"
+            <span class="civic-shortcut-icon"><i class="fas fa-users"
                 aria-hidden="true"></i></span>
-            <span>Citizen<br>Services</span><?php if (cityServiceUnavailable('citizen-services', $serviceStatus)): ?><small>Unavailable</small><?php endif; ?>
+            <span>Citizen Services</span><?php if (cityServiceUnavailable('citizen-services', $serviceStatus)): ?><small>Unavailable</small><?php endif; ?>
           </a>
-          <a class="kd-showcase-tile<?= cityServiceUnavailable('job-portal', $serviceStatus) ? ' kd-showcase-unavailable' : '' ?>"
+          <a class="civic-shortcut<?= cityServiceUnavailable('job-portal', $serviceStatus) ? ' civic-shortcut-unavailable' : '' ?>"
             <?= cityServiceUnavailable('job-portal', $serviceStatus) ? 'aria-disabled="true" tabindex="-1"' : 'href="https://jobs.koronadalcityonlineservices.com/" target="_blank" rel="noopener noreferrer"' ?>>
-            <span class="kd-showcase-tile-icon kd-showcase-jobs"><i class="fas fa-briefcase"
+            <span class="civic-shortcut-icon"><i class="fas fa-briefcase"
                 aria-hidden="true"></i></span>
             <span>Jobs</span><?php if (cityServiceUnavailable('job-portal', $serviceStatus)): ?><small>Unavailable</small><?php endif; ?>
           </a>
-          <a class="kd-showcase-tile" href="emergency-contacts">
-            <span class="kd-showcase-tile-icon kd-showcase-emergency"><i class="fas fa-siren-on"
-                aria-hidden="true"></i><i class="fas fa-bell" aria-hidden="true"></i></span>
+          <a class="civic-shortcut" href="emergency-contacts">
+            <span class="civic-shortcut-icon"><i class="fas fa-phone-volume" aria-hidden="true"></i></span>
             <span>Emergency</span>
           </a>
-          <a class="kd-showcase-tile" href="#live-city-data">
-            <span class="kd-showcase-tile-icon kd-showcase-barangays"><i class="fas fa-house-chimney"
-                aria-hidden="true"></i><i class="fas fa-location-dot" aria-hidden="true"></i></span>
+          <a class="civic-shortcut" href="#live-city-data">
+            <span class="civic-shortcut-icon"><i class="fas fa-map-location-dot" aria-hidden="true"></i></span>
             <span>Barangays</span>
           </a>
-          <a class="kd-showcase-tile<?= cityServiceUnavailable('mtop-verification', $serviceStatus) ? ' kd-showcase-unavailable' : '' ?>"
+          <a class="civic-shortcut<?= cityServiceUnavailable('mtop-verification', $serviceStatus) ? ' civic-shortcut-unavailable' : '' ?>"
             <?= cityServiceUnavailable('mtop-verification', $serviceStatus) ? 'aria-disabled="true" tabindex="-1"' : 'href="https://traffic.koronadalcityonlineservices.com/" target="_blank" rel="noopener noreferrer"' ?>>
-            <span class="kd-showcase-tile-icon kd-showcase-transport"><i class="fas fa-motorcycle"
+            <span class="civic-shortcut-icon"><i class="fas fa-motorcycle"
                 aria-hidden="true"></i></span>
             <span>Transport</span><?php if (cityServiceUnavailable('mtop-verification', $serviceStatus)): ?><small>Unavailable</small><?php endif; ?>
           </a>
         </nav>
-        <article class="kd-showcase-featured">
-          <div class="kd-showcase-featured-content">
-            <span class="kd-showcase-featured-tag">FEATURED</span>
-            <h2>Discover More of Koronadal!</h2>
-            <p>Access city services, local information, job opportunities, and community highlights from one portal.</p>
-          </div>
-          <a class="kd-showcase-more" href="#services">Explore Services <i class="fas fa-arrow-right"
-              aria-hidden="true"></i></a>
-        </article>
+    </section>
+    <section class="civic-leadership" id="leadership" aria-labelledby="civicMayorHeading">
+      <div class="civic-leadership-copy">
+        <p class="civic-caption">Mayor's Corner</p>
+        <h2 id="civicMayorHeading"><?= htmlspecialchars($mayor['name'] ?? 'City Mayor', ENT_QUOTES, 'UTF-8') ?></h2>
+        <p>From broadcast journalism to service as a city councilor and vice mayor, Mayor Araquil brings years of experience to the Office of the City Mayor.</p>
+        <a class="civic-button civic-button-light" href="mayor-corner">Biography &amp; future plans <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
       </div>
+      <div class="civic-leadership-art">
+        <img src="Mayor.png" alt="City Mayor of Koronadal" loading="lazy" decoding="async">
       </div>
     </section>
-    <section class="civic-quick-panel" aria-labelledby="civicQuickHeading">
-      <div class="civic-section-top">
-        <div><span class="civic-section-overline">YOUR CITY, ONLINE</span><h2 id="civicQuickHeading">Quick Access to City Services</h2><p>Start with the service you need. Access your city from any device.</p></div>
-        <a class="civic-all-link" href="#services">View all services <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-      </div>
-      <div id="civicQuickMount"></div>
-    </section>
-    <section class="civic-news-layout" aria-label="City information and updates">
-      <article class="civic-news-card">
-        <div class="civic-news-banner">
-          <div><small>CITY GOVERNMENT OF KORONADAL</small><h2>Stay connected to your city.</h2><p>Explore city leadership, local programs, and public service information.</p><a href="mayor-corner">Visit Mayor's Corner <i class="fas fa-arrow-right" aria-hidden="true"></i></a></div>
-          <img src="header-koronadal.png" alt="City of Koronadal civic banner" loading="lazy">
-        </div>
-        <div class="civic-news-inner"><div class="civic-section-top"><div><span class="civic-section-overline">CITY INFORMATION</span><h2>Explore Koronadal</h2></div></div>
-          <div class="civic-link-list">
-            <a href="city-officials"><i class="fas fa-users" aria-hidden="true"></i><span>Meet Your City Officials</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
-            <a href="#city-info"><i class="fas fa-map-location-dot" aria-hidden="true"></i><span>City and Barangay Information</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
-          </div>
+    <section class="civic-information" aria-label="City information and resources">
+      <article class="civic-info-card" id="city-info">
+        <div class="civic-section-top"><h2>Koronadal at a Glance</h2><a class="civic-all-link" href="#live-city-data">City map <i class="fas fa-arrow-right" aria-hidden="true"></i></a></div>
+        <div class="civic-facts">
+          <div><span class="civic-fact-icon"><i class="fas fa-house-chimney" aria-hidden="true"></i></span><span><strong>27 Barangays</strong><small>Our local communities</small></span></div>
+          <div><span class="civic-fact-icon"><i class="fas fa-location-dot" aria-hidden="true"></i></span><span><strong>SOCCSKSARGEN</strong><small>Regional center</small></span></div>
+          <div><span class="civic-fact-icon"><i class="fas fa-map" aria-hidden="true"></i></span><span><strong>South Cotabato</strong><small>Province</small></span></div>
         </div>
       </article>
-      <article class="civic-news-card"><div class="civic-news-inner">
-        <div class="civic-section-top"><div><span class="civic-section-overline">HOW CAN WE HELP?</span><h2>Citizen Resources</h2><p>Helpful links for your next transaction.</p></div></div>
+      <article class="civic-info-card">
+        <div class="civic-section-top"><h2>Citizen Resources</h2></div>
         <div class="civic-link-list">
-          <a href="#services"><i class="fas fa-file-circle-check" aria-hidden="true"></i><span>Online Applications and Services</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
-          <a href="https://citizen.koronadalcityonlineservices.com/register" target="_blank" rel="noopener noreferrer"><i class="fas fa-id-card" aria-hidden="true"></i><span>Citizen Registration</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
-          <a href="emergency-contacts"><i class="fas fa-phone-volume" aria-hidden="true"></i><span>Emergency Hotlines</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
-          <a href="#live-city-data"><i class="fas fa-cloud-sun" aria-hidden="true"></i><span>Weather and Barangay Map</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
-          <a href="https://koronadal.gov.ph/" target="_blank" rel="noopener noreferrer"><i class="fas fa-landmark" aria-hidden="true"></i><span>City Government Website</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+          <a href="city-officials"><i class="fas fa-users" aria-hidden="true"></i><span>Meet your city officials</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+          <a href="#live-city-data"><i class="fas fa-cloud-sun" aria-hidden="true"></i><span>Weather and barangay map</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+          <a href="https://koronadal.gov.ph/" target="_blank" rel="noopener noreferrer"><i class="fas fa-landmark" aria-hidden="true"></i><span>City government website</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
         </div>
-      </div></article>
+      </article>
     </section>
     <section class="portal-section services-section" id="services">
-      <div class="services-title"><span class="kd-section-mark"></span>
-        <span class="kd-section-eyebrow">DIGITAL SERVICE DIRECTORY</span>
+      <div class="services-title">
         <h2 class="directory-heading">Online City Services</h2>
         <p>Find the service you need and continue directly to its dedicated portal.</p>
       </div>
@@ -374,32 +362,6 @@ if (is_array($officialsData)) {
           aria-hidden="true"></i><span>View all emergency contacts</span><i class="fas fa-arrow-right"
           aria-hidden="true"></i></a>
     </section>
-    <section class="kd-info-panels">
-      <article class="kd-info-panel kd-mayor-panel" id="leadership"><span class="kd-section-mark"></span>
-        <h2>Mayor's Corner</h2>
-        <div class="kd-mayor-body">
-          <div class="kd-mayor-avatar"><img src="Mayor.png" alt="City Mayor of Koronadal" loading="lazy" width="145"
-              height="160"></div>
-          <div class="kd-mayor-copy"><span class="kd-caption">Biography and Future Plans</span>
-            <h3><?= htmlspecialchars($mayor['name'] ?? 'City Mayor', ENT_QUOTES, 'UTF-8') ?></h3>
-            <p>From broadcast journalism to service as a city councilor and vice mayor, Mayor Araquil brings years of
-              experience to the Office of the City Mayor.</p>
-            <p class="kd-mayor-vision"><strong>Looking ahead:</strong> Priorities include accessible public services,
-              livelihood and economic growth, resilient infrastructure, environmental protection, and accountable
-              governance.</p>
-            <a href="mayor-corner">Read Biography &amp; Future Plans <i class="fas fa-arrow-right"></i></a>
-          </div>
-        </div>
-      </article>
-      <article class="kd-info-panel" id="city-info"><span class="kd-section-mark"></span>
-        <h2>Koronadal at a Glance</h2>
-        <div class="kd-facts">
-          <div><i class="fas fa-users"></i><strong>27 Barangays</strong></div>
-          <div><i class="fas fa-location-dot"></i><strong>SOCCSKSARGEN Regional Center</strong></div>
-          <div><i class="fas fa-map"></i><strong>South Cotabato</strong></div>
-        </div>
-      </article>
-    </section>
     <?php include __DIR__ . '/city-live-panel.php'; ?>
   </main>
   <?php include __DIR__ . '/shared-footer.php'; ?>
@@ -472,13 +434,6 @@ if (is_array($officialsData)) {
       </section>
     </div>
   </div>
-  <script>
-    (function () {
-      var tiles = document.querySelector('.kd-showcase-tiles');
-      var mount = document.getElementById('civicQuickMount');
-      if (tiles && mount) mount.appendChild(tiles);
-    })();
-  </script>
   <script>
     (function () {
       var body = document.body;
