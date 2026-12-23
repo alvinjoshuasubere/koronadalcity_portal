@@ -38,7 +38,7 @@ function mcInitials($name) {
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 
   <link rel="stylesheet" href="city-portal.css?v=20261120-9" />
-  <link rel="stylesheet" href="portal-theme.css?v=20261223-1">
+  <link rel="stylesheet" href="portal-theme.css?v=20261223-2">
 </head>
 <body class="mc-page">
 
@@ -57,30 +57,32 @@ function mcInitials($name) {
     <label class="kd-page-select"><i class="fas fa-compass" aria-hidden="true"></i><span class="kd-sr-only">Go to page</span><select aria-label="Go to page" onchange="if(this.value) window.location.href=this.value"><option value="">Go to page</option><option value="./">Home</option><option value="./#services">Online Services</option><option value="mayor-corner" selected>Mayor's Corner</option><option value="city-officials">City Leadership</option><option value="emergency-contacts">Emergency Contacts</option><option value="./#city-info">City &amp; Barangay Info</option></select></label>
 </nav>
 
-<!-- Hero -->
-<section class="hero">
-    
-    <div class="hero-inner">
-        <div class="hero-photo-wrap">
-            <div class="hero-photo-ring">
-                <div class="hero-photo-inner">
-                    <?php if (is_file(__DIR__ . '/Mayor.png')): ?>
-                        <img src="Mayor.png" alt="<?= htmlspecialchars($mayorData['name'] ?? 'City Mayor', ENT_QUOTES, 'UTF-8') ?>" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
-                        <div class="hero-photo-initials" hidden><?= htmlspecialchars(mcInitials($mayorData['name'] ?? 'M'), ENT_QUOTES, 'UTF-8') ?></div>
-                    <?php else: ?>
-                        <div class="hero-photo-initials"><?= htmlspecialchars(mcInitials($mayorData['name'] ?? 'M'), ENT_QUOTES, 'UTF-8') ?></div>
-                    <?php endif; ?>
-                </div>
-            </div>
-            <div class="hero-photo-badge"><i class="fas fa-star"></i></div>
+<!-- Mayor's Corner signature banner -->
+<section class="mc-mayor-banner" aria-labelledby="mcBannerHeading">
+    <div class="mc-banner-inner">
+        <div class="mc-banner-copy">
+            <h1 id="mcBannerHeading" class="mc-banner-heading">Mayor's Corner</h1>
+            <div class="mc-heart-ornament" aria-hidden="true"><span></span><i class="fas fa-heart"></i><span></span></div>
+            <figure class="mc-banner-quote">
+                <blockquote>
+                    <span class="mc-banner-lead">SERBISYONG <span>TOTOO</span></span>
+                    <span class="mc-banner-tagline">PARA SA DIYOS AT PARA SA TAO!</span>
+                </blockquote>
+                <figcaption>
+                    <strong>Mayor Erlinda &quot;Bing&quot; Pabi-Araquil</strong>
+                    <span>Mayor of Koronadal City</span>
+                </figcaption>
+            </figure>
         </div>
-        <div class="hero-text">
-            <div class="hero-label"><i class="fas fa-landmark"></i> Office of the City Mayor</div>
-            <h1 class="hero-name"><?= htmlspecialchars($mayorData['name'] ?? 'HON. ERLINDA PABI-ARAQUIL') ?></h1>
-            <p class="hero-title">Mayor of Koronadal City</p>
-            <div class="hero-motto-line">
-                <span class="hero-motto-text">Serbisyong Totoo para sa Diyos at para sa Tao</span>
-            </div>
+        <div class="mc-banner-portrait">
+            <span class="mc-portrait-heart" aria-hidden="true"><i class="fas fa-heart"></i></span>
+            <span class="mc-portrait-outline" aria-hidden="true"><i class="far fa-heart"></i></span>
+            <?php if (is_file(__DIR__ . '/Mayor.png')): ?>
+                <img class="mc-mayor-portrait-img" src="Mayor.png" alt="<?= htmlspecialchars($mayorData['name'] ?? 'City Mayor', ENT_QUOTES, 'UTF-8') ?>" fetchpriority="high" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                <div class="mc-portrait-fallback" hidden><?= htmlspecialchars(mcInitials($mayorData['name'] ?? 'M'), ENT_QUOTES, 'UTF-8') ?></div>
+            <?php else: ?>
+                <div class="mc-portrait-fallback"><?= htmlspecialchars(mcInitials($mayorData['name'] ?? 'M'), ENT_QUOTES, 'UTF-8') ?></div>
+            <?php endif; ?>
         </div>
     </div>
 </section>
@@ -130,11 +132,6 @@ function mcInitials($name) {
                     <p>She also worked as a reporter/anchor/news director at <strong>Bombo Radyo Philippines</strong> and later as part of <strong>GMA Super Radyo</strong>.</p>
                     <p>She is also more popularly known as <strong>BRIGADA BING</strong> since she is one of the Brigada Group's broadcast icons, having been part of it for more than a decade.</p>
                 </div>
-            </div>
-
-            <div class="formal-quote">
-                <div class="formal-quote-text">SERBISYONG TOTOO PARA SA DIYOS AT PARA SA TAO!</div>
-                <div class="formal-quote-attr">Mayor Erlinda "Bing" Pabi-Araquil</div>
             </div>
 
             <div class="formal-section">
