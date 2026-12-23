@@ -54,8 +54,8 @@ if (is_array($officialsData)) {
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
 
 <link rel="stylesheet" href="city-portal.css?v=20261119-17" />
-  <link rel="stylesheet" href="civic-redesign.css?v=20261223-9" />
-  <link rel="stylesheet" href="portal-theme.css?v=20261223-6">
+  <link rel="stylesheet" href="civic-redesign.css?v=20261223-10" />
+  <link rel="stylesheet" href="portal-theme.css?v=20261223-7">
 </head>
 
 <body class="portal-home-page civic-v2">
@@ -106,7 +106,7 @@ if (is_array($officialsData)) {
         </div>
         <div class="civic-hero-art civic-hall-tour">
           <a class="civic-tour-preview" href="city-hall-tour">
-            <img src="koronadal_city.png" alt="Exterior of Koronadal City Hall" width="1674" height="940" decoding="async">
+            <span class="civic-tour-photo"><img src="koronadal_city.png" alt="Exterior of Koronadal City Hall" width="1674" height="940" decoding="async"></span>
             <span class="civic-tour-overlay">
               <span class="civic-tour-copy"><strong>Explore 3D City Hall</strong><small>Walk through the virtual public lobby</small></span>
               <span class="civic-tour-action" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
