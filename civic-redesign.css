@@ -1,398 +1,308 @@
-/* Koronadal Digital Gateway — homepage only. Existing shared pages retain their CSS. */
+/* Koronadal Digital Gateway | responsive civic self-service homepage. */
 html body.portal-home-page.civic-v2 {
-  --civic-navy:#0b2c54; --civic-deep:#092443; --civic-blue:#20558b;
-  --civic-paper:#fff; --civic-canvas:#e5e5e5; --civic-text:#172e49;
-  --civic-muted:#53657a; --civic-line:#dce1e7; --civic-gap:24px;
-  background:var(--civic-canvas)!important; color:var(--civic-text)!important;
-  font-family: Sora, system-ui, sans-serif!important;
+  --civic-navy:#122b50;
+  --civic-hero:#1c3a60;
+  --civic-deep:#0d2343;
+  --civic-blue:#255e9b;
+  --civic-canvas:#f4f5f7;
+  --civic-paper:#fff;
+  --civic-text:#1e3045;
+  --civic-muted:#586779;
+  --civic-line:#e1e5ea;
+  --civic-gap:28px;
+  --civic-gutter:40px;
+  --civic-max:1600px;
+  background:var(--civic-canvas)!important;
+  color:var(--civic-text)!important;
+  font-family:Sora,system-ui,sans-serif!important;
 }
 .civic-v2 *, .civic-v2 *::before, .civic-v2 *::after {box-sizing:border-box}
 html body.civic-v2 [hidden] {display:none!important}
-html body.civic-v2 a:focus-visible,html body.civic-v2 button:focus-visible,html body.civic-v2 input:focus-visible {
-  outline:3px solid #408cd0!important; outline-offset:3px;
-}
+html body.civic-v2 a:focus-visible,html body.civic-v2 button:focus-visible,html body.civic-v2 input:focus-visible {outline:3px solid #70afe9!important;outline-offset:3px}
+.civic-v2 .civic-mobile-text {display:none}
 html body.civic-v2 .kd-utility {background:var(--civic-deep)!important;color:#fff!important;border:0!important}
 html body.civic-v2 .kd-utility-inner,
 html body.civic-v2 .header-inner,
-html body.civic-v2 .portal-shell,
 html body.civic-v2 .kd-shared-footer-inner {
-  width:calc(100% - 80px)!important; max-width:1600px!important; margin-inline:auto!important;
+  width:min(calc(100% - (var(--civic-gutter) * 2)),var(--civic-max))!important;
+  max-width:var(--civic-max)!important;margin-inline:auto!important;
 }
-html body.civic-v2 .kd-utility-inner {min-height:36px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;font-size:11px!important}
-html body.civic-v2 .kd-utility-name,html body.civic-v2 .kd-header-clock,html body.civic-v2 .kd-header-clock time {color:#fff!important}
-html body.civic-v2 .portal-header {background:white!important;border:0!important;border-bottom:1px solid #d4dce4!important;box-shadow:none!important}
-html body.civic-v2 .header-inner {display:flex!important;align-items:center!important;justify-content:space-between!important;gap:24px!important;min-height:92px!important;padding:12px 0!important;position:relative!important}
-html body.civic-v2 .brand {display:flex!important;align-items:center!important;gap:14px!important;flex:0 1 auto!important;min-width:0!important;text-decoration:none!important}
-html body.civic-v2 .brand img {width:66px!important;height:66px!important;object-fit:contain!important;flex:none!important}
-html body.civic-v2 .brand strong {color:var(--civic-navy)!important;display:block!important;font-size:clamp(17px,1.5vw,23px)!important;line-height:1.2!important;font-weight:800!important;letter-spacing:-.035em!important}
-html body.civic-v2 .brand small {display:block!important;color:var(--civic-muted)!important;font-size:12px!important;font-weight:500!important;margin-top:4px!important}
-html body.civic-v2 .desktop-nav {display:flex!important;position:static!important;width:auto!important;flex:0 0 auto!important;align-items:center!important;gap:8px!important;background:transparent!important;box-shadow:none!important;padding:0!important}
-html body.civic-v2 .desktop-nav a {display:flex!important;gap:7px!important;align-items:center!important;padding:12px 13px!important;min-height:44px!important;border-radius:5px!important;color:var(--civic-navy)!important;font-weight:650!important;font-size:13px!important;white-space:nowrap!important;background:transparent!important;border:0!important}
-html body.civic-v2 .desktop-nav a.active,html body.civic-v2 .desktop-nav a:hover {color:white!important;background:var(--civic-navy)!important}
-html body.civic-v2 .desktop-nav a.kd-nav-emergency:not(.active):not(:hover) {color:#b12432!important}
+html body.civic-v2 .kd-utility-inner {min-height:32px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;font-size:11px!important}
+html body.civic-v2 .kd-utility-name,html body.civic-v2 .kd-header-clock,html body.civic-v2 .kd-header-clock time {color:#e6edf7!important}
+html body.portal-home-page.civic-v2 .portal-header {
+  background:var(--civic-navy)!important;
+  border:0!important;box-shadow:none!important;
+}
+html body.civic-v2 .header-inner {display:flex!important;align-items:center!important;justify-content:space-between!important;gap:24px!important;min-height:78px!important;padding:10px 0!important;position:relative!important}
+html body.civic-v2 .brand {display:flex!important;align-items:center!important;gap:13px!important;flex:0 1 auto!important;min-width:0!important;text-decoration:none!important}
+html body.civic-v2 .brand img {width:55px!important;height:55px!important;object-fit:contain!important;flex:none!important}
+html body.civic-v2 .brand strong {color:white!important;display:block!important;font-size:clamp(17px,1.5vw,23px)!important;line-height:1.2!important;font-weight:750!important;letter-spacing:-.035em!important}
+html body.civic-v2 .brand small {display:block!important;color:#d2deee!important;font-size:11px!important;font-weight:500!important;margin-top:4px!important}
+html body.civic-v2 .desktop-nav {display:flex!important;position:static!important;width:auto!important;flex:0 0 auto!important;align-items:center!important;gap:9px!important;background:transparent!important;box-shadow:none!important;padding:0!important}
+html body.portal-home-page.civic-v2 .desktop-nav a {
+  display:flex!important;gap:7px!important;align-items:center!important;padding:12px 12px!important;min-height:44px!important;
+  border-radius:6px!important;color:#fff!important;font-weight:650!important;font-size:13px!important;white-space:nowrap!important;background:transparent!important;border:0!important;
+}
+html body.portal-home-page.civic-v2 .desktop-nav a i {color:inherit!important}
+html body.portal-home-page.civic-v2 .desktop-nav a.active,html body.portal-home-page.civic-v2 .desktop-nav a:hover {color:#fff!important;background:#ffffff1a!important}
+html body.portal-home-page.civic-v2 .desktop-nav a.kd-nav-emergency:not(.active):not(:hover) {color:#fff!important}
 html body.civic-v2 .kd-page-select,html body.civic-v2 .header-actions {display:none!important}
-html body.civic-v2 .portal-shell {display:block!important; padding:28px 0 54px!important;min-height:0!important;overflow:visible!important}
-html body.civic-v2 .portal-shell > section {scroll-margin-top:125px}
-html body.civic-v2 .portal-shell > section + section {margin-top:var(--civic-gap)!important}
-.civic-v2 .civic-hero {position:relative;display:grid;grid-template-columns: minmax(0, 49%) minmax(0,51%);overflow:hidden;min-height:450px;background:var(--civic-navy);color:white;border-radius:6px}
-.civic-v2 .civic-hero-copy {display:flex;flex-direction:column;align-items:flex-start;justify-content:center;position:relative;z-index:1;padding:clamp(38px,4.3vw,76px);min-width:0}
-.civic-v2 .civic-welcome {color:#c8d9ee;font-size:clamp(14px,1.35vw,20px);font-weight:650;line-height:1.35;margin:0 0 16px}
-html body.civic-v2 .civic-hero h1 {font-size:clamp(46px,5.3vw,84px)!important;font-weight:800!important;line-height:1.02!important;letter-spacing:-.058em!important;color:#fff!important;margin:0!important;text-align:left!important}
-.civic-v2 .civic-lead {font-size:clamp(15px,1.23vw,18px);line-height:1.65;color:#e0e9f4;margin:22px 0 0;max-width:560px}
-.civic-v2 .civic-hero-art {min-width:0;min-height:100%;background:#bdd4e7 url('desktop.png') right 23%/cover no-repeat;position:relative}
-.civic-v2 .civic-hero-art::after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b2c54 0%,rgba(11,44,84,.55) 12%,transparent 38%);pointer-events:none}
-.civic-v2 .civic-hero-actions {display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.civic-v2 .civic-button {display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 18px;font-size:13px;font-weight:750;text-decoration:none;border:1px solid transparent;border-radius:4px;line-height:1.2;transition:background .15s,color .15s}
-.civic-v2 .civic-button-light {background:#fff;color:var(--civic-navy)}
-.civic-v2 .civic-button-light:hover {background:#e3edf8;color:var(--civic-deep)}
-.civic-v2 .civic-button-outline {border-color:#a2b6cc;background:transparent;color:#fff}
-.civic-v2 .civic-button-outline:hover {color:var(--civic-navy);background:white}
-.civic-v2 .civic-search {display:flex;align-items:center;gap:11px;width:100%;background:#fff;border-radius:4px;min-height:54px;padding:6px 6px 6px 15px;margin-top:22px;color:var(--civic-navy);border:1px solid #d7e0ea}
-.civic-v2 .civic-search input {appearance:none;min-width:0;flex:1 1 0;width:100%;border:0;background:white;color:var(--civic-text);font:inherit;font-size:14px;padding:8px 0;outline-offset:0}
+html body.portal-home-page.civic-v2 .portal-shell {
+  display:block!important;width:100%!important;max-width:none!important;margin:0!important;padding:0 0 50px!important;
+  min-height:0!important;overflow:visible!important;background:transparent!important;
+}
+html body.portal-home-page.civic-v2 .portal-shell>section {scroll-margin-top:110px}
+html body.portal-home-page.civic-v2 .portal-shell>section:not(.civic-hero) {
+  width:min(calc(100% - (var(--civic-gutter) * 2)),var(--civic-max))!important;
+  max-width:var(--civic-max)!important;margin:var(--civic-gap) auto 0!important;min-width:0!important;
+}
+/* Full-width blue welcome region, with the city's artwork on the right. */
+html body.civic-v2 .portal-shell>.civic-hero {
+  display:block!important;position:relative;isolation:isolate;width:100%!important;max-width:none!important;
+  margin:0!important;padding:0!important;border:0!important;border-radius:0!important;
+  overflow:hidden!important;background:var(--civic-hero)!important;box-shadow:none!important;
+}
+.civic-v2 .civic-hero-inner {
+  position:relative;display:grid;grid-template-columns:minmax(0,61%) minmax(0,39%);
+  width:min(calc(100% - (var(--civic-gutter) * 2)),var(--civic-max));margin-inline:auto;
+  min-height:278px;isolation:isolate;
+}
+.civic-v2 .civic-hero-copy {
+  position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;
+  padding:34px 26px 38px 0;min-width:0;color:white;
+}
+.civic-v2 .civic-welcome {color:#d9e7f6;font-size:clamp(16px,1.45vw,20px);font-weight:500;line-height:1.4;margin:0 0 9px}
+html body.civic-v2 .civic-hero h1 {
+  color:#fff!important;font-size:clamp(32px,3.25vw,52px)!important;font-weight:750!important;line-height:1.14!important;
+  letter-spacing:-.04em!important;margin:0!important;text-align:left!important;
+}
+.civic-v2 .civic-lead {font-size:clamp(14px,1.15vw,17px);line-height:1.6;color:#e5edf7;margin:12px 0 0;max-width:610px}
+.civic-v2 .civic-hero-art {
+  min-width:0;min-height:100%;position:relative;
+  background:var(--civic-hero) url('desktop.png') right 5%/auto 218% no-repeat;
+}
+.civic-v2 .civic-hero-art::after {
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(90deg,#1c3a60 0%,rgba(28,58,96,.65) 18%,rgba(28,58,96,.10) 55%,rgba(28,58,96,.18) 86%,#1c3a60 100%),
+    linear-gradient(0deg,#1c3a60 0%,rgba(28,58,96,0) 20%,rgba(28,58,96,0) 88%,#1c3a60 100%);
+}
+.civic-v2 .civic-search {
+  display:flex;align-items:center;gap:0;width:100%;max-width:760px;
+  background:#fff;color:var(--civic-text);border:1px solid #d6e1ee;border-radius:7px;
+  min-height:58px;padding:0;margin-top:25px;overflow:hidden;box-shadow:0 3px 9px #0b23452b;
+}
+.civic-v2 .civic-search input {
+  appearance:none;flex:1 1 0;min-width:0;width:100%;min-height:54px;padding:13px 16px;
+  border:0;background:white;color:var(--civic-text);font:inherit;font-size:15px;outline-offset:-3px;
+}
 .civic-v2 .civic-search input::-webkit-search-cancel-button {display:none}
-.civic-v2 .civic-search button {appearance:none;font:inherit;border:none;background:none;color:var(--civic-navy);cursor:pointer;padding:8px;min-width:30px;min-height:38px}
-.civic-v2 .civic-search #submitSearch {background:var(--civic-blue);border-radius:3px;color:white;font-size:13px;font-weight:750;padding:11px 17px}
-.civic-v2 .civic-search #submitSearch:hover {background:var(--civic-deep)}
-.civic-v2 .civic-quick-panel,.civic-v2 .civic-info-card {background:white;border:1px solid #d6d9dd;border-radius:8px;padding:26px 30px;min-width:0}
-.civic-v2 .civic-section-top {display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px}
-html body.civic-v2 .civic-section-top h2 {font-size:clamp(21px,2vw,30px)!important;font-weight:750!important;line-height:1.2!important;letter-spacing:-.035em!important;color:var(--civic-navy)!important;margin:0!important;text-align:left!important}
-.civic-v2 .civic-all-link {align-self:center;display:inline-flex;align-items:center;gap:9px;white-space:nowrap;color:var(--civic-blue);font-size:13px;font-weight:700;text-decoration:none}
+.civic-v2 .civic-search button {display:inline-flex;align-items:center;justify-content:center;gap:8px;appearance:none;flex:none;font:inherit;border:0;background:none;color:#576c83;cursor:pointer;min-width:44px;min-height:54px;padding:10px}
+.civic-v2 .civic-search #submitSearch {align-self:stretch;background:#295d99;color:#fff;font-size:14px;font-weight:700;padding:10px 21px}
+.civic-v2 .civic-search #submitSearch i {font-size:19px}
+.civic-v2 .civic-search #submitSearch:hover {background:#174779}
+/* Standalone white service tiles on the light-gray dashboard. */
+html body.civic-v2 .portal-shell>.civic-quick-panel {padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important}
+.civic-v2 .civic-section-top {display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:18px}
+html body.civic-v2 .civic-section-top h2 {font-size:clamp(23px,2vw,30px)!important;font-weight:750!important;line-height:1.2!important;letter-spacing:-.032em!important;color:var(--civic-text)!important;margin:0!important;text-align:left!important}
+.civic-v2 .civic-all-link {display:inline-flex;align-items:center;gap:8px;align-self:center;min-height:44px;white-space:nowrap;color:var(--civic-blue);font-size:14px;font-weight:700;text-decoration:none}
 .civic-v2 .civic-all-link:hover {text-decoration:underline}
-.civic-v2 .civic-shortcuts {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin:0;padding:0}
-.civic-v2 .civic-shortcut {display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;text-align:center;color:var(--civic-navy);font-size:14px;font-weight:700;line-height:1.4;text-decoration:none;background:#f7f8fa;border:1px solid #dce1e7;border-radius:6px;min-height:126px;padding:14px 10px;transition:background .15s,border-color .15s}
-.civic-v2 .civic-shortcut-icon {display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#e5edf6;color:var(--civic-navy);font-size:24px}
-.civic-v2 .civic-shortcut:hover {background:#e9f0f7;border-color:#a3b8cf}
+.civic-v2 .civic-shortcuts {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0;padding:0}
+.civic-v2 .civic-shortcut {
+  --tile-icon:#255b92;--tile-background:#edf3fa;
+  display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:10px;min-width:0;min-height:185px;
+  padding:20px 18px;background:white;color:var(--civic-text);border:1px solid #e3e7ec;border-radius:12px;
+  text-decoration:none;box-shadow:0 3px 10px rgba(18,43,80,.045);-webkit-tap-highlight-color:transparent;
+  transition:border-color .16s,box-shadow .16s,transform .16s;
+}
+.civic-v2 .civic-shortcut:nth-child(2) {--tile-icon:#1b6774;--tile-background:#e7f2f4}
+.civic-v2 .civic-shortcut:nth-child(3) {--tile-icon:#244d84;--tile-background:#e9eff8}
+.civic-v2 .civic-shortcut[href="emergency-contacts"] {--tile-icon:#a3433c;--tile-background:#fbeeea}
+.civic-v2 .civic-shortcut:nth-child(5) {--tile-icon:#2a7162;--tile-background:#e8f3ef}
+.civic-v2 .civic-shortcut:nth-child(6) {--tile-icon:#315d8d;--tile-background:#eaf1f8}
+.civic-v2 .civic-shortcut-icon {
+  display:grid;place-items:center;flex:0 0 62px;width:62px;height:62px;
+  border-radius:17px;background:var(--tile-background);color:var(--tile-icon);font-size:30px;
+}
+.civic-v2 .civic-shortcut-icon>i {color:inherit;font-size:inherit;line-height:1}
+.civic-v2 .civic-shortcut-label {color:var(--civic-text);font-size:17px;font-weight:750;line-height:1.35}
+.civic-v2 .civic-shortcut-description {color:var(--civic-muted);font-size:13px;line-height:1.6;margin-top:-4px}
+.civic-v2 .civic-shortcut:hover {border-color:#a9bfd6}
+.civic-v2 .civic-shortcut:not([aria-disabled="true"]):active {transform:scale(.98)}
 .civic-v2 .civic-shortcut[aria-disabled="true"] {opacity:.65;cursor:default;pointer-events:none}
+.civic-v2 .civic-shortcut[aria-disabled="true"] .civic-shortcut-icon {background:#eceff3;color:#75879a}
 .civic-v2 .civic-shortcut small {font-size:11px;color:#9b303a}
-.civic-v2 .civic-leadership {display:grid;grid-template-columns:minmax(0,57%) minmax(0,43%);min-height:300px;border-radius:6px;overflow:hidden;background:var(--civic-navy);color:white}
-.civic-v2 .civic-leadership-copy {padding:clamp(26px,3.6vw,54px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-width:0}
-.civic-v2 .civic-caption {font-size:14px;color:#a8c4e4;font-weight:700;margin:0 0 12px}
-html body.civic-v2 .civic-leadership h2 {font-size:clamp(27px,3vw,43px)!important;line-height:1.15!important;font-weight:750!important;letter-spacing:-.035em!important;color:white!important;margin:0!important;text-align:left!important}
-.civic-v2 .civic-leadership-copy>p:not(.civic-caption) {font-size:15px;color:#e1eaf6;line-height:1.7;margin:16px 0 21px;max-width:640px}
-.civic-v2 .civic-leadership-art {display:flex;align-items:flex-end;justify-content:center;position:relative;isolation:isolate;min-height:300px;background:linear-gradient(90deg,#0b2c54,rgba(11,44,84,.78) 34%,rgba(11,44,84,.36)),url('header-koronadal.png') right center/auto 115% no-repeat}
-.civic-v2 .civic-leadership-art img {display:block;width:80%;height:100%;max-height:365px;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 8px 20px #051d3e70)}
-.civic-v2 .civic-information {display:grid;grid-template-columns:1fr 1fr;gap:var(--civic-gap)}
-.civic-v2 .civic-info-card .civic-section-top {margin-bottom:15px;min-height:36px}
+@media(hover:hover) {
+  .civic-v2 .civic-shortcut:not([aria-disabled="true"]):hover {transform:translateY(-2px);box-shadow:0 8px 22px #122b5012}
+}
+@media(min-width:1320px) {.civic-v2 .civic-shortcuts {grid-template-columns:repeat(6,minmax(0,1fr))}}
+/* Real resources, rather than fabricated tracking and announcement widgets. */
+.civic-v2 .civic-information {display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.civic-v2 .civic-info-card {min-width:0;background:#fff;border:1px solid var(--civic-line);border-radius:12px;padding:25px;box-shadow:0 3px 10px #122b5009}
+.civic-v2 .civic-info-card .civic-section-top {margin-bottom:12px}
+.civic-v2 .civic-info-card .civic-section-top h2 {font-size:clamp(20px,1.65vw,25px)!important}
 .civic-v2 .civic-facts,.civic-v2 .civic-link-list {display:grid}
-.civic-v2 .civic-facts>div,.civic-v2 .civic-link-list a {display:flex;align-items:center;gap:15px;min-height:72px;padding:13px 0;border-top:1px solid #e2e6eb;color:var(--civic-text);text-decoration:none}
-.civic-v2 .civic-fact-icon,.civic-v2 .civic-link-list a>i:first-child {display:grid;place-items:center;flex:0 0 42px;width:42px;height:42px;background:#edf1f6;color:var(--civic-blue);border-radius:4px;font-size:18px}
-.civic-v2 .civic-facts strong,.civic-v2 .civic-link-list a>span {display:block;font-size:15px;font-weight:700;color:var(--civic-navy)}
+.civic-v2 .civic-facts>div,.civic-v2 .civic-link-list a {display:flex;align-items:center;gap:15px;min-height:75px;padding:11px 0;border-top:1px solid #e7ebf0;color:var(--civic-text);text-decoration:none}
+.civic-v2 .civic-fact-icon,.civic-v2 .civic-link-list a>i:first-child {display:grid;place-items:center;flex:0 0 48px;width:48px;height:48px;border-radius:12px;background:#edf3fa;color:var(--civic-blue);font-size:22px}
+.civic-v2 .civic-facts strong,.civic-v2 .civic-link-list a>span {display:block;font-size:15px;font-weight:700;color:var(--civic-text)}
 .civic-v2 .civic-facts small {display:block;font-size:12px;color:var(--civic-muted);margin-top:4px}
 .civic-v2 .civic-link-list a>i:last-child {margin-left:auto;font-size:12px;color:#596f86}
 .civic-v2 .civic-link-list a:hover>span {text-decoration:underline}
-html body.civic-v2 .portal-shell>.services-section {background:white!important;border:1px solid #d6d9dd!important;border-radius:8px!important;padding:32px!important;box-shadow:none!important}
-html body.civic-v2 .services-title {text-align:left!important;margin:0 0 24px!important}
-html body.civic-v2 .services-title h2 {font-size:clamp(25px,2.45vw,37px)!important;text-align:left!important;color:var(--civic-navy)!important;letter-spacing:-.04em!important;margin:0 0 8px!important}
+/* Full service directory uses the same visible icon/card system. */
+html body.portal-home-page.civic-v2 .portal-shell>.services-section {padding:28px!important;background:#fff!important;border:1px solid var(--civic-line)!important;border-radius:12px!important;box-shadow:none!important}
+html body.civic-v2 .services-title {text-align:left!important;margin:0 0 22px!important}
+html body.civic-v2 .services-title h2 {font-size:clamp(25px,2.35vw,34px)!important;text-align:left!important;color:var(--civic-text)!important;letter-spacing:-.04em!important;margin:0 0 8px!important}
 html body.civic-v2 .services-title p {font-size:14px!important;color:var(--civic-muted)!important;text-align:left!important;margin:0!important}
-html body.civic-v2 #serviceGrid {display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:17px!important}
-html body.civic-v2 #serviceGrid>.service-card {display:flex!important;flex-direction:column!important;min-width:0!important;min-height:236px!important;padding:24px!important;background:#f8f9fb!important;color:var(--civic-text)!important;border:1px solid var(--civic-line)!important;border-radius:6px!important;box-shadow:none!important;gap:13px!important;text-decoration:none!important}
-html body.civic-v2 #serviceGrid>.service-card[hidden] {display:none!important}
-html body.civic-v2 #serviceGrid>.service-card:hover {border-color:#a7bdd3!important;background:#eff4fa!important;transform:none!important}
-html body.civic-v2 #serviceGrid .kd-aborlan-card-heading {display:flex!important;align-items:center!important;gap:12px!important;min-height:50px!important;color:var(--civic-navy)!important}
-html body.civic-v2 #serviceGrid .kd-aborlan-card-heading strong {font-size:16px!important;line-height:1.4!important;color:var(--civic-navy)!important}
-html body.civic-v2 #serviceGrid .kd-aborlan-icon {width:47px!important;height:47px!important;flex:0 0 47px!important;background:#e4edf7!important;color:var(--civic-blue)!important;border-radius:5px!important;font-size:21px!important}
-html body.civic-v2 #serviceGrid .kd-aborlan-benefits {font-size:14px!important;line-height:1.8!important;color:#465b72!important}
-html body.civic-v2 #serviceGrid .kd-aborlan-footer {margin-top:auto!important;font-size:12px!important;line-height:1.4!important;color:var(--civic-blue)!important;background:transparent!important;border-top:1px solid #dce1e7!important;border-radius:0!important;padding:12px 0 0!important;min-height:40px!important}
-html body.civic-v2 #serviceGrid .kd-service-disabled {opacity:.65!important;cursor:default!important}
-html body.civic-v2 .kd-emergency-banner {border-radius:8px!important;background:#fff!important;border:1px solid #d6d9dd!important;box-shadow:none!important}
-html body.civic-v2 .kd-live-card {border-radius:8px!important;box-shadow:none!important}
-html body.civic-v2 .kd-shared-footer {background:var(--civic-deep)!important}
-html body.civic-v2 .bottom-nav {display:none!important}
-@media(max-width:1150px){
-  html body.civic-v2 .kd-utility-inner,html body.civic-v2 .header-inner,html body.civic-v2 .portal-shell,html body.civic-v2 .kd-shared-footer-inner {width:calc(100% - 44px)!important}
-  html body.civic-v2 .header-inner {gap:13px!important}
-  html body.civic-v2 .desktop-nav {gap:1px!important}
-  html body.civic-v2 .desktop-nav a {padding:11px 10px!important;font-size:12px!important}
-  .civic-v2 .civic-hero-copy {padding:35px}
-  .civic-v2 .civic-hero {min-height:430px}
-}
-@media(max-width:900px){
-  html body.civic-v2 {--civic-gap:18px}
-  html body.civic-v2 .header-inner {min-height:76px!important;justify-content:space-between!important}
-  html body.civic-v2 .brand img {width:52px!important;height:52px!important}
-  html body.civic-v2 .header-actions {display:flex!important;flex:none!important;align-items:center!important}
-  html body.civic-v2 .menu-btn {display:grid!important;place-items:center!important;width:44px!important;height:44px!important;border:1px solid #dce1e7!important;border-radius:5px!important;color:var(--civic-navy)!important;background:white!important;font-size:22px!important}
-  html body.civic-v2 .desktop-nav {display:none!important}
-  html body.civic-v2.header-collapsed .desktop-nav {display:flex!important;flex-direction:column!important;align-items:stretch!important;position:absolute!important;top:100%!important;left:0!important;right:0!important;width:100%!important;background:white!important;border:1px solid #dce1e7!important;box-shadow:0 12px 22px #122e4e22!important;z-index:1000!important;padding:8px!important;border-radius:0 0 6px 6px!important}
-  html body.civic-v2.header-collapsed .desktop-nav a {font-size:14px!important}
-  .civic-v2 .civic-hero {grid-template-columns: minmax(0,56%) minmax(0,44%)}
-  .civic-v2 .civic-shortcuts {grid-template-columns:repeat(3,minmax(0,1fr))}
-  html body.civic-v2 #serviceGrid {grid-template-columns:repeat(2,minmax(0,1fr))!important}
-  .civic-v2 .civic-quick-panel,.civic-v2 .civic-info-card {padding:22px}
-}
-@media(max-width:640px){
-  html body.civic-v2 {--civic-gap:15px}
-  html body.civic-v2 .kd-utility-inner,html body.civic-v2 .header-inner,html body.civic-v2 .portal-shell,html body.civic-v2 .kd-shared-footer-inner {width:calc(100% - 28px)!important}
-  html body.civic-v2 .kd-utility-inner {font-size:9px!important;min-height:30px!important;gap:7px!important}
-  html body.civic-v2 .kd-utility-name {font-size:9px!important;letter-spacing:0!important;line-height:1.3!important}
-  html body.civic-v2 .kd-header-clock {font-size:9px!important;gap:4px!important;white-space:nowrap!important}
-  html body.civic-v2 .kd-header-clock time {font-size:9px!important}
-  html body.civic-v2 .header-inner {min-height:72px!important;gap:8px!important;padding:8px 0!important}
-  html body.civic-v2 .brand {gap:9px!important}
-  html body.civic-v2 .brand strong {font-size:16px!important}
-  html body.civic-v2 .brand small {font-size:10px!important;line-height:1.3!important}
-  html body.civic-v2 .brand img {width:45px!important;height:45px!important}
-  html body.civic-v2 .portal-shell {padding:14px 0 36px!important}
-  .civic-v2 .civic-hero {display:flex;flex-direction:column;min-height:0}
-  .civic-v2 .civic-hero-art {order:-1;min-height:0;height:clamp(170px,52vw,280px);background-position:right 12%;background-size:cover}
-  .civic-v2 .civic-hero-art::after {background:linear-gradient(0deg,#0b2c54,transparent 34%)}
-  .civic-v2 .civic-hero-copy {padding:10px 22px 25px}
-  html body.civic-v2 .civic-hero h1 {font-size:clamp(39px,9.6vw,54px)!important}
-  .civic-v2 .civic-welcome {font-size:14px;margin-bottom:11px}
-  .civic-v2 .civic-lead {margin:15px 0 0;font-size:14px}
-  .civic-v2 .civic-hero-actions {gap:8px;margin-top:21px}
-  .civic-v2 .civic-button {min-height:44px;font-size:12px;padding:11px 13px}
-  .civic-v2 .civic-search {margin-top:17px;padding:5px 5px 5px 10px;gap:6px}
-  .civic-v2 .civic-search input {font-size:16px}
-  .civic-v2 .civic-search #submitSearch {padding:10px 11px;font-size:12px}
-  .civic-v2 .civic-search #clearSearch {padding:6px;min-width:24px}
-  .civic-v2 .civic-quick-panel,.civic-v2 .civic-info-card {padding:20px 15px}
-  .civic-v2 .civic-section-top {margin-bottom:15px;gap:9px}
-  html body.civic-v2 .civic-section-top h2 {font-size:21px!important}
-  .civic-v2 .civic-all-link {font-size:11px;gap:5px}
-  .civic-v2 .civic-shortcuts {gap:8px}
-  .civic-v2 .civic-shortcut {min-height:103px;font-size:11px;gap:8px;padding:10px 4px}
-  .civic-v2 .civic-shortcut-icon {width:40px;height:40px;font-size:18px}
-  .civic-v2 .civic-leadership {display:flex;flex-direction:column}
-  .civic-v2 .civic-leadership-art {order:-1;min-height:0;height:230px;background-size:auto 135%;background-position:right center}
-  .civic-v2 .civic-leadership-art img {height:100%;width:100%;max-width:280px}
-  .civic-v2 .civic-leadership-copy {padding:24px 22px}
-  html body.civic-v2 .civic-leadership h2 {font-size:28px!important}
-  .civic-v2 .civic-leadership-copy>p:not(.civic-caption) {font-size:14px}
-  .civic-v2 .civic-information {grid-template-columns:1fr}
-  html body.civic-v2 .portal-shell>.services-section {padding:22px 15px!important}
-  html body.civic-v2 #serviceGrid {grid-template-columns:1fr!important;gap:12px!important}
-  html body.civic-v2 #serviceGrid>.service-card {min-height:0!important;padding:17px!important}
-  html body.civic-v2 .bottom-nav {display:flex!important;background:#fff!important;border-top:1px solid #dce1e7!important}
-  html body.civic-v2 .bottom-nav a {color:var(--civic-navy)!important}
-  html body.civic-v2 .bottom-nav a.active {color:var(--civic-blue)!important}
-  html body.civic-v2 .kd-shared-footer {padding-bottom:85px!important}
-}
-@media(max-width:360px){
-  .civic-v2 .civic-shortcuts {grid-template-columns:repeat(2,minmax(0,1fr))}
-  .civic-v2 .civic-hero-copy {padding-inline:17px}
-  .civic-v2 .civic-search>i {display:none}
-  .civic-v2 .civic-hero-actions {flex-direction:column;align-items:stretch;width:100%}
-  html body.civic-v2 .brand strong {font-size:14px!important}
-  html body.civic-v2 .kd-utility-name i {display:none}
-}
-@media(prefers-reduced-motion:reduce){.civic-v2 .civic-button,.civic-v2 .civic-shortcut {transition:none}}
-
-/* App-inspired cards, large touch targets and compact mobile dashboard. */
-.civic-v2 .civic-hero,
-.civic-v2 .civic-leadership {border-radius:20px}
-.civic-v2 .civic-quick-panel,
-.civic-v2 .civic-info-card {
-  border-radius:22px;
-  padding:32px;
-  border-color:#d9dfe6;
-  box-shadow:0 4px 16px rgba(11,44,84,.045);
-}
-.civic-v2 .civic-section-top {margin-bottom:26px}
-html body.civic-v2 .civic-section-top h2 {font-size:clamp(24px,2.2vw,33px)!important}
-.civic-v2 .civic-all-link {font-size:14px;min-height:44px;padding:6px 0}
-.civic-v2 .civic-shortcuts {gap:16px}
-.civic-v2 .civic-shortcut {
-  min-height:174px;
-  padding:20px 12px;
-  gap:15px;
-  border-radius:18px;
-  background:#f8fafd;
-  border:1px solid #dfe6ee;
-  font-size:15px;
-  font-weight:750;
-  box-shadow:0 3px 8px rgba(11,44,84,.045);
-  -webkit-tap-highlight-color:transparent;
-  transition:background .16s,border-color .16s,box-shadow .16s,transform .16s;
-}
-.civic-v2 .civic-shortcut-icon {
-  flex:0 0 76px;
-  width:76px;
-  height:76px;
-  border-radius:22px;
-  background:linear-gradient(145deg,#285e96,#0b2c54);
-  color:white;
-  font-size:32px;
-  box-shadow:0 5px 13px rgba(11,44,84,.16);
-}
-.civic-v2 .civic-shortcut-icon>i {color:inherit;font-size:inherit;line-height:1}
-.civic-v2 .civic-shortcut[href="emergency-contacts"] .civic-shortcut-icon {
-  background:linear-gradient(145deg,#c24b55,#9c2734);
-  box-shadow:0 5px 13px rgba(156,39,52,.16);
-}
-.civic-v2 .civic-shortcut[aria-disabled="true"] .civic-shortcut-icon {background:#77899d;box-shadow:none}
-.civic-v2 .civic-shortcut:not([aria-disabled="true"]):active {transform:scale(.97)}
-@media(hover:hover) {
-  .civic-v2 .civic-shortcut:not([aria-disabled="true"]):hover {
-    transform:translateY(-3px);
-    box-shadow:0 9px 22px rgba(11,44,84,.10);
-  }
-}
-html body.civic-v2 .portal-shell>.services-section {
-  border-radius:22px!important;
-  padding:34px!important;
-}
-html body.civic-v2 #serviceGrid {gap:20px!important}
+html body.civic-v2 #serviceGrid {display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:18px!important}
 html body.civic-v2 #serviceGrid>.service-card {
-  min-height:278px!important;
-  padding:26px!important;
-  border-radius:18px!important;
-  background:#fff!important;
-  gap:16px!important;
-  box-shadow:0 3px 8px rgba(11,44,84,.045)!important;
+  display:flex!important;flex-direction:column!important;min-width:0!important;min-height:248px!important;
+  padding:23px!important;gap:14px!important;background:#f8f9fb!important;color:var(--civic-text)!important;
+  border:1px solid var(--civic-line)!important;border-radius:12px!important;box-shadow:none!important;text-decoration:none!important;
 }
-html body.civic-v2 #serviceGrid .kd-aborlan-card-heading {min-height:68px!important;gap:15px!important}
-html body.civic-v2 #serviceGrid .kd-aborlan-card-heading strong {font-size:18px!important;line-height:1.3!important}
-html body.civic-v2 #serviceGrid .kd-aborlan-icon {
-  display:grid!important;
-  place-items:center!important;
-  width:68px!important;height:68px!important;flex:0 0 68px!important;
-  border-radius:19px!important;
-  font-size:29px!important;
-  background:linear-gradient(145deg,#285e96,#0b2c54)!important;
-  color:#fff!important;
-  box-shadow:0 4px 12px rgba(11,44,84,.14)!important;
-}
+html body.civic-v2 #serviceGrid>.service-card[hidden] {display:none!important}
+html body.civic-v2 #serviceGrid>.service-card:hover {border-color:#a7bdd3!important;background:#f2f6fa!important;transform:none!important}
+html body.civic-v2 #serviceGrid .kd-aborlan-card-heading {display:flex!important;align-items:center!important;gap:14px!important;min-height:60px!important;color:var(--civic-text)!important}
+html body.civic-v2 #serviceGrid .kd-aborlan-card-heading strong {font-size:17px!important;line-height:1.4!important;color:var(--civic-text)!important}
+html body.civic-v2 #serviceGrid .kd-aborlan-icon {display:grid!important;place-items:center!important;width:60px!important;height:60px!important;flex:0 0 60px!important;border-radius:15px!important;background:#e6eef8!important;color:var(--civic-blue)!important;font-size:27px!important}
 html body.civic-v2 #serviceGrid .kd-aborlan-icon i {font-size:inherit!important;color:inherit!important}
-html body.civic-v2 #serviceGrid .kd-aborlan-benefits {font-size:15px!important}
-html body.civic-v2 #serviceGrid .kd-aborlan-footer {font-size:13px!important;min-height:44px!important}
-.civic-v2 .civic-info-card .civic-section-top {margin-bottom:18px}
-.civic-v2 .civic-facts>div,.civic-v2 .civic-link-list a {min-height:86px;gap:16px}
-.civic-v2 .civic-fact-icon,.civic-v2 .civic-link-list a>i:first-child {
-  flex:0 0 56px;width:56px;height:56px;border-radius:16px;
-  font-size:24px;background:#e9f0f8;color:#0b2c54;
-}
-.civic-v2 .civic-facts strong,.civic-v2 .civic-link-list a>span {font-size:16px}
-html body.civic-v2 .kd-emergency-banner,html body.civic-v2 .kd-live-card {border-radius:20px!important}
-html body.portal-home-page.civic-v2 .kd-emergency-direct-grid .kd-direct-hotline {
-  min-height:210px!important;border-radius:18px!important;padding:20px 12px!important;
-}
-html body.portal-home-page.civic-v2 .kd-direct-hotline .kd-direct-icon {
-  width:76px!important;height:76px!important;font-size:29px!important;
-}
+html body.civic-v2 #serviceGrid .kd-aborlan-benefits {font-size:14px!important;line-height:1.8!important;color:#465b72!important}
+html body.civic-v2 #serviceGrid .kd-aborlan-footer {margin-top:auto!important;font-size:13px!important;line-height:1.4!important;color:var(--civic-blue)!important;background:transparent!important;border-top:1px solid #dce1e7!important;border-radius:0!important;padding:13px 0 0!important;min-height:44px!important}
+html body.civic-v2 #serviceGrid .kd-service-disabled {opacity:.65!important;cursor:default!important}
+/* Larger existing local-photo feature, emergency contacts, and live city information. */
+.civic-v2 .civic-leadership {display:grid;grid-template-columns:minmax(0,57%) minmax(0,43%);min-height:280px;border-radius:12px;overflow:hidden;background:var(--civic-hero);color:white}
+.civic-v2 .civic-leadership-copy {padding:clamp(26px,3.6vw,50px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-width:0}
+.civic-v2 .civic-caption {font-size:14px;color:#b5cde7;font-weight:650;margin:0 0 10px}
+html body.civic-v2 .civic-leadership h2 {font-size:clamp(26px,2.8vw,39px)!important;line-height:1.17!important;font-weight:750!important;letter-spacing:-.035em!important;color:#fff!important;margin:0!important;text-align:left!important}
+.civic-v2 .civic-leadership-copy>p:not(.civic-caption) {font-size:15px;color:#e1eaf6;line-height:1.7;margin:16px 0 21px;max-width:640px}
+.civic-v2 .civic-button {display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 19px;font-size:13px;font-weight:750;text-decoration:none;border:1px solid transparent;border-radius:7px;line-height:1.2;transition:background .15s,color .15s}
+.civic-v2 .civic-button-light {background:#fff;color:var(--civic-navy)}
+.civic-v2 .civic-button-light:hover {background:#e3edf8;color:var(--civic-deep)}
+.civic-v2 .civic-leadership-art {display:flex;align-items:flex-end;justify-content:center;position:relative;isolation:isolate;min-height:280px;background:linear-gradient(90deg,#1c3a60,rgba(28,58,96,.74) 34%,rgba(28,58,96,.4)),url('header-koronadal.png') right center/auto 115% no-repeat}
+.civic-v2 .civic-leadership-art img {display:block;width:80%;height:100%;max-height:345px;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 8px 20px #051d3e70)}
+html body.civic-v2 .kd-emergency-banner {border-radius:12px!important;background:white!important;border:1px solid var(--civic-line)!important;box-shadow:none!important}
+html body.portal-home-page.civic-v2 .kd-emergency-direct-grid .kd-direct-hotline {min-height:202px!important;border-radius:12px!important;padding:18px 12px!important;background:#fff!important}
+html body.portal-home-page.civic-v2 .kd-direct-hotline .kd-direct-icon {width:70px!important;height:70px!important;font-size:28px!important}
 html body.portal-home-page.civic-v2 .kd-direct-hotline strong {font-size:18px!important}
 html body.portal-home-page.civic-v2 .kd-direct-hotline small {font-size:12px!important}
 html body.portal-home-page.civic-v2 .kd-direct-hotline .kd-direct-call {min-height:44px!important;overflow-wrap:anywhere}
-html body.civic-v2 .civic-leadership .civic-button,
-html body.civic-v2 .civic-hero .civic-button {border-radius:13px;min-height:50px;font-size:14px}
-.civic-v2 .civic-search {border-radius:14px;min-height:60px}
-.civic-v2 .civic-search #submitSearch {border-radius:10px;min-height:46px}
+html body.civic-v2 .kd-live-card {border-radius:12px!important;box-shadow:none!important}
+html body.civic-v2 .kd-shared-footer {background:var(--civic-deep)!important}
+html body.civic-v2 .bottom-nav {display:none!important}
+html body.portal-home-page.civic-v2 .kd-floating-controls .kd-chat-widget .kd-chat-launcher {background:var(--civic-navy)!important;border-color:var(--civic-navy)!important;color:white!important}
 
-@media(max-width:1150px) {
-  .civic-v2 .civic-shortcuts {grid-template-columns:repeat(3,minmax(0,1fr))}
-  .civic-v2 .civic-shortcut {min-height:160px}
+/* Tablet retains the desktop dashboard while replacing navigation with a menu. */
+@media(max-width:1150px){
+  html body.portal-home-page.civic-v2 {--civic-gutter:24px}
+  html body.civic-v2 .header-inner {gap:13px!important}
+  html body.civic-v2 .desktop-nav {gap:1px!important}
+  html body.portal-home-page.civic-v2 .desktop-nav a {padding:11px 9px!important;font-size:12px!important}
+  .civic-v2 .civic-hero-inner {grid-template-columns:minmax(0,64%) minmax(0,36%)}
 }
-@media(max-width:900px) {
-  .civic-v2 .civic-quick-panel,.civic-v2 .civic-info-card {padding:24px}
-  html body.civic-v2 #serviceGrid>.service-card {padding:22px!important}
+@media(max-width:900px){
+  html body.portal-home-page.civic-v2 {--civic-gap:22px;--civic-gutter:20px}
+  html body.civic-v2 .header-inner {min-height:72px!important;justify-content:space-between!important}
+  html body.civic-v2 .brand img {width:49px!important;height:49px!important}
+  html body.civic-v2 .header-actions {display:flex!important;flex:none!important;align-items:center!important}
+  html body.portal-home-page.civic-v2 .menu-btn {display:grid!important;place-items:center!important;width:44px!important;height:44px!important;border:1px solid #ffffff42!important;border-radius:8px!important;color:#fff!important;background:#ffffff10!important;font-size:22px!important}
+  html body.civic-v2 .desktop-nav {display:none!important}
+  html body.portal-home-page.civic-v2.header-collapsed .desktop-nav {display:flex!important;flex-direction:column!important;align-items:stretch!important;position:absolute!important;top:100%!important;left:0!important;right:0!important;width:100%!important;background:var(--civic-navy)!important;border:1px solid #ffffff29!important;box-shadow:0 12px 22px #122e4e30!important;z-index:1250!important;padding:8px!important;border-radius:0 0 10px 10px!important}
+  html body.portal-home-page.civic-v2.header-collapsed .desktop-nav a {font-size:14px!important}
+  .civic-v2 .civic-hero-inner {min-height:250px}
+  .civic-v2 .civic-hero-copy {padding-block:26px}
+  .civic-v2 .civic-shortcut {min-height:175px}
+  .civic-v2 .civic-info-card {padding:20px}
+  html body.civic-v2 #serviceGrid {grid-template-columns:repeat(2,minmax(0,1fr))!important}
 }
-@media(max-width:640px) {
-  html body.portal-home-page.civic-v2 {--civic-gap:16px;--app-nav-height:80px}
-  html body.civic-v2 .portal-shell {width:calc(100% - 24px)!important;padding:12px 0 30px!important}
-  html body.civic-v2 .portal-shell>section {scroll-margin-top:115px}
-  html body.civic-v2 .portal-header {border-bottom:1px solid #dce4ed!important}
-  html body.civic-v2 .header-inner {min-height:74px!important}
-  html body.civic-v2 .brand strong {font-size:17px!important;letter-spacing:-.04em!important}
-  html body.civic-v2 .brand img {width:48px!important;height:48px!important}
-  html body.civic-v2 .menu-btn {border-radius:13px!important;background:#edf2f8!important}
-  /* Maintain the city picture while leaving space for shortcuts above the fold. */
-  .civic-v2 .civic-hero {position:relative;isolation:isolate;border-radius:22px}
-  .civic-v2 .civic-hero-copy {position:relative;z-index:1;padding:22px 18px 18px}
-  .civic-v2 .civic-hero-art {
-    position:absolute;z-index:-1;inset:0 0 auto auto;
-    width:72%;height:205px;min-height:0;
-    background-position:right 15%;
-    background-size:cover;
-  }
-  .civic-v2 .civic-hero-art::after {
-    background:linear-gradient(90deg,#0b2c54 0%,rgba(11,44,84,.88) 27%,rgba(11,44,84,.43) 75%,rgba(11,44,84,.24)),
-      linear-gradient(0deg,#0b2c54 0%,rgba(11,44,84,.84) 24%,transparent 70%);
-  }
-  .civic-v2 .civic-welcome {font-size:13px;margin-bottom:8px;color:#d5e5f6;max-width:100%}
-  html body.civic-v2 .civic-hero h1 {font-size:clamp(34px,8.8vw,46px)!important}
-  .civic-v2 .civic-lead {font-size:13px;line-height:1.55;margin-top:11px;max-width:100%}
-  .civic-v2 .civic-hero-actions {margin-top:15px;gap:8px;flex-wrap:wrap}
-  html body.civic-v2 .civic-hero .civic-button {min-height:44px;font-size:12px;padding:10px 12px;border-radius:11px}
-  .civic-v2 .civic-search {min-height:58px;margin-top:15px;gap:6px;padding:5px 5px 5px 11px}
-  .civic-v2 .civic-search input {min-height:42px}
-  .civic-v2 .civic-search #submitSearch {min-height:44px;padding:10px 12px}
-  .civic-v2 .civic-search #clearSearch {min-width:44px;min-height:44px;padding:7px}
-  .civic-v2 .civic-quick-panel,.civic-v2 .civic-info-card {border-radius:20px;padding:18px 14px}
-  .civic-v2 .civic-section-top {margin-bottom:15px;gap:8px}
-  html body.civic-v2 .civic-section-top h2 {font-size:23px!important}
+/* Phone: native-style header/greeting, two-column large service tiles, fixed tab bar. */
+@media(max-width:640px){
+  html body.portal-home-page.civic-v2 {--civic-gap:19px;--civic-gutter:15px;--app-nav-height:74px}
+  .civic-v2 .civic-desktop-text {display:none!important}
+  .civic-v2 .civic-mobile-text {display:inline}
+  html body.portal-home-page.civic-v2 .kd-utility {display:none!important}
+  html body.civic-v2 .header-inner {min-height:65px!important;padding:8px 0!important;gap:10px!important}
+  html body.civic-v2 .brand {gap:10px!important}
+  html body.civic-v2 .brand strong {font-size:17px!important;line-height:1.25!important}
+  html body.civic-v2 .brand small {display:none!important}
+  html body.civic-v2 .brand img {width:43px!important;height:43px!important}
+  html body.portal-home-page.civic-v2 .portal-shell {padding:0 0 28px!important}
+  html body.portal-home-page.civic-v2 .portal-shell>section {scroll-margin-top:78px}
+  .civic-v2 .civic-hero-inner {display:block;min-height:0;width:100%;isolation:isolate}
+  .civic-v2 .civic-hero-copy {padding:16px var(--civic-gutter) 21px;width:100%;position:relative;z-index:1}
+  html body.civic-v2 .civic-hero h1 {font-size:clamp(25px,6vw,32px)!important;max-width:100%;line-height:1.22!important}
+  .civic-v2 .civic-lead {font-size:14px;line-height:1.45;margin-top:6px;color:#e5edf7}
+  .civic-v2 .civic-hero-art {position:absolute;z-index:-1;inset:0 0 auto auto;width:61%;height:145px;min-height:0;opacity:.65;background-size:auto 180%;background-position:right 3%}
+  .civic-v2 .civic-hero-art::after {background:linear-gradient(90deg,#1c3a60 0%,rgba(28,58,96,.85) 25%,rgba(28,58,96,.33) 95%),linear-gradient(0deg,#1c3a60 0%,transparent 50%)}
+  .civic-v2 .civic-search {min-height:52px;margin-top:17px;border-radius:7px}
+  .civic-v2 .civic-search input {min-height:50px;padding:11px 12px;font-size:16px}
+  .civic-v2 .civic-search button {min-height:50px;min-width:44px}
+  .civic-v2 .civic-search #submitSearch {min-width:54px;padding:10px 15px}
+  .civic-v2 .civic-search #submitSearch span {display:none}
+  .civic-v2 .civic-search #submitSearch i {font-size:20px}
+  .civic-v2 .civic-section-top {margin-bottom:10px;gap:9px}
+  html body.civic-v2 .civic-section-top h2 {font-size:21px!important}
   .civic-v2 .civic-all-link {font-size:12px;gap:5px}
-  .civic-v2 .civic-shortcuts {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-  .civic-v2 .civic-shortcut {
-    min-height:150px;padding:16px 8px;gap:10px;
-    border-radius:17px;font-size:14px;line-height:1.35;
-  }
-  .civic-v2 .civic-shortcut-icon {flex:0 0 66px;width:66px;height:66px;border-radius:19px;font-size:29px}
-  html body.civic-v2 .portal-shell>.services-section {border-radius:20px!important;padding:20px 14px!important}
-  html body.civic-v2 #serviceGrid {gap:14px!important}
-  html body.civic-v2 #serviceGrid>.service-card {padding:20px!important;min-height:235px!important;gap:13px!important}
-  html body.civic-v2 #serviceGrid .kd-aborlan-icon {width:64px!important;height:64px!important;flex-basis:64px!important;border-radius:18px!important;font-size:27px!important}
+  .civic-v2 .civic-shortcuts {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .civic-v2 .civic-shortcut {min-height:135px;padding:15px 9px;gap:10px;align-items:center;justify-content:center;text-align:center;border-radius:11px}
+  .civic-v2 .civic-shortcut-icon {flex:0 0 62px;width:62px;height:62px;border-radius:15px;font-size:30px}
+  .civic-v2 .civic-shortcut-label {font-size:14px;font-weight:700;line-height:1.4}
+  .civic-v2 .civic-shortcut-description {display:none}
+  .civic-v2 .civic-information {grid-template-columns:1fr;gap:14px}
+  .civic-v2 .civic-info-card {padding:17px 15px;border-radius:11px}
+  .civic-v2 .civic-info-card .civic-section-top h2 {font-size:20px!important}
+  .civic-v2 .civic-facts>div,.civic-v2 .civic-link-list a {min-height:73px;gap:12px}
+  .civic-v2 .civic-fact-icon,.civic-v2 .civic-link-list a>i:first-child {flex-basis:46px;width:46px;height:46px;font-size:21px}
+  html body.portal-home-page.civic-v2 .portal-shell>.services-section {padding:18px 14px!important;border-radius:11px!important}
+  html body.civic-v2 #serviceGrid {grid-template-columns:1fr!important;gap:12px!important}
+  html body.civic-v2 #serviceGrid>.service-card {padding:18px!important;min-height:0!important;gap:13px!important}
+  html body.civic-v2 #serviceGrid .kd-aborlan-icon {width:60px!important;height:60px!important;flex-basis:60px!important;font-size:27px!important}
   html body.civic-v2 #serviceGrid .kd-aborlan-card-heading strong {font-size:17px!important}
-  .civic-v2 .civic-facts>div,.civic-v2 .civic-link-list a {min-height:80px;gap:12px}
-  .civic-v2 .civic-fact-icon,.civic-v2 .civic-link-list a>i:first-child {flex-basis:52px;width:52px;height:52px;font-size:23px}
-  .civic-v2 .civic-leadership {border-radius:20px}
-  html body.portal-home-page.civic-v2 .kd-emergency-direct-grid .kd-direct-hotline {min-height:208px!important;padding:15px 9px!important}
-  html body.portal-home-page.civic-v2 .kd-direct-hotline .kd-direct-icon {width:64px!important;height:64px!important;font-size:26px!important}
+  .civic-v2 .civic-leadership {display:flex;flex-direction:column;border-radius:11px}
+  .civic-v2 .civic-leadership-art {order:-1;min-height:0;height:220px;background-size:auto 135%;background-position:right center}
+  .civic-v2 .civic-leadership-art img {height:100%;width:100%;max-width:280px}
+  .civic-v2 .civic-leadership-copy {padding:23px 20px}
+  html body.civic-v2 .civic-leadership h2 {font-size:27px!important}
+  .civic-v2 .civic-leadership-copy>p:not(.civic-caption) {font-size:14px}
+  html body.portal-home-page.civic-v2 .kd-emergency-direct-grid .kd-direct-hotline {min-height:204px!important;padding:14px 8px!important}
+  html body.portal-home-page.civic-v2 .kd-direct-hotline .kd-direct-icon {width:62px!important;height:62px!important;font-size:26px!important}
   html body.portal-home-page.civic-v2 .kd-direct-hotline .kd-direct-call {font-size:12px!important}
-  /* Fixed application-style tab bar, including device safe area. */
   html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav {
     display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:0!important;
     position:fixed!important;inset:auto 0 0 0!important;width:100%!important;max-width:none!important;
     min-height:calc(var(--app-nav-height) + env(safe-area-inset-bottom,0px))!important;height:auto!important;
-    padding:7px 6px calc(7px + env(safe-area-inset-bottom,0px))!important;margin:0!important;
+    padding:5px 5px calc(5px + env(safe-area-inset-bottom,0px))!important;margin:0!important;
     background:#fff!important;border:0!important;border-top:1px solid #dce4ed!important;
-    border-radius:20px 20px 0 0!important;box-shadow:0 -5px 24px rgba(11,44,84,.10)!important;
+    border-radius:0!important;box-shadow:0 -4px 18px rgba(18,43,80,.08)!important;
     transform:none!important;z-index:1100!important;
   }
   html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab {
     display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;
-    min-width:0!important;width:100%!important;height:auto!important;min-height:60px!important;
-    padding:4px 1px!important;margin:0!important;gap:4px!important;
-    color:#53657a!important;background:transparent!important;border:0!important;border-radius:12px!important;box-shadow:none!important;
-    transform:none!important;text-decoration:none!important;-webkit-tap-highlight-color:transparent;
+    min-width:0!important;width:100%!important;height:auto!important;min-height:60px!important;padding:4px 1px!important;margin:0!important;gap:3px!important;
+    color:#53657a!important;background:transparent!important;border:0!important;border-radius:10px!important;box-shadow:none!important;transform:none!important;text-decoration:none!important;
+    -webkit-tap-highlight-color:transparent;
   }
   html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab>i {
-    display:grid!important;place-items:center!important;width:48px!important;height:34px!important;
-    min-width:0!important;min-height:0!important;
-    font-size:23px!important;line-height:1!important;margin:0!important;padding:0!important;
-    color:inherit!important;background:transparent!important;border:0!important;border-radius:18px!important;box-shadow:none!important;transform:none!important;
+    display:grid!important;place-items:center!important;width:46px!important;height:32px!important;min-width:0!important;min-height:0!important;
+    font-size:22px!important;line-height:1!important;margin:0!important;padding:0!important;color:inherit!important;background:transparent!important;border:0!important;border-radius:16px!important;box-shadow:none!important;transform:none!important;
   }
-  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab>span {
-    display:block!important;color:inherit!important;font-size:11px!important;font-weight:650!important;line-height:1.25!important;margin:0!important;
-  }
+  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab>span {display:block!important;color:inherit!important;font-size:11px!important;font-weight:650!important;line-height:1.25!important;margin:0!important}
   html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab.active,
-  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab[aria-current="location"] {color:#0b2c54!important}
+  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab[aria-current="location"] {color:var(--civic-navy)!important}
   html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab.active>i,
-  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab[aria-current="location"]>i {background:#e0eaf6!important;color:#0b2c54!important}
+  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab[aria-current="location"]>i {background:#e7eff9!important;color:var(--civic-navy)!important}
   html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab.active>span,
   html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab[aria-current="location"]>span {font-weight:800!important}
   html body.portal-home-page.civic-v2 .kd-shared-footer {padding-bottom:calc(var(--app-nav-height) + 20px + env(safe-area-inset-bottom,0px))!important}
-  html body.portal-home-page.civic-v2 .kd-floating-controls {
-    bottom:calc(var(--app-nav-height) + 14px + env(safe-area-inset-bottom,0px))!important;right:12px!important;z-index:1200!important;
-  }
-  html body.portal-home-page.civic-v2 .kd-floating-controls .kd-chat-panel:not([hidden]) {
-    max-height:calc(100vh - var(--app-nav-height) - 94px)!important;
-    max-height:calc(100dvh - var(--app-nav-height) - 94px - env(safe-area-inset-bottom,0px))!important;
-  }
-  html body.portal-home-page.civic-v2 .kd-floating-controls .kd-chat-widget .kd-chat-launcher {
-    background:#0b2c54!important;border-color:#0b2c54!important;color:#fff!important;
-    min-height:48px!important;border-radius:25px!important;box-shadow:0 6px 18px rgba(11,44,84,.23)!important;
-  }
+  html body.portal-home-page.civic-v2 .kd-floating-controls {bottom:calc(var(--app-nav-height) + 12px + env(safe-area-inset-bottom,0px))!important;right:12px!important;z-index:1200!important}
+  html body.portal-home-page.civic-v2 .kd-floating-controls .kd-chat-panel:not([hidden]) {max-height:calc(100vh - var(--app-nav-height) - 94px)!important;max-height:calc(100dvh - var(--app-nav-height) - 94px - env(safe-area-inset-bottom,0px))!important}
+  html body.portal-home-page.civic-v2 .kd-floating-controls .kd-chat-widget .kd-chat-launcher {min-height:48px!important;border-radius:25px!important;box-shadow:0 6px 18px rgba(18,43,80,.22)!important}
 }
-@media(max-width:360px) {
-  .civic-v2 .civic-hero-copy {padding:20px 15px 16px}
-  .civic-v2 .civic-hero-actions {flex-direction:row;align-items:center;width:auto}
-  .civic-v2 .civic-shortcuts {gap:10px}
-  .civic-v2 .civic-shortcut {min-height:140px;font-size:13px}
-  .civic-v2 .civic-shortcut-icon {width:60px;height:60px;flex-basis:60px;font-size:26px}
+@media(max-width:360px){
+  html body.portal-home-page.civic-v2 {--civic-gutter:12px}
   html body.civic-v2 .brand strong {font-size:15px!important}
+  .civic-v2 .civic-shortcut {min-height:126px;padding:12px 7px}
+  .civic-v2 .civic-shortcut-icon {width:57px;height:57px;flex-basis:57px;font-size:27px}
+  .civic-v2 .civic-shortcut-label {font-size:13px}
+  .civic-v2 .civic-search #submitSearch {min-width:50px;padding:10px 12px}
   html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab>i {font-size:21px!important;width:42px!important}
   html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab>span {font-size:10px!important}
 }
-@media(prefers-reduced-motion:reduce) {
-  .civic-v2 .civic-shortcut {transition:none!important;transform:none!important}
-}
+@media(prefers-reduced-motion:reduce){.civic-v2 .civic-button,.civic-v2 .civic-shortcut {transition:none!important;transform:none!important}}
