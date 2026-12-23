@@ -472,9 +472,16 @@ html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading {
   html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading {font-size:clamp(25px,6.8vw,33px)!important;line-height:1.2!important}
 }
 
-/* Use the desktop city artwork for the welcome background. Keep the
-   separate City Hall photograph in the Explore 3D preview. */
+/* One continuous city artwork backdrop extends from the welcome section
+   under the standalone header. The navigation frame has no attached image. */
 html body.portal-home-page.civic-v2 .portal-shell>.civic-hero {
+  position:relative!important;isolation:isolate;overflow:visible!important;background:transparent!important;
+  --kd-home-header-height:104px;
+}
+html body.portal-home-page.civic-v2 .portal-shell>.civic-hero::before {
+  content:""!important;display:block!important;position:absolute!important;
+  inset:calc(-1 * var(--kd-home-header-height)) 0 0 0!important;
+  z-index:-1!important;pointer-events:none!important;
   background:linear-gradient(90deg,#0c2345f2 0%,#102b4fe8 31%,#17365ac9 53%,#193b6585 77%,#122b5059 100%),url('desktop.png') center 46%/cover no-repeat!important;
 }
 html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading .civic-title-line {display:block;font-size:clamp(25px,2.6vw,43px);line-height:1.22;letter-spacing:-.035em}
@@ -487,6 +494,9 @@ html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading .civic-title-cit
 html body.portal-home-page.civic-v2 .civic-tour-preview {border-color:#a9c9ed66;box-shadow:0 12px 30px #0a1d3755}
 @media(max-width:640px){
   html body.portal-home-page.civic-v2 .portal-shell>.civic-hero {
+    --kd-home-header-height:84px;
+  }
+  html body.portal-home-page.civic-v2 .portal-shell>.civic-hero::before {
     background:linear-gradient(155deg,#0d2645ec 0%,#122b50dc 48%,#16395b9c 100%),url('desktop.png') 62% center/cover no-repeat!important;
   }
   html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading .civic-title-line {font-size:clamp(23px,6.1vw,31px);line-height:1.24}
