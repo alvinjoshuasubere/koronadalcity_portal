@@ -55,7 +55,7 @@ if (is_array($officialsData)) {
 
 <link rel="stylesheet" href="city-portal.css?v=20261119-17" />
   <link rel="stylesheet" href="civic-redesign.css?v=20261223-15" />
-  <link rel="stylesheet" href="portal-theme.css?v=20261223-8">
+  <link rel="stylesheet" href="portal-theme.css?v=20261223-9">
 </head>
 
 <body class="portal-home-page civic-v2">
@@ -461,6 +461,7 @@ if (is_array($officialsData)) {
         if (!welcomeHeader || !welcomeHero) return;
         var headerHeight = Math.ceil(welcomeHeader.getBoundingClientRect().height);
         welcomeHero.style.setProperty('--kd-home-header-height', headerHeight + 'px');
+        body.style.setProperty('--kd-home-nav-offset', (headerHeight + 8) + 'px');
       }
       alignWelcomeBackdrop();
       window.addEventListener('resize', alignWelcomeBackdrop, { passive: true });
