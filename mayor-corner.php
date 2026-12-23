@@ -29,7 +29,7 @@ function mcInitials($name) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#122b50">
+    <meta name="theme-color" content="#f4c7df">
     <title>Mayor's Corner — Koronadal City</title>
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,12 +38,13 @@ function mcInitials($name) {
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 
   <link rel="stylesheet" href="city-portal.css?v=20261120-9" />
-  <link rel="stylesheet" href="portal-theme.css?v=20261223-3">
+  <link rel="stylesheet" href="portal-theme.css?v=20261223-4">
 </head>
 <body class="mc-page">
 
 <!-- Navbar -->
-<nav class="nav" id="nav">
+<nav class="nav kd-rounded-header" id="nav" aria-label="Portal navigation">
+    <div class="kd-header-frame">
     <a href="./" class="nav-brand">
         <img src="Logo.png" alt="Koronadal City">
         <div class="nav-brand-text">
@@ -55,6 +56,7 @@ function mcInitials($name) {
       <a href="./"><i class="fas fa-house" aria-hidden="true"></i><span>Home</span></a><a href="./#services"><i class="fas fa-grip" aria-hidden="true"></i><span>Services</span></a><a href="mayor-corner" class="active" aria-current="page"><i class="fas fa-landmark" aria-hidden="true"></i><span>Mayor's Corner</span></a><a href="city-officials"><i class="fas fa-users" aria-hidden="true"></i><span>Leadership</span></a><a href="emergency-contacts" class="kd-nav-emergency"><i class="fas fa-phone-volume" aria-hidden="true"></i><span>Emergency</span></a>
     </div>
     <label class="kd-page-select"><i class="fas fa-compass" aria-hidden="true"></i><span class="kd-sr-only">Go to page</span><select aria-label="Go to page" onchange="if(this.value) window.location.href=this.value"><option value="">Go to page</option><option value="./">Home</option><option value="./#services">Online Services</option><option value="mayor-corner" selected>Mayor's Corner</option><option value="city-officials">City Leadership</option><option value="emergency-contacts">Emergency Contacts</option><option value="./#city-info">City &amp; Barangay Info</option></select></label>
+    </div>
 </nav>
 
 <!-- Mayor's Corner signature banner -->
@@ -111,53 +113,53 @@ function mcInitials($name) {
                 <p>Mayor Erlinda “Bing” Pabi-Araquil brings together experience in broadcast journalism and local government. From her broadcasting career beginning in 1993 to her service as a three-term city councilor and later City Vice Mayor, her work has centered on connecting with communities and addressing the concerns of Koronadaleños.</p>
             </div>
 
-            <div class="formal-section">
-                <div class="formal-heading">
-                    <div class="formal-heading-text"><span class="hl">Educational</span> Background</div>
-                    <div class="formal-heading-line"></div>
+            <section class="formal-section mc-biography-section" aria-labelledby="mcBioEducation">
+                <h3 class="mc-bio-section-title" id="mcBioEducation">Educational Background</h3>
+                <div class="formal-card mc-bio-card">
+                    <ul class="mc-bio-bullets">
+                        <li><strong>Bachelor of Science in Development Communication</strong>, major in Broadcasting.</li>
+                        <li><strong>Master in Development Management and Governance.</strong></li>
+                        <li><strong>Doctor in Public Administration.</strong></li>
+                    </ul>
                 </div>
-                <div class="formal-card">
-                    <p>A graduate of <strong>Bachelor of Science in Development Communication major in Broadcasting</strong>.</p>
-                    <p>A Masters Degree holder in <strong>Master in Development Management and Governance</strong>, and a <strong>Doctor in Public Administration</strong>.</p>
-                </div>
-            </div>
+            </section>
 
-            <div class="formal-section">
-                <div class="formal-heading">
-                    <div class="formal-heading-text"><span class="hl">Broadcasting</span> Career</div>
-                    <div class="formal-heading-line"></div>
+            <section class="formal-section mc-biography-section" aria-labelledby="mcBioBroadcasting">
+                <h3 class="mc-bio-section-title" id="mcBioBroadcasting">Broadcasting Career</h3>
+                <div class="formal-card mc-bio-card">
+                    <ul class="mc-bio-bullets">
+                        <li>Professional broadcast journalist who began her radio broadcasting career in <strong>1993</strong> as news director and reporter/anchor at <strong>RMN Radio Mindanao Network</strong>.</li>
+                        <li>Worked as a reporter, anchor and news director at <strong>Bombo Radyo Philippines</strong>.</li>
+                        <li>Later joined <strong>GMA Super Radyo</strong>.</li>
+                        <li>Known as <strong>BRIGADA BING</strong>, one of the Brigada Group’s broadcast icons for more than a decade.</li>
+                    </ul>
                 </div>
-                <div class="formal-card">
-                    <p>She is a professional Broadcast Journalist for many years now. She started her radio broadcast career in <strong>1993</strong> as News Director and Reporter/Anchor at <strong>RMN Radio Mindanao Network</strong>.</p>
-                    <p>She also worked as a reporter/anchor/news director at <strong>Bombo Radyo Philippines</strong> and later as part of <strong>GMA Super Radyo</strong>.</p>
-                    <p>She is also more popularly known as <strong>BRIGADA BING</strong> since she is one of the Brigada Group's broadcast icons, having been part of it for more than a decade.</p>
-                </div>
-            </div>
+            </section>
 
-            <div class="formal-section">
-                <div class="formal-heading">
-                    <div class="formal-heading-text"><span class="hl">Personal</span> Life</div>
-                    <div class="formal-heading-line"></div>
+            <section class="formal-section mc-biography-section" aria-labelledby="mcBioPersonal">
+                <h3 class="mc-bio-section-title" id="mcBioPersonal">Personal Life</h3>
+                <div class="formal-card mc-bio-card">
+                    <ul class="mc-bio-bullets">
+                        <li>Wife of <strong>Atty. Phinney Araquil</strong>.</li>
+                        <li>Mother of two daughters, <strong>Kathleen</strong> and <strong>Katrina Charm</strong>.</li>
+                    </ul>
                 </div>
-                <div class="formal-card">
-                    <p>A wife to <strong>Atty. Phinney Araquil</strong> and a loving mother to two bright and pretty daughters, <strong>Kathleen</strong> and <strong>Katrina Charm</strong>.</p>
-                </div>
-            </div>
+            </section>
 
-            <div class="formal-section">
-                <div class="formal-heading">
-                    <div class="formal-heading-text"><span class="hl">Public Service</span> Journey</div>
-                    <div class="formal-heading-line"></div>
+            <section class="formal-section mc-biography-section" aria-labelledby="mcBioPublicService">
+                <h3 class="mc-bio-section-title" id="mcBioPublicService">Public Service Journey</h3>
+                <div class="formal-card mc-bio-card">
+                    <ul class="mc-bio-bullets">
+                        <li>Served as a <strong>three-term City Councilor</strong> of Koronadal and advocated for the needs of the people.</li>
+                        <li>Served as <strong>City Vice Mayor</strong> before assuming office as Mayor, demonstrating leadership and dedication to the welfare of her constituents.</li>
+                        <li>Supported community initiatives for <strong>social development, economic growth, and environmental sustainability</strong>.</li>
+                        <li>Advocated for <strong>women’s rights, children’s welfare, and the empowerment of marginalized sectors</strong>.</li>
+                        <li>Committed to building on the previous administration’s achievements toward a prosperous, inclusive and sustainable Koronadal.</li>
+                        <li>Prioritizes infrastructure, public services, economic development, environmental protection and community engagement.</li>
+                        <li>Listens to citizens’ concerns and promotes collaboration and partnership across all sectors of society.</li>
+                    </ul>
                 </div>
-                <div class="formal-letter">
-                    <p>A defender of the masses, a <strong>three-term Councilor</strong> of the City of Koronadal. Her guiding principle as the former Vice Mayor of the City of Koronadal is&hellip;</p>
-                    <p>Mayor Araquil brings with her a wealth of experience in public service and a deep commitment to the welfare of the people of Koronadal. Prior to assuming the role of Mayor, she served as the <strong>City Vice Mayor</strong>, where she demonstrated strong leadership, dedication, and a passion for making a positive difference in the lives of her constituents.</p>
-                    <p>Throughout her career, Mayor Araquil has been actively involved in various community initiatives and projects aimed at promoting <strong>social development</strong>, <strong>economic growth</strong>, and <strong>environmental sustainability</strong>. She has been a strong advocate for women's rights, children's welfare, and the empowerment of marginalized sectors of society.</p>
-                    <p>As the new Mayor of Koronadal City, Mayor Araquil is committed to building on the progress and achievements of the previous administration and working towards a more prosperous, inclusive, and sustainable future for the city.</p>
-                    <p>She has outlined a clear vision and agenda for the city, which includes priorities such as improving infrastructure, enhancing public services, promoting economic development, protecting the environment, and strengthening community engagement.</p>
-                    <p>Mayor Araquil is a leader who listens to the voices of the people and is dedicated to working with them to address their needs and concerns. She believes in the power of collaboration and partnership, and she is committed to working with all sectors of society to achieve the shared goals and aspirations of the people of Koronadal City.</p>
-                </div>
-            </div>
+            </section>
 
             <div class="formal-quote">
                 <div class="formal-quote-text">EPADAYON ANG KANAMI SANG BAGONG KORONADAL&hellip;</div>

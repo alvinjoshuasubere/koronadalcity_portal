@@ -39,7 +39,7 @@ if (is_array($officialsData)) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#122b50" />
+  <meta name="theme-color" content="#f4c7df" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Koronadal City" />
@@ -55,7 +55,7 @@ if (is_array($officialsData)) {
 
 <link rel="stylesheet" href="city-portal.css?v=20261119-17" />
   <link rel="stylesheet" href="civic-redesign.css?v=20261223-8" />
-  <link rel="stylesheet" href="portal-theme.css?v=20261223-1">
+  <link rel="stylesheet" href="portal-theme.css?v=20261223-4">
 </head>
 
 <body class="portal-home-page civic-v2">
@@ -67,8 +67,8 @@ if (is_array($officialsData)) {
           id="kdLiveTime" class="kd-header-time">--:-- --</time></div>
     </div>
   </div>
-  <header class="portal-header" id="portalHeader">
-    <div class="header-inner"><a class="brand" href="#home"><img src="Logo.png"
+  <header class="portal-header kd-rounded-header" id="portalHeader">
+    <div class="header-inner kd-header-frame"><a class="brand" href="#home"><img src="Logo.png"
           alt="City of Koronadal official seal"><span><strong>Koronadal Digital Gateway</strong><small>City of Koronadal
             Online Services</small></span></a>
       <nav class="desktop-nav" id="desktopNav" aria-label="Main navigation"><a href="#home" class="active"

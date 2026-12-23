@@ -56,18 +56,18 @@ function officialPhoto(array $official): string {
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#122b50">
+<meta name="theme-color" content="#f4c7df">
 <title>City Government & Officials | City of Koronadal</title>
 <meta name="description" content="Know the executive and legislative branches and elected officials of the City Government of Koronadal.">
 <link rel="icon" href="favicon.ico">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
   <link rel="stylesheet" href="city-portal.css?v=20261120-9" />
-  <link rel="stylesheet" href="portal-theme.css?v=20261223-1">
+  <link rel="stylesheet" href="portal-theme.css?v=20261223-4">
 </head>
 <body class="officials-page civic-government-page">
-<header class="cg-header">
-  <div class="cg-header-in">
+<header class="cg-header kd-rounded-header">
+  <div class="cg-header-in kd-header-frame">
     <a href="./" class="cg-brand"><img src="Logo.png" alt="City of Koronadal seal"><span><strong>City Government of Koronadal</strong><small>Government and elected officials</small></span></a>
     <nav class="cg-nav" aria-label="Main navigation"><a href="./"><i class="fas fa-house" aria-hidden="true"></i><span>Home</span></a><a href="./#services"><i class="fas fa-grip" aria-hidden="true"></i><span>Services</span></a><a href="mayor-corner"><i class="fas fa-landmark" aria-hidden="true"></i><span>Mayor's Corner</span></a><a href="city-officials" class="active" aria-current="page"><i class="fas fa-users" aria-hidden="true"></i><span>Leadership</span></a><a href="emergency-contacts" class="kd-nav-emergency"><i class="fas fa-phone-volume" aria-hidden="true"></i><span>Emergency</span></a></nav>
     <label class="kd-page-select"><i class="fas fa-compass" aria-hidden="true"></i><span class="kd-sr-only">Go to page</span><select aria-label="Go to page" onchange="if(this.value) window.location.href=this.value"><option value="">Go to page</option><option value="./">Home</option><option value="./#services">Online Services</option><option value="mayor-corner">Mayor's Corner</option><option value="city-officials" selected>City Leadership</option><option value="emergency-contacts">Emergency Contacts</option><option value="./#city-info">City &amp; Barangay Info</option></select></label>
