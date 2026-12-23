@@ -39,7 +39,7 @@ if (is_array($officialsData)) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#f4c7df" />
+  <meta name="theme-color" content="#122b50" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Koronadal City" />
@@ -55,7 +55,7 @@ if (is_array($officialsData)) {
 
 <link rel="stylesheet" href="city-portal.css?v=20261119-17" />
   <link rel="stylesheet" href="civic-redesign.css?v=20261223-8" />
-  <link rel="stylesheet" href="portal-theme.css?v=20261223-4">
+  <link rel="stylesheet" href="portal-theme.css?v=20261223-5">
 </head>
 
 <body class="portal-home-page civic-v2">
