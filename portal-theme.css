@@ -225,3 +225,95 @@ html body.mc-page .kd-live-section .kd-weather-card{border-color:var(--mc-line)!
 /* Shared developer attribution: legible and consistent on every page. */
 html body .kd-shared-footer-bottom .kd-shared-footer-developer{font:600 12px/1.5 Sora,system-ui,sans-serif!important;color:#d6e5f6!important}
 html body .tour-footer{width:100%;padding:18px 20px;border-top:1px solid #ffffff24;background:var(--portal-header-navy);color:#d6e5f6;text-align:center;font:600 12px/1.5 system-ui,sans-serif}
+
+/* Mayor's Corner: the EPA framework and development sectors are distinct card groups. */
+html body.mc-page .tabs-section :is(.mc-governance-section,.mc-sectors-section){margin:clamp(36px,5vw,60px) 0!important;min-width:0!important}
+html body.mc-page .tabs-section :is(.mc-governance-section,.mc-sectors-section) .formal-heading {
+  display:flex!important;flex-direction:column!important;align-items:center!important;gap:13px!important;
+  margin:0 auto 27px!important;padding:0!important;text-align:center!important;
+}
+html body.mc-page .tabs-section :is(.mc-governance-section,.mc-sectors-section) .formal-heading-text{
+  margin:0!important;padding:0!important;font:800 clamp(24px,3.1vw,37px)/1.19 Sora,system-ui,sans-serif!important;letter-spacing:-.035em!important;
+}
+html body.mc-page .tabs-section :is(.mc-governance-section,.mc-sectors-section) .formal-heading-line{
+  width:82px!important;max-width:82px!important;height:4px!important;min-height:4px!important;flex:none!important;
+  border:0!important;border-radius:999px!important;background:linear-gradient(90deg,#e5a9c7,#a7336b)!important;
+}
+/* Three equal columns on desktop; each pillar has its own prominent E, P or A header. */
+html body.mc-page .tabs-section .mc-governance-section .epa-grid{
+  display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:clamp(13px,1.8vw,22px)!important;align-items:stretch!important;margin:0!important;width:100%!important;min-width:0!important;
+}
+html body.mc-page .tabs-section .mc-governance-section .epa-card{
+  --pillar-dark:#76264e;--pillar-light:#a93b73;
+  display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:0!important;
+  min-width:0!important;width:auto!important;height:100%!important;padding:0!important;margin:0!important;
+  overflow:hidden!important;border:1px solid #edcadd!important;border-radius:20px!important;background:#fff!important;
+  box-shadow:0 10px 28px #7c24500d!important;box-sizing:border-box!important;
+}
+html body.mc-page .tabs-section .mc-governance-section .epa-p{--pillar-dark:#8b2c5a;--pillar-light:#b84a82}
+html body.mc-page .tabs-section .mc-governance-section .epa-a{--pillar-dark:#65213f;--pillar-light:#953969}
+html body.mc-page .tabs-section .mc-governance-section .epa-letter-box{
+  display:grid!important;place-items:center!important;position:relative!important;
+  width:100%!important;height:clamp(100px,12vw,140px)!important;min-height:100px!important;flex:none!important;
+  border:0!important;border-radius:0!important;margin:0!important;padding:0!important;
+  color:white!important;background:radial-gradient(circle at 90% 12%,#fff2 0%,transparent 43%),linear-gradient(135deg,var(--pillar-dark),var(--pillar-light))!important;
+  font:850 clamp(58px,6vw,85px)/1 Sora,system-ui,sans-serif!important;letter-spacing:-.045em!important;
+}
+html body.mc-page .tabs-section .mc-governance-section .epa-letter-box::after{
+  content:"";position:absolute;bottom:13px;left:50%;transform:translateX(-50%);width:42px;height:3px;background:#ffffff80;border-radius:999px;
+}
+html body.mc-page .tabs-section .mc-governance-section .epa-card .epa-body{
+  display:flex!important;flex-direction:column!important;align-items:stretch!important;flex:1 1 auto!important;
+  min-width:0!important;padding:clamp(19px,2.1vw,28px)!important;text-align:left!important;
+}
+html body.mc-page .tabs-section .mc-governance-section .epa-body h3{
+  font:800 clamp(16px,1.6vw,21px)/1.3 Sora,system-ui,sans-serif!important;color:var(--mc-rose-ink)!important;
+  margin:0 0 13px!important;min-height:2.6em!important;letter-spacing:-.025em!important;text-align:center!important;overflow-wrap:normal!important;
+}
+html body.mc-page .tabs-section .mc-governance-section .epa-body p{
+  margin:0!important;font-size:clamp(13px,1.15vw,15px)!important;line-height:1.72!important;overflow-wrap:break-word!important;text-align:left!important;
+}
+/* Five equal-width sector cards: three above and two centred below on desktop. */
+html body.mc-page .tabs-section .mc-sectors-section .sectors-grid {
+  display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:clamp(13px,1.8vw,22px)!important;
+  align-items:stretch!important;width:100%!important;margin:0!important;padding:0!important;min-width:0!important;
+}
+html body.mc-page .tabs-section .mc-sectors-section .sector-card {
+  grid-column:span 2;display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:0!important;
+  min-width:0!important;width:auto!important;height:100%!important;margin:0!important;padding:clamp(21px,2.45vw,31px)!important;
+  border:1px solid #edcadd!important;border-top:4px solid #b64079!important;border-radius:18px!important;
+  background:linear-gradient(145deg,#fff4f9 0%,#fff 52%)!important;box-shadow:0 9px 27px #7c24500d!important;
+  text-align:left!important;box-sizing:border-box!important;
+}
+html body.mc-page .tabs-section .mc-sectors-section .sector-card:nth-child(4){grid-column:2 / span 2}
+html body.mc-page .tabs-section .mc-sectors-section .sector-card:nth-child(5){grid-column:4 / span 2}
+html body.mc-page .tabs-section .mc-sectors-section .sector-card .sector-icon{
+  display:grid!important;place-items:center!important;width:68px!important;height:68px!important;min-width:68px!important;flex:none!important;
+  margin:0 0 19px!important;padding:0!important;border-radius:19px!important;background:#f9dfeb!important;border:1px solid #efc8db!important;color:#8c2958!important;
+}
+html body.mc-page .tabs-section .mc-sectors-section .sector-card .sector-icon i{font-size:30px!important;line-height:1!important;color:#8c2958!important}
+html body.mc-page .tabs-section .mc-sectors-section .sector-card h3{
+  font:800 clamp(17px,1.75vw,22px)/1.33 Sora,system-ui,sans-serif!important;color:var(--mc-rose-ink)!important;
+  margin:0 0 12px!important;letter-spacing:-.025em!important;overflow-wrap:break-word!important;
+}
+html body.mc-page .tabs-section .mc-sectors-section .sector-card p{
+  margin:0!important;font-size:clamp(13px,1.15vw,15px)!important;line-height:1.7!important;color:var(--mc-text)!important;text-align:left!important;
+}
+@media(max-width:840px){
+  html body.mc-page .tabs-section .mc-governance-section .epa-grid{
+    grid-template-columns:minmax(0,1fr)!important;gap:16px!important;
+  }
+  html body.mc-page .tabs-section .mc-governance-section .epa-letter-box{height:105px!important}
+  html body.mc-page .tabs-section .mc-governance-section .epa-body h3{min-height:0!important;font-size:20px!important;text-align:left!important}
+  html body.mc-page .tabs-section .mc-sectors-section .sectors-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important}
+  html body.mc-page .tabs-section .mc-sectors-section .sector-card:nth-child(n){grid-column:auto;width:100%!important}
+  html body.mc-page .tabs-section .mc-sectors-section .sector-card:last-child{grid-column:1 / -1;justify-self:center;width:calc((100% - 14px)/2)!important}
+}
+@media(max-width:540px){
+  html body.mc-page .tabs-section :is(.mc-governance-section,.mc-sectors-section) .formal-heading{margin-bottom:20px!important}
+  html body.mc-page .tabs-section .mc-sectors-section .sectors-grid{grid-template-columns:minmax(0,1fr)!important}
+  html body.mc-page .tabs-section .mc-sectors-section .sector-card:nth-child(n){grid-column:auto;width:100%!important}
+  html body.mc-page .tabs-section .mc-sectors-section .sector-card .sector-icon{width:60px!important;height:60px!important;min-width:60px!important}
+  html body.mc-page .tabs-section .mc-sectors-section .sector-card{padding:22px!important}
+}
