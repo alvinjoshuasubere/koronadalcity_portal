@@ -2,7 +2,7 @@
    Loaded after the legacy page styles so the navigation stays consistent. */
 :root {
   --portal-header-navy:#122b50;
-  --portal-header-art:linear-gradient(90deg,#122b50f5,#122b50eb 62%,#122b50cf),url('desktop.png') right 6%/cover no-repeat;
+  --portal-header-art:transparent;
   --portal-header-ink:#fff;
   --portal-header-muted:#e4edf9;
   --portal-emergency:#8b1525;
@@ -14,7 +14,7 @@ html body.officials-page .cg-header,
 html body.emergency-page .navbar,
 html body .tour-header {
   background:var(--portal-header-art)!important;
-  background-color:var(--portal-header-navy)!important;
+  background-color:transparent!important;
   color:var(--portal-header-ink)!important;
   border:0!important;border-bottom:1px solid #ffffff24!important;
   box-shadow:none!important;
@@ -317,8 +317,8 @@ html body.mc-page .tabs-section .mc-sectors-section .sector-card p{
   html body.mc-page .tabs-section .mc-sectors-section .sector-card .sector-icon{width:60px!important;height:60px!important;min-width:60px!important}
   html body.mc-page .tabs-section .mc-sectors-section .sector-card{padding:22px!important}
 }
-/* Shared rounded city navigation. The photo remains a subtle city-themed accent
-   behind the navy surface. Existing routes, page selector and home menu are retained. */
+/* Standalone rounded city navigation. Only the navy frame has a painted surface.
+   Existing routes, page selector and home menu are retained. */
 :root {
   --kd-header-navy:#122b50;
   --kd-header-text:#fff;
@@ -332,7 +332,7 @@ html body :is(.portal-header,#nav.nav,.cg-header,.navbar,.tour-header).kd-rounde
   width:100%!important;max-width:none!important;height:auto!important;min-height:0!important;
   margin:0!important;padding:clamp(9px,1.3vw,16px) clamp(10px,3vw,44px)!important;
   position:sticky!important;top:0!important;z-index:1000!important;
-  background:linear-gradient(145deg,#ffffff0c 0%,#ffffff0c 39%,transparent 39.4%),linear-gradient(105deg,#0b203cec 0%,#25476ce8 100%),var(--kd-header-photo,url('desktop.png')) center 28%/cover no-repeat!important;
+  background:transparent!important;background-image:none!important;
   color:var(--kd-header-text)!important;border:0!important;box-shadow:none!important;
   overflow:visible!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
 }
@@ -346,7 +346,7 @@ html body :is(.portal-header,#nav.nav,.cg-header,.navbar,.tour-header).kd-rounde
   display:flex!important;align-items:center!important;justify-content:space-between!important;flex-wrap:nowrap!important;gap:clamp(10px,1.5vw,25px)!important;
   background:var(--kd-header-navy)!important;color:var(--kd-header-text)!important;
   border:1px solid #7392b67a!important;border-radius:22px!important;
-  box-shadow:0 5px 20px #081a3670,0 0 0 3px #bdd8fa19!important;
+  box-shadow:0 7px 22px #122b5028,0 0 0 1px #6a8fb64a!important;
   overflow:visible!important;
 }
 html body :is(.portal-header,#nav.nav,.cg-header,.navbar,.tour-header).kd-rounded-header .kd-header-frame :is(.brand,.nav-brand,.cg-brand,.tour-brand){

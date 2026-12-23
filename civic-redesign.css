@@ -30,7 +30,7 @@ html body.civic-v2 .kd-shared-footer-inner {
 html body.civic-v2 .kd-utility-inner {min-height:32px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;font-size:11px!important}
 html body.civic-v2 .kd-utility-name,html body.civic-v2 .kd-header-clock,html body.civic-v2 .kd-header-clock time {color:#e6edf7!important}
 html body.portal-home-page.civic-v2 .portal-header {
-  background:var(--civic-navy)!important;
+  background:transparent!important;
   border:0!important;box-shadow:none!important;
 }
 html body.civic-v2 .header-inner {display:flex!important;align-items:center!important;justify-content:space-between!important;gap:24px!important;min-height:78px!important;padding:10px 0!important;position:relative!important}
@@ -474,14 +474,8 @@ html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading {
 
 /* Use the desktop city artwork for the welcome background. Keep the
    separate City Hall photograph in the Explore 3D preview. */
-html body.portal-home-page.civic-v2 {
-  --kd-header-photo:url('desktop.png');
-}
 html body.portal-home-page.civic-v2 .portal-shell>.civic-hero {
   background:linear-gradient(90deg,#0c2345f2 0%,#102b4fe8 31%,#17365ac9 53%,#193b6585 77%,#122b5059 100%),url('desktop.png') center 46%/cover no-repeat!important;
-}
-html body.portal-home-page.civic-v2 .portal-header {
-  background:linear-gradient(90deg,#122b50ee,#122b50bd),url('desktop.png') center 28%/cover no-repeat!important;
 }
 html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading .civic-title-line {display:block;font-size:clamp(25px,2.6vw,43px);line-height:1.22;letter-spacing:-.035em}
 html body.portal-home-page.civic-v2 .civic-hero #gatewayHeading .civic-title-city {
