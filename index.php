@@ -54,7 +54,7 @@ if (is_array($officialsData)) {
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
 
 <link rel="stylesheet" href="city-portal.css?v=20261119-17" />
-  <link rel="stylesheet" href="civic-redesign.css?v=20261223-12" />
+  <link rel="stylesheet" href="civic-redesign.css?v=20261223-13" />
   <link rel="stylesheet" href="portal-theme.css?v=20261223-8">
 </head>
 
@@ -447,6 +447,21 @@ if (is_array($officialsData)) {
   <script>
     (function () {
       var body = document.body;
+      // Visual-only alignment: the continuous welcome artwork extends exactly
+      // to the top of the standalone header, even when its height changes.
+      var welcomeHeader = document.getElementById('portalHeader');
+      var welcomeHero = document.querySelector('.portal-shell > .civic-hero');
+      function alignWelcomeBackdrop() {
+        if (!welcomeHeader || !welcomeHero) return;
+        var headerHeight = Math.ceil(welcomeHeader.getBoundingClientRect().height);
+        welcomeHero.style.setProperty('--kd-home-header-height', headerHeight + 'px');
+      }
+      alignWelcomeBackdrop();
+      window.addEventListener('resize', alignWelcomeBackdrop, { passive: true });
+      if (welcomeHeader && typeof ResizeObserver === 'function') {
+        var welcomeBackdropObserver = new ResizeObserver(alignWelcomeBackdrop);
+        welcomeBackdropObserver.observe(welcomeHeader);
+      }
       var menuBtn = document.getElementById('menuBtn');
       menuBtn.onclick = function () { body.classList.toggle('header-collapsed'); var expanded = body.classList.contains('header-collapsed'); menuBtn.setAttribute('aria-expanded', String(expanded)); menuBtn.querySelector('i').className = expanded ? 'fas fa-xmark' : 'fas fa-bars' };
       var search = document.getElementById('serviceSearch'), empty = document.getElementById('searchEmpty');
