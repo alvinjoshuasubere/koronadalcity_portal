@@ -54,7 +54,7 @@ if (is_array($officialsData)) {
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
 
 <link rel="stylesheet" href="city-portal.css?v=20261119-17" />
-  <link rel="stylesheet" href="civic-redesign.css?v=20261223-5" />
+  <link rel="stylesheet" href="civic-redesign.css?v=20261223-6" />
 </head>
 
 <body class="portal-home-page civic-v2">
@@ -104,28 +104,14 @@ if (is_array($officialsData)) {
             <button id="submitSearch" type="button" aria-label="Search"><i class="fas fa-magnifying-glass" aria-hidden="true"></i><span>Search</span></button>
           </div>
         </div>
-        <div class="civic-hero-art civic-hall-feature">
-          <div class="hall-model-title">Koronadal City Hall</div>
-          <div class="hall-viewport" role="img" aria-label="Stylized three-dimensional illustration of Koronadal City Hall">
-            <div class="hall-scale" aria-hidden="true">
-              <div class="hall-world" id="civicHallModel">
-                <div class="hall-orbit"></div>
-                <div class="hall-block hall-foundation"><div class="hall-face hall-front"></div><div class="hall-face hall-back"></div><div class="hall-face hall-left"></div><div class="hall-face hall-right"></div><div class="hall-face hall-roof"></div><div class="hall-face hall-bottom"></div></div>
-                <div class="hall-block hall-wing hall-wing-west"><div class="hall-face hall-front"><div class="hall-window-grid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div><div class="hall-face hall-back"></div><div class="hall-face hall-left"></div><div class="hall-face hall-right"></div><div class="hall-face hall-roof"></div><div class="hall-face hall-bottom"></div></div>
-                <div class="hall-block hall-wing hall-wing-east"><div class="hall-face hall-front"><div class="hall-window-grid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div><div class="hall-face hall-back"></div><div class="hall-face hall-left"></div><div class="hall-face hall-right"></div><div class="hall-face hall-roof"></div><div class="hall-face hall-bottom"></div></div>
-                <div class="hall-block hall-center"><div class="hall-face hall-front"><div class="hall-center-upper"><img src="Logo.png" alt="" width="29" height="29" decoding="async"></div><div class="hall-center-glass"><span></span><span></span><span></span><span></span></div></div><div class="hall-face hall-back"></div><div class="hall-face hall-left"></div><div class="hall-face hall-right"></div><div class="hall-face hall-roof"></div><div class="hall-face hall-bottom"></div></div>
-                <div class="hall-block hall-canopy"><div class="hall-face hall-front"></div><div class="hall-face hall-back"></div><div class="hall-face hall-left"></div><div class="hall-face hall-right"></div><div class="hall-face hall-roof"></div><div class="hall-face hall-bottom"></div></div>
-                <div class="hall-block hall-entry-step hall-step-upper"><div class="hall-face hall-front"></div><div class="hall-face hall-back"></div><div class="hall-face hall-left"></div><div class="hall-face hall-right"></div><div class="hall-face hall-roof"></div><div class="hall-face hall-bottom"></div></div>
-                <div class="hall-block hall-entry-step hall-step-lower"><div class="hall-face hall-front"></div><div class="hall-face hall-back"></div><div class="hall-face hall-left"></div><div class="hall-face hall-right"></div><div class="hall-face hall-roof"></div><div class="hall-face hall-bottom"></div></div>
-                <div class="hall-flagpole"><span class="hall-flag"><span></span></span></div>
-              </div>
-            </div>
-          </div>
-          <div class="hall-controls" id="civicHallControls" hidden>
-            <label for="civicHallAngle">Rotate model</label>
-            <input type="range" id="civicHallAngle" min="-35" max="35" step="1" value="-22" aria-label="Rotate City Hall model">
-            <button type="button" id="civicHallReset" aria-label="Reset City Hall angle" title="Reset rotation"><i class="fas fa-rotate-left" aria-hidden="true"></i></button>
-          </div>
+        <div class="civic-hero-art civic-hall-tour">
+          <a class="civic-tour-preview" href="city-hall-tour.html">
+            <img src="city-hall-tour-preview.jpg" alt="Blender-rendered conceptual Koronadal City Hall public lobby" width="960" height="540" decoding="async">
+            <span class="civic-tour-overlay">
+              <span class="civic-tour-copy"><strong>Explore 3D City Hall</strong><small>Walk through the virtual public lobby</small></span>
+              <span class="civic-tour-action" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+            </span>
+          </a>
         </div>
       </div>
     </section>
@@ -588,23 +574,6 @@ if (is_array($officialsData)) {
   <script defer src="portal-chat.js?v=20261119-7"></script>
   <script>
     (function () {
-      var model = document.getElementById('civicHallModel');
-      var controls = document.getElementById('civicHallControls');
-      var slider = document.getElementById('civicHallAngle');
-      var reset = document.getElementById('civicHallReset');
-      if (model && controls && slider && reset) {
-        function rotateHall() {
-          model.style.setProperty('--hall-angle', slider.value + 'deg');
-          slider.setAttribute('aria-valuetext', slider.value + ' degrees');
-        }
-        slider.addEventListener('input', rotateHall);
-        reset.addEventListener('click', function () {
-          slider.value = '-22';
-          rotateHall();
-        });
-        rotateHall();
-        controls.hidden = false;
-      }
       if (!window.matchMedia || !window.matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)').matches) return;
       document.querySelectorAll('#serviceGrid .service-card:not([aria-disabled="true"])').forEach(function (card) {
         var bounds;

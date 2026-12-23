@@ -308,10 +308,10 @@ html body.portal-home-page.civic-v2 .kd-floating-controls .kd-chat-widget .kd-ch
 @media(prefers-reduced-motion:reduce){.civic-v2 .civic-button,.civic-v2 .civic-shortcut {transition:none!important;transform:none!important}}
 
 /* High-visibility emergency actions */
-html body.portal-home-page.civic-v2 {--civic-emergency:#dc0018;--civic-emergency-hover:#bc0015}
+html body.portal-home-page.civic-v2 {--civic-emergency:#8b0015;--civic-emergency-hover:#65000f}
 html body.portal-home-page.civic-v2 .desktop-nav a.kd-nav-emergency,
 html body.portal-home-page.civic-v2 .desktop-nav a.kd-nav-emergency:not(.active):not(:hover) {
-  background:var(--civic-emergency)!important;color:#fff!important;border:1px solid #ff6470!important;
+  background:var(--civic-emergency)!important;color:#fff!important;border:1px solid #ba4b55!important;
   box-shadow:0 4px 12px #18000529!important;
 }
 html body.portal-home-page.civic-v2 .desktop-nav a.kd-nav-emergency:hover,
@@ -319,18 +319,18 @@ html body.portal-home-page.civic-v2 .desktop-nav a.kd-nav-emergency:focus-visibl
 html body.portal-home-page.civic-v2 .desktop-nav a.kd-nav-emergency>* {color:#fff!important}
 html body.portal-home-page.civic-v2 .civic-shortcut[href="emergency-contacts"] {
   --tile-icon:#fff;--tile-background:#ffffff24;
-  background:var(--civic-emergency)!important;color:#fff!important;border-color:#d60018!important;
-  box-shadow:0 5px 15px #dc00182b!important;
+  background:var(--civic-emergency)!important;color:#fff!important;border-color:#8b0015!important;
+  box-shadow:0 5px 15px #8b00152b!important;
 }
 html body.portal-home-page.civic-v2 .civic-shortcut[href="emergency-contacts"]:hover,
-html body.portal-home-page.civic-v2 .civic-shortcut[href="emergency-contacts"]:focus-visible {background:var(--civic-emergency-hover)!important;color:#fff!important;border-color:#b70014!important}
+html body.portal-home-page.civic-v2 .civic-shortcut[href="emergency-contacts"]:focus-visible {background:var(--civic-emergency-hover)!important;color:#fff!important;border-color:#65000f!important}
 html body.portal-home-page.civic-v2 .civic-shortcut[href="emergency-contacts"] .civic-shortcut-label,
 html body.portal-home-page.civic-v2 .civic-shortcut[href="emergency-contacts"] .civic-shortcut-description,
 html body.portal-home-page.civic-v2 .civic-shortcut[href="emergency-contacts"] .civic-shortcut-icon {color:#fff!important}
 html body.portal-home-page.civic-v2 .kd-direct-hotline .kd-direct-call,
 html body.portal-home-page.civic-v2 .kd-emergency-banner .kd-emergency-all {
   background:var(--civic-emergency)!important;color:#fff!important;border-color:var(--civic-emergency)!important;
-  box-shadow:0 3px 9px #dc001821!important;font-weight:750!important;
+  box-shadow:0 3px 9px #8b001521!important;font-weight:750!important;
 }
 html body.portal-home-page.civic-v2 .kd-direct-hotline .kd-direct-call:hover,
 html body.portal-home-page.civic-v2 .kd-emergency-banner .kd-emergency-all:hover {background:var(--civic-emergency-hover)!important;color:#fff!important}
@@ -393,152 +393,48 @@ html body.portal-home-page.civic-v2 #serviceGrid>.service-card:not([aria-disable
   html body.portal-home-page.civic-v2 #serviceGrid .kd-aborlan-icon {transition:none!important;transform:none!important}
 }
 
-/* Real CSS 3D architectural illustration of the City Hall artwork.
-   Six faces per volume; city seal, blue glass, orange entry canopy and flag. */
-html body.portal-home-page.civic-v2 .civic-hall-feature {
-  display:flex;flex-direction:column;justify-content:center;align-items:stretch;
-  min-height:302px;min-width:0;padding:12px 5px 10px;
-  background:radial-gradient(ellipse at 55% 54%,#37628a40,transparent 69%),
-    linear-gradient(90deg,#1c3a60,#173554f2 34%,#14314cf0 77%,#1c3a60),
-    url('desktop.png') right 15%/auto 200% no-repeat;
-  container-type:inline-size;
+/* Blender-rendered tour preview; the full WebGL lobby loads only when opened. */
+html body.portal-home-page.civic-v2 .civic-hall-tour {
+  display:flex;align-items:center;justify-content:center;
+  min-width:0;padding:18px 0 18px 10px;
+  background:none;position:relative;
 }
-html body.portal-home-page.civic-v2 .civic-hall-feature::after {display:none}
-.civic-v2 .hall-model-title {color:#eef5ff;text-align:center;font-size:14px;font-weight:650;letter-spacing:.025em;line-height:1.4}
-.civic-v2 .hall-viewport {
-  position:relative;flex:1 1 auto;min-height:205px;overflow:hidden;
-  perspective:850px;perspective-origin:50% 42%;
-  --hall-scale:.94;
+html body.portal-home-page.civic-v2 .civic-hall-tour::after {display:none}
+.civic-v2 .civic-tour-preview {
+  display:block;position:relative;isolation:isolate;width:100%;
+  min-height:214px;aspect-ratio:16/9;overflow:hidden;border-radius:13px;
+  border:1px solid #91b6df60;background:#132f53;text-decoration:none;
+  box-shadow:0 12px 30px #0a1d3740;transition:transform .18s ease,border-color .18s ease;
 }
-.civic-v2 .hall-scale {
-  position:absolute;left:50%;top:49%;width:0;height:0;
-  transform:scale(var(--hall-scale));transform-style:preserve-3d;
+.civic-v2 .civic-tour-preview img {
+  position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center;
 }
-.civic-v2 .hall-world {
-  --hall-angle:-22deg;
-  position:absolute;inset:0;width:0;height:0;
-  transform:rotateX(-15deg) rotateY(var(--hall-angle));transform-style:preserve-3d;
+.civic-v2 .civic-tour-overlay {
+  position:absolute;inset:auto 0 0;display:flex;align-items:center;justify-content:space-between;
+  gap:12px;padding:36px 18px 16px;background:linear-gradient(0deg,#0c2349f5,#0c2349ce 65%,transparent);
 }
-.civic-v2 .hall-orbit {
-  position:absolute;left:-222px;top:-103px;width:444px;height:206px;
-  transform:translateY(57px) rotateX(90deg);border-radius:50%;
-  border:1px solid #7fc6fc70;box-shadow:0 0 18px #58b8ff45,inset 0 0 16px #58b8ff32;
-  background:radial-gradient(ellipse,#5c9fcc1f,transparent 65%);
-}
-.civic-v2 .hall-block {
-  --block-w:100px;--block-h:60px;--block-depth:60px;--block-x:0px;--block-y:0px;--block-z:0px;
-  --front:#e8ded0;--side:#c2b6a6;--top:#f5f2ec;--back:#b4b4ae;
-  position:absolute;left:var(--block-x);top:var(--block-y);
-  width:var(--block-w);height:var(--block-h);transform:translateZ(var(--block-z));
-  transform-style:preserve-3d;
-}
-.civic-v2 .hall-face {
-  position:absolute;display:block;backface-visibility:hidden;
-  border:1px solid #10284126;
-}
-.civic-v2 .hall-front,.civic-v2 .hall-back {
-  inset:0;width:100%;height:100%;
-}
-.civic-v2 .hall-front {background:var(--front);transform:translateZ(calc(var(--block-depth) / 2))}
-.civic-v2 .hall-back {background:var(--back);transform:rotateY(180deg) translateZ(calc(var(--block-depth) / 2))}
-.civic-v2 .hall-left,.civic-v2 .hall-right {
-  top:0;width:var(--block-depth);height:100%;background:var(--side);
-}
-.civic-v2 .hall-left {left:calc(0px - var(--block-depth) / 2);transform:rotateY(-90deg)}
-.civic-v2 .hall-right {left:calc(100% - var(--block-depth) / 2);transform:rotateY(90deg)}
-.civic-v2 .hall-roof,.civic-v2 .hall-bottom {left:0;width:100%;height:var(--block-depth)}
-.civic-v2 .hall-roof {top:calc(0px - var(--block-depth) / 2);transform:rotateX(90deg);background:var(--top)}
-.civic-v2 .hall-bottom {top:calc(100% - var(--block-depth) / 2);transform:rotateX(-90deg);background:var(--back)}
-.civic-v2 .hall-foundation {
-  --block-w:400px;--block-h:10px;--block-depth:170px;--block-x:-200px;--block-y:45px;--block-z:1px;
-  --front:#a4b8c7;--side:#738da2;--top:#bacbd0;--back:#7d96a8;
-}
-.civic-v2 .hall-foundation .hall-roof {
-  background:linear-gradient(90deg,#9eb9ab 0 13%,#c2d0d2 13% 87%,#9eb9ab 87%);
-}
-.civic-v2 .hall-wing {
-  --block-w:144px;--block-h:87px;--block-depth:86px;--block-y:-42px;--block-z:-4px;
-  --front:linear-gradient(0deg,#c5c0b8 0 8%,#e7dacf 8% 90%,#cfbdad 90% 100%);
-  --side:#c6bbaa;--top:#f3e7da;--back:#afaaa0;
-}
-.civic-v2 .hall-wing-west {--block-x:-187px}
-.civic-v2 .hall-wing-east {--block-x:43px}
-.civic-v2 .hall-window-grid {position:absolute;inset:14px 11px 13px;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,1fr);gap:8px 7px}
-.civic-v2 .hall-window-grid>span,
-.civic-v2 .hall-center-glass>span {
-  background:linear-gradient(140deg,#72a9d0 0%,#284c78 39%,#497da7 40%,#193b65 100%);
-  border:2px solid #f5f1e9;box-shadow:inset 0 0 0 1px #12315170;
-}
-.civic-v2 .hall-wing .hall-left::before,
-.civic-v2 .hall-wing .hall-right::before {
-  content:"";position:absolute;inset:14px 10px 15px;
-  background:repeating-linear-gradient(90deg,#244970 0 14px,#ddcfc0 14px 20px);
-  box-shadow:inset 0 0 0 1px #f4ede4;
-}
-.civic-v2 .hall-center {
-  --block-w:126px;--block-h:113px;--block-depth:99px;--block-x:-63px;--block-y:-68px;--block-z:12px;
-  --front:linear-gradient(0deg,#c7c0b7 0 4%,#f1e7d9 4% 94%,#c9b8a7 94%);
-  --side:#cbbbaf;--top:#f8eddf;--back:#b4ada4;
-}
-.civic-v2 .hall-center-upper {position:absolute;top:12px;left:0;right:0;height:32px;display:grid;place-items:center}
-.civic-v2 .hall-center-upper img {display:block;width:29px;height:29px;object-fit:contain;border-radius:50%;background:#fff;box-shadow:0 1px 2px #302d2140}
-.civic-v2 .hall-center-glass {position:absolute;bottom:5px;left:12px;right:12px;height:43px;display:grid;grid-template-columns:repeat(4,1fr);gap:3px}
-.civic-v2 .hall-canopy {
-  --block-w:142px;--block-h:8px;--block-depth:43px;--block-x:-71px;--block-y:0px;--block-z:62px;
-  --front:#e99b32;--side:#bd7321;--top:#234d76;--back:#bb7429;
-}
-.civic-v2 .hall-entry-step {
-  --front:#c9c9c2;--side:#9babb0;--top:#e0e2db;--back:#929da0;
-}
-.civic-v2 .hall-step-upper {--block-w:114px;--block-h:5px;--block-depth:23px;--block-x:-57px;--block-y:35px;--block-z:69px}
-.civic-v2 .hall-step-lower {--block-w:136px;--block-h:5px;--block-depth:32px;--block-x:-68px;--block-y:40px;--block-z:72px}
-.civic-v2 .hall-flagpole {
-  position:absolute;left:-95px;top:-91px;width:3px;height:136px;transform:translateZ(52px);
-  background:linear-gradient(90deg,#becdd7,#f5f9ff 45%,#7d929f);border-radius:2px;
-}
-.civic-v2 .hall-flagpole::before {content:"";position:absolute;top:-3px;left:-1px;width:5px;height:5px;border-radius:50%;background:#e8bc53}
-.civic-v2 .hall-flag {position:absolute;left:3px;top:3px;width:30px;height:18px;background:linear-gradient(#184d9a 0 50%,#ce2939 50% 100%);box-shadow:0 1px 2px #0005}
-.civic-v2 .hall-flag::before {content:"";position:absolute;inset:0;background:#fff;clip-path:polygon(0 0,52% 50%,0 100%)}
-.civic-v2 .hall-flag>span {position:absolute;left:3px;top:7px;width:4px;height:4px;border-radius:50%;background:#dfaa28}
-.civic-v2 .hall-controls {
-  display:flex;align-items:center;justify-content:center;gap:9px;
-  width:min(100%,310px);margin:0 auto;color:#e4efff;
-}
-.civic-v2 .hall-controls label {font-size:12px;line-height:1.3;white-space:nowrap;color:#e4efff}
-.civic-v2 .hall-controls input[type="range"] {flex:1 1 0;min-width:0;width:100%;height:44px;margin:0;accent-color:#91caf9;cursor:pointer}
-.civic-v2 .hall-controls button {
-  display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;border:1px solid #94bee25e;border-radius:10px;
-  background:#ffffff13;color:white;cursor:pointer;font-size:16px;
-}
-.civic-v2 .hall-controls button:hover {background:#ffffff26}
-@container (max-width:420px) {.civic-v2 .hall-viewport {--hall-scale:.83}}
-@container (max-width:360px) {.civic-v2 .hall-viewport {--hall-scale:.69}}
-@container (max-width:290px) {.civic-v2 .hall-viewport {--hall-scale:.54}}
-@media(max-width:900px){
-  .civic-v2 .hall-viewport {--hall-scale:.56}
-  html body.portal-home-page.civic-v2 .civic-hall-feature {min-height:258px}
-  .civic-v2 .hall-viewport {min-height:172px}
-}
+.civic-v2 .civic-tour-copy {display:block;min-width:0}
+.civic-v2 .civic-tour-copy strong {display:block;color:#fff;font-size:clamp(16px,1.45vw,21px);line-height:1.25;font-weight:750}
+.civic-v2 .civic-tour-copy small {display:block;color:#e0edff;font-size:12px;line-height:1.35;margin-top:4px}
+.civic-v2 .civic-tour-action {display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;border-radius:10px;background:#fff;color:#122b50;font-size:16px}
+.civic-v2 .civic-tour-preview:hover {border-color:#a2c6ef;transform:translateY(-2px)}
 @media(max-width:640px){
-  html body.portal-home-page.civic-v2 .civic-hall-feature {
-    position:relative;z-index:0;inset:auto;width:100%;height:auto;min-height:200px;opacity:1;
-    padding:0 15px 13px;background:radial-gradient(ellipse at center,#416d963b,transparent 70%),#1c3a60;
+  html body.portal-home-page.civic-v2 .civic-hall-tour {
+    position:relative;z-index:0;inset:auto;width:100%;height:auto;min-height:0;opacity:1;padding:0 var(--civic-gutter) 18px;background:none;
   }
-  .civic-v2 .hall-model-title {font-size:13px}
-  .civic-v2 .hall-viewport {min-height:146px;--hall-scale:.70}
+  .civic-v2 .civic-tour-preview {aspect-ratio:16/9;min-height:0}
+  .civic-v2 .civic-tour-overlay {padding:32px 13px 12px}
+  .civic-v2 .civic-tour-copy strong {font-size:17px}
   html body.portal-home-page.civic-v2 .civic-hero-copy {padding-bottom:14px}
   html body.portal-home-page.civic-v2 #serviceGrid {gap:14px!important}
   html body.portal-home-page.civic-v2 #serviceGrid>.service-card {min-height:0!important;padding:18px!important}
   html body.portal-home-page.civic-v2 #serviceGrid .kd-aborlan-icon {width:60px!important;height:60px!important;flex-basis:60px!important;font-size:27px!important}
   html body.portal-home-page.civic-v2 #serviceGrid .kd-aborlan-card-heading strong {font-size:17px!important}
   html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab[href="emergency-contacts"] {
-    background:var(--civic-emergency)!important;color:white!important;border-radius:10px!important;
+    background:var(--civic-emergency)!important;color:#fff!important;border-radius:10px!important;
   }
   html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab[href="emergency-contacts"]>i,
   html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab[href="emergency-contacts"]>span,
-  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab[href="emergency-contacts"].active>i {
-    color:#fff!important;background:transparent!important;
-  }
+  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab[href="emergency-contacts"].active>i {color:#fff!important;background:transparent!important}
 }
-@media(min-width:480px) and (max-width:640px) {.civic-v2 .hall-viewport {--hall-scale:.85;min-height:174px}}
-@media(max-width:360px) {.civic-v2 .hall-viewport {--hall-scale:.60;min-height:132px}}
+@media(prefers-reduced-motion:reduce){.civic-v2 .civic-tour-preview {transition:none!important;transform:none!important}}
