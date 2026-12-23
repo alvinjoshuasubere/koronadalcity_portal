@@ -108,7 +108,7 @@ if (is_array($officialsData)) {
           <article class="civic-tour-preview" aria-labelledby="cityHallTourTitle">
             <div class="civic-tour-photo" data-tour-preview>
               <div class="civic-tour-viewport" id="cityHallPreviewView">
-                <img src="city-hall-sky.png" alt="Architectural rendering of the full Koronadal City Hall under a blue sky" width="1672" height="941" decoding="async">
+                <img src="city-hall-tour-preview.jpg" alt="Rendered preview of the virtual City Hall public lobby" decoding="async">
                 <span class="civic-tour-light" aria-hidden="true"></span>
               </div>
               <div class="civic-tour-controls" hidden>
@@ -121,7 +121,7 @@ if (is_array($officialsData)) {
               </div>
             </div>
             <a class="civic-tour-overlay" href="city-hall-tour">
-              <span class="civic-tour-copy"><strong id="cityHallTourTitle">Explore 3D City Hall</strong><small>Walk through the virtual public lobby</small></span>
+              <span class="civic-tour-copy"><strong id="cityHallTourTitle">Explore 3D City Hall</strong><small>Open the full virtual lobby tour</small></span>
               <span class="civic-tour-action" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
             </a>
           </article>
@@ -614,7 +614,7 @@ if (is_array($officialsData)) {
     })();
   </script>
 
-  <script defer src="city-hall-preview.js?v=2"></script>
+  <script defer src="city-hall-preview.js?v=3"></script>
   <script defer src="portal-chat.js?v=20261119-7"></script>
   <script>
     (function () {
