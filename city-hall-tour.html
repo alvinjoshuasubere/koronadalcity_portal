@@ -6,9 +6,9 @@
 <meta name="theme-color" content="#122b50">
 <title>Virtual City Hall | Koronadal Digital Gateway</title>
 <link rel="icon" href="Logo.png">
-<link rel="stylesheet" href="city-hall-tour.css?v=1">
-<script defer src="city-hall-interior-data.js?v=2"></script>
-<script defer src="city-hall-tour.js?v=1"></script>
+<link rel="stylesheet" href="city-hall-tour.css?v=3">
+<script defer src="city-hall-interior-data.js?v=4"></script>
+<script defer src="city-hall-tour.js?v=3"></script>
 </head>
 <body>
 <header class="tour-header">
@@ -17,14 +17,26 @@
 </header>
 <main class="tour-main">
   <div class="tour-heading">
-    <div><h1>Explore City Hall</h1><p>A photo-inspired reconstruction of Koronadal City Hall’s public lobby. The layout is illustrative, not a surveyed floor plan.</p></div>
+    <div><h1>Explore City Hall</h1><p>A photo-inspired reconstruction of Koronadal City Hall’s public lobby. The lobby and door locations are illustrative, not a surveyed floor plan.</p></div>
+    <label class="tour-floor-label">Select floor
+      <select id="floorSelect">
+        <option value="ground">Ground floor</option>
+        <option value="2">Second floor · Future enhancement</option>
+        <option value="3">Third floor · Future enhancement</option>
+        <option value="4">Fourth floor · Future enhancement</option>
+      </select>
+    </label>
   </div>
   <section class="tour-stage" id="tourStage" aria-label="Interactive virtual city hall">
     <canvas id="tourCanvas" tabindex="0" aria-label="First-person virtual lobby. Use W A S D or on-screen controls to move, and drag to look around."></canvas>
     <button id="fullscreen" type="button" class="tour-button" hidden>Fullscreen</button>
     <div class="tour-location" id="tourLocation" hidden><span class="location-dot"></span><span id="zoneName">Public lobby</span></div>
+    <a class="tour-exit-link" id="tourExitLink" href="./" hidden>Leave tour and return to portal</a>
     <div class="tour-reticle" aria-hidden="true"></div>
     <div id="tourLoading" class="tour-overlay"><div><h2>Loading virtual lobby</h2><p>Preparing the Blender model...</p><a id="tourFallback" href="city-hall-tour-preview.jpg?v=2" hidden>View lobby preview</a></div></div>
+    <div class="tour-overlay tour-floor-notice" id="tourFloorNotice" hidden>
+      <div role="status"><span class="tour-future-tag">Future enhancement</span><h2 id="tourFloorTitle">Upper floor</h2><p>This floor is planned for a future virtual tour. You can currently explore the ground floor.</p><button id="returnGround" type="button" class="tour-button">Back to ground floor</button></div>
+    </div>
     <div class="tour-hud" id="tourControls" hidden>
       <div class="move-pad" aria-label="Movement controls">
         <button class="move-up" type="button" data-move="forward" aria-label="Move forward">↑</button>
@@ -32,10 +44,10 @@
         <button class="move-down" type="button" data-move="back" aria-label="Move backward">↓</button>
         <button class="move-right" type="button" data-move="right" aria-label="Move right">→</button>
       </div>
-      <div class="tour-tools"><div class="look-pad"><button type="button" data-move="turnleft" aria-label="Turn left">↶</button><button type="button" data-move="turnright" aria-label="Turn right">↷</button></div><button type="button" id="resetView" class="tour-button">Reset view</button></div>
+      <div class="tour-tools"><div class="look-pad"><button type="button" data-move="turnleft" aria-label="Turn left">↶</button><button type="button" data-move="turnright" aria-label="Turn right">↷</button></div><button type="button" id="cameraView" class="tour-button">First person view</button><button type="button" id="resetView" class="tour-button">Back to entrance</button></div>
     </div>
   </section>
-  <div class="tour-instructions"><p><strong>Desktop:</strong> W A S D to walk, arrow keys to move or turn, drag to look around.</p><p><strong>Mobile:</strong> Hold the movement arrows and drag the scene to look around.</p></div>
+  <div class="tour-instructions"><p><strong>Desktop:</strong> W A S D to walk, arrow keys to move or turn, drag to look around.</p><p><strong>Mobile:</strong> Hold the movement arrows and drag the scene to look around.</p><p>Your avatar follows your movement. Switch to first person at any time. Walk through the blue Entrance doors to begin. Walk through the green Exit doors to leave the tour.</p></div>
   <a class="model-link" href="city-hall-interior.blend" download>Download editable Blender model</a>
 </main>
 </body>
