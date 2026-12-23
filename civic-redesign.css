@@ -177,3 +177,222 @@ html body.civic-v2 .bottom-nav {display:none!important}
   html body.civic-v2 .kd-utility-name i {display:none}
 }
 @media(prefers-reduced-motion:reduce){.civic-v2 .civic-button,.civic-v2 .civic-shortcut {transition:none}}
+
+/* App-inspired cards, large touch targets and compact mobile dashboard. */
+.civic-v2 .civic-hero,
+.civic-v2 .civic-leadership {border-radius:20px}
+.civic-v2 .civic-quick-panel,
+.civic-v2 .civic-info-card {
+  border-radius:22px;
+  padding:32px;
+  border-color:#d9dfe6;
+  box-shadow:0 4px 16px rgba(11,44,84,.045);
+}
+.civic-v2 .civic-section-top {margin-bottom:26px}
+html body.civic-v2 .civic-section-top h2 {font-size:clamp(24px,2.2vw,33px)!important}
+.civic-v2 .civic-all-link {font-size:14px;min-height:44px;padding:6px 0}
+.civic-v2 .civic-shortcuts {gap:16px}
+.civic-v2 .civic-shortcut {
+  min-height:174px;
+  padding:20px 12px;
+  gap:15px;
+  border-radius:18px;
+  background:#f8fafd;
+  border:1px solid #dfe6ee;
+  font-size:15px;
+  font-weight:750;
+  box-shadow:0 3px 8px rgba(11,44,84,.045);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .16s,border-color .16s,box-shadow .16s,transform .16s;
+}
+.civic-v2 .civic-shortcut-icon {
+  flex:0 0 76px;
+  width:76px;
+  height:76px;
+  border-radius:22px;
+  background:linear-gradient(145deg,#285e96,#0b2c54);
+  color:white;
+  font-size:32px;
+  box-shadow:0 5px 13px rgba(11,44,84,.16);
+}
+.civic-v2 .civic-shortcut-icon>i {color:inherit;font-size:inherit;line-height:1}
+.civic-v2 .civic-shortcut[href="emergency-contacts"] .civic-shortcut-icon {
+  background:linear-gradient(145deg,#c24b55,#9c2734);
+  box-shadow:0 5px 13px rgba(156,39,52,.16);
+}
+.civic-v2 .civic-shortcut[aria-disabled="true"] .civic-shortcut-icon {background:#77899d;box-shadow:none}
+.civic-v2 .civic-shortcut:not([aria-disabled="true"]):active {transform:scale(.97)}
+@media(hover:hover) {
+  .civic-v2 .civic-shortcut:not([aria-disabled="true"]):hover {
+    transform:translateY(-3px);
+    box-shadow:0 9px 22px rgba(11,44,84,.10);
+  }
+}
+html body.civic-v2 .portal-shell>.services-section {
+  border-radius:22px!important;
+  padding:34px!important;
+}
+html body.civic-v2 #serviceGrid {gap:20px!important}
+html body.civic-v2 #serviceGrid>.service-card {
+  min-height:278px!important;
+  padding:26px!important;
+  border-radius:18px!important;
+  background:#fff!important;
+  gap:16px!important;
+  box-shadow:0 3px 8px rgba(11,44,84,.045)!important;
+}
+html body.civic-v2 #serviceGrid .kd-aborlan-card-heading {min-height:68px!important;gap:15px!important}
+html body.civic-v2 #serviceGrid .kd-aborlan-card-heading strong {font-size:18px!important;line-height:1.3!important}
+html body.civic-v2 #serviceGrid .kd-aborlan-icon {
+  display:grid!important;
+  place-items:center!important;
+  width:68px!important;height:68px!important;flex:0 0 68px!important;
+  border-radius:19px!important;
+  font-size:29px!important;
+  background:linear-gradient(145deg,#285e96,#0b2c54)!important;
+  color:#fff!important;
+  box-shadow:0 4px 12px rgba(11,44,84,.14)!important;
+}
+html body.civic-v2 #serviceGrid .kd-aborlan-icon i {font-size:inherit!important;color:inherit!important}
+html body.civic-v2 #serviceGrid .kd-aborlan-benefits {font-size:15px!important}
+html body.civic-v2 #serviceGrid .kd-aborlan-footer {font-size:13px!important;min-height:44px!important}
+.civic-v2 .civic-info-card .civic-section-top {margin-bottom:18px}
+.civic-v2 .civic-facts>div,.civic-v2 .civic-link-list a {min-height:86px;gap:16px}
+.civic-v2 .civic-fact-icon,.civic-v2 .civic-link-list a>i:first-child {
+  flex:0 0 56px;width:56px;height:56px;border-radius:16px;
+  font-size:24px;background:#e9f0f8;color:#0b2c54;
+}
+.civic-v2 .civic-facts strong,.civic-v2 .civic-link-list a>span {font-size:16px}
+html body.civic-v2 .kd-emergency-banner,html body.civic-v2 .kd-live-card {border-radius:20px!important}
+html body.portal-home-page.civic-v2 .kd-emergency-direct-grid .kd-direct-hotline {
+  min-height:210px!important;border-radius:18px!important;padding:20px 12px!important;
+}
+html body.portal-home-page.civic-v2 .kd-direct-hotline .kd-direct-icon {
+  width:76px!important;height:76px!important;font-size:29px!important;
+}
+html body.portal-home-page.civic-v2 .kd-direct-hotline strong {font-size:18px!important}
+html body.portal-home-page.civic-v2 .kd-direct-hotline small {font-size:12px!important}
+html body.portal-home-page.civic-v2 .kd-direct-hotline .kd-direct-call {min-height:44px!important;overflow-wrap:anywhere}
+html body.civic-v2 .civic-leadership .civic-button,
+html body.civic-v2 .civic-hero .civic-button {border-radius:13px;min-height:50px;font-size:14px}
+.civic-v2 .civic-search {border-radius:14px;min-height:60px}
+.civic-v2 .civic-search #submitSearch {border-radius:10px;min-height:46px}
+
+@media(max-width:1150px) {
+  .civic-v2 .civic-shortcuts {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .civic-v2 .civic-shortcut {min-height:160px}
+}
+@media(max-width:900px) {
+  .civic-v2 .civic-quick-panel,.civic-v2 .civic-info-card {padding:24px}
+  html body.civic-v2 #serviceGrid>.service-card {padding:22px!important}
+}
+@media(max-width:640px) {
+  html body.portal-home-page.civic-v2 {--civic-gap:16px;--app-nav-height:80px}
+  html body.civic-v2 .portal-shell {width:calc(100% - 24px)!important;padding:12px 0 30px!important}
+  html body.civic-v2 .portal-shell>section {scroll-margin-top:115px}
+  html body.civic-v2 .portal-header {border-bottom:1px solid #dce4ed!important}
+  html body.civic-v2 .header-inner {min-height:74px!important}
+  html body.civic-v2 .brand strong {font-size:17px!important;letter-spacing:-.04em!important}
+  html body.civic-v2 .brand img {width:48px!important;height:48px!important}
+  html body.civic-v2 .menu-btn {border-radius:13px!important;background:#edf2f8!important}
+  /* Maintain the city picture while leaving space for shortcuts above the fold. */
+  .civic-v2 .civic-hero {position:relative;isolation:isolate;border-radius:22px}
+  .civic-v2 .civic-hero-copy {position:relative;z-index:1;padding:22px 18px 18px}
+  .civic-v2 .civic-hero-art {
+    position:absolute;z-index:-1;inset:0 0 auto auto;
+    width:72%;height:205px;min-height:0;
+    background-position:right 15%;
+    background-size:cover;
+  }
+  .civic-v2 .civic-hero-art::after {
+    background:linear-gradient(90deg,#0b2c54 0%,rgba(11,44,84,.88) 27%,rgba(11,44,84,.43) 75%,rgba(11,44,84,.24)),
+      linear-gradient(0deg,#0b2c54 0%,rgba(11,44,84,.84) 24%,transparent 70%);
+  }
+  .civic-v2 .civic-welcome {font-size:13px;margin-bottom:8px;color:#d5e5f6;max-width:100%}
+  html body.civic-v2 .civic-hero h1 {font-size:clamp(34px,8.8vw,46px)!important}
+  .civic-v2 .civic-lead {font-size:13px;line-height:1.55;margin-top:11px;max-width:100%}
+  .civic-v2 .civic-hero-actions {margin-top:15px;gap:8px;flex-wrap:wrap}
+  html body.civic-v2 .civic-hero .civic-button {min-height:44px;font-size:12px;padding:10px 12px;border-radius:11px}
+  .civic-v2 .civic-search {min-height:58px;margin-top:15px;gap:6px;padding:5px 5px 5px 11px}
+  .civic-v2 .civic-search input {min-height:42px}
+  .civic-v2 .civic-search #submitSearch {min-height:44px;padding:10px 12px}
+  .civic-v2 .civic-search #clearSearch {min-width:44px;min-height:44px;padding:7px}
+  .civic-v2 .civic-quick-panel,.civic-v2 .civic-info-card {border-radius:20px;padding:18px 14px}
+  .civic-v2 .civic-section-top {margin-bottom:15px;gap:8px}
+  html body.civic-v2 .civic-section-top h2 {font-size:23px!important}
+  .civic-v2 .civic-all-link {font-size:12px;gap:5px}
+  .civic-v2 .civic-shortcuts {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .civic-v2 .civic-shortcut {
+    min-height:150px;padding:16px 8px;gap:10px;
+    border-radius:17px;font-size:14px;line-height:1.35;
+  }
+  .civic-v2 .civic-shortcut-icon {flex:0 0 66px;width:66px;height:66px;border-radius:19px;font-size:29px}
+  html body.civic-v2 .portal-shell>.services-section {border-radius:20px!important;padding:20px 14px!important}
+  html body.civic-v2 #serviceGrid {gap:14px!important}
+  html body.civic-v2 #serviceGrid>.service-card {padding:20px!important;min-height:235px!important;gap:13px!important}
+  html body.civic-v2 #serviceGrid .kd-aborlan-icon {width:64px!important;height:64px!important;flex-basis:64px!important;border-radius:18px!important;font-size:27px!important}
+  html body.civic-v2 #serviceGrid .kd-aborlan-card-heading strong {font-size:17px!important}
+  .civic-v2 .civic-facts>div,.civic-v2 .civic-link-list a {min-height:80px;gap:12px}
+  .civic-v2 .civic-fact-icon,.civic-v2 .civic-link-list a>i:first-child {flex-basis:52px;width:52px;height:52px;font-size:23px}
+  .civic-v2 .civic-leadership {border-radius:20px}
+  html body.portal-home-page.civic-v2 .kd-emergency-direct-grid .kd-direct-hotline {min-height:208px!important;padding:15px 9px!important}
+  html body.portal-home-page.civic-v2 .kd-direct-hotline .kd-direct-icon {width:64px!important;height:64px!important;font-size:26px!important}
+  html body.portal-home-page.civic-v2 .kd-direct-hotline .kd-direct-call {font-size:12px!important}
+  /* Fixed application-style tab bar, including device safe area. */
+  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav {
+    display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:0!important;
+    position:fixed!important;inset:auto 0 0 0!important;width:100%!important;max-width:none!important;
+    min-height:calc(var(--app-nav-height) + env(safe-area-inset-bottom,0px))!important;height:auto!important;
+    padding:7px 6px calc(7px + env(safe-area-inset-bottom,0px))!important;margin:0!important;
+    background:#fff!important;border:0!important;border-top:1px solid #dce4ed!important;
+    border-radius:20px 20px 0 0!important;box-shadow:0 -5px 24px rgba(11,44,84,.10)!important;
+    transform:none!important;z-index:1100!important;
+  }
+  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab {
+    display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;
+    min-width:0!important;width:100%!important;height:auto!important;min-height:60px!important;
+    padding:4px 1px!important;margin:0!important;gap:4px!important;
+    color:#53657a!important;background:transparent!important;border:0!important;border-radius:12px!important;box-shadow:none!important;
+    transform:none!important;text-decoration:none!important;-webkit-tap-highlight-color:transparent;
+  }
+  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab>i {
+    display:grid!important;place-items:center!important;width:48px!important;height:34px!important;
+    min-width:0!important;min-height:0!important;
+    font-size:23px!important;line-height:1!important;margin:0!important;padding:0!important;
+    color:inherit!important;background:transparent!important;border:0!important;border-radius:18px!important;box-shadow:none!important;transform:none!important;
+  }
+  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab>span {
+    display:block!important;color:inherit!important;font-size:11px!important;font-weight:650!important;line-height:1.25!important;margin:0!important;
+  }
+  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab.active,
+  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab[aria-current="location"] {color:#0b2c54!important}
+  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab.active>i,
+  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab[aria-current="location"]>i {background:#e0eaf6!important;color:#0b2c54!important}
+  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab.active>span,
+  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab[aria-current="location"]>span {font-weight:800!important}
+  html body.portal-home-page.civic-v2 .kd-shared-footer {padding-bottom:calc(var(--app-nav-height) + 20px + env(safe-area-inset-bottom,0px))!important}
+  html body.portal-home-page.civic-v2 .kd-floating-controls {
+    bottom:calc(var(--app-nav-height) + 14px + env(safe-area-inset-bottom,0px))!important;right:12px!important;z-index:1200!important;
+  }
+  html body.portal-home-page.civic-v2 .kd-floating-controls .kd-chat-panel:not([hidden]) {
+    max-height:calc(100vh - var(--app-nav-height) - 94px)!important;
+    max-height:calc(100dvh - var(--app-nav-height) - 94px - env(safe-area-inset-bottom,0px))!important;
+  }
+  html body.portal-home-page.civic-v2 .kd-floating-controls .kd-chat-widget .kd-chat-launcher {
+    background:#0b2c54!important;border-color:#0b2c54!important;color:#fff!important;
+    min-height:48px!important;border-radius:25px!important;box-shadow:0 6px 18px rgba(11,44,84,.23)!important;
+  }
+}
+@media(max-width:360px) {
+  .civic-v2 .civic-hero-copy {padding:20px 15px 16px}
+  .civic-v2 .civic-hero-actions {flex-direction:row;align-items:center;width:auto}
+  .civic-v2 .civic-shortcuts {gap:10px}
+  .civic-v2 .civic-shortcut {min-height:140px;font-size:13px}
+  .civic-v2 .civic-shortcut-icon {width:60px;height:60px;flex-basis:60px;font-size:26px}
+  html body.civic-v2 .brand strong {font-size:15px!important}
+  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab>i {font-size:21px!important;width:42px!important}
+  html body.portal-home-page.civic-v2 .bottom-nav.civic-app-nav>a.civic-app-tab>span {font-size:10px!important}
+}
+@media(prefers-reduced-motion:reduce) {
+  .civic-v2 .civic-shortcut {transition:none!important;transform:none!important}
+}
