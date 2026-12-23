@@ -104,7 +104,7 @@ if (is_array($officialsData)) {
           </div>
         </div>
         <div class="civic-hero-art civic-hall-tour">
-          <a class="civic-tour-preview" href="city-hall-tour.html">
+          <a class="civic-tour-preview" href="city-hall-tour">
             <img src="city-hall-tour-preview.jpg?v=2" alt="Blender recreation of the public City Hall lobby inspired by the supplied photographs" width="960" height="540" decoding="async">
             <span class="civic-tour-overlay">
               <span class="civic-tour-copy"><strong>Explore 3D City Hall</strong><small>Walk through the virtual public lobby</small></span>

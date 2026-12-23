@@ -45,3 +45,16 @@ h1{font-size:clamp(24px,3vw,36px);line-height:1.15;margin:0 0 7px;letter-spacing
  .look-pad button{width:46px;height:46px}.tour-tools .tour-button{font-size:12px;padding:8px 11px}
  .tour-instructions{font-size:12px;display:grid;gap:5px}
 }
+
+/* The return link appears only after walking through the virtual exit. */
+.tour-exit-link{position:absolute;top:68px;left:50%;transform:translateX(-50%);z-index:3;display:flex;align-items:center;justify-content:center;min-height:44px;max-width:calc(100% - 32px);width:max-content;padding:10px 18px;border:1px solid #8fe7ba;border-radius:10px;background:#086437;color:#fff;text-decoration:none;font-size:14px;font-weight:750;text-align:center;box-shadow:0 6px 20px #071b33a0}
+.tour-exit-link:hover{background:#0c8050}
+@media(max-width:640px){.tour-exit-link{top:60px;font-size:12px;padding:9px 13px}}
+
+/* Floor navigation and the player camera switch. */
+.tour-floor-label{display:grid;gap:5px;flex:0 0 auto;font-size:12px;color:#c1d1e3;font-weight:650}
+#floorSelect{max-width:100%;min-height:44px;font:inherit;font-size:14px;color:#fff;background:#1e416a;border:1px solid #49739e;border-radius:8px;padding:10px 12px}
+.tour-floor-notice{z-index:5}
+.tour-future-tag{display:inline-block;margin-bottom:12px;padding:5px 10px;border-radius:6px;background:#214b70;color:#c9e7ff;font-size:12px;font-weight:700}
+.tour-floor-notice button{margin-top:8px}
+@media(max-width:640px){.tour-heading{flex-wrap:wrap}.tour-floor-label{width:100%}#floorSelect{width:100%}.tour-tools{gap:5px}.tour-tools .tour-button{min-height:40px}}

@@ -64,9 +64,50 @@ for x in [-9.8+i*.82 for i in range(25)]:box('Suspended ceiling grid',(x,0,5.013
 for y in [-11.8+i*.82 for i in range(30)]:box('Suspended ceiling grid',(0,y,5.013),(19.9,.016,.025),ceilingjoint)
 for x in (-6.5,6.5):box('Recessed ceiling beam',(x,0,4.82),(.34,23.7,.32),cream)
 for y in (-7.0,7.5):box('Cross ceiling beam',(0,y,4.83),(19.8,.32,.30),cream)
-# A self-contained public room: no real entrances, internal routes, or security areas are modeled.
+# Fictional, walk-through doorway design for the virtual public lobby.
+# The reference photos do not establish real door locations or access routes.
 for x in (-9.92,9.92):box('Side wall',(x,0,2.5),(.22,23.9,5),wall)
-for y in (-11.92,11.92):box('End wall',(0,y,2.5),(19.9,.22,5),wall)
+box('End wall',(0,11.92,2.5),(19.9,.22,5),wall)
+for a,b in [(-9.95,-3.4),(-.8,.8),(3.4,9.95)]:
+    box('Entry wall pier',((a+b)/2,-11.92,1.45),(b-a,.24,2.9),wall,True)
+box('Entry wall lintel',(0,-11.92,3.95),(19.9,.24,2.1),wall)
+# Small generic covered foyer outside the two open doors, not a real exterior.
+box('Foyer floor',(0,-15.1,-.11),(8.6,6.2,.22),cream)
+box('Foyer ceiling',(0,-15.1,5.15),(8.6,6.2,.25),ceiling)
+for x in (-4.25,4.25):
+    box('Foyer side wall',(x,-15.1,2.5),(.20,6.2,5),wall,True)
+    box('Foyer base trim',(x*.975,-15.1,.12),(.10,6.2,.24),wooddark)
+# Daylit glazed enclosure at the far edge with a visible solid boundary.
+box('Foyer end wall',(0,-18.19,2.5),(8.6,.20,5),wall,True)
+for x in (-3,-1,1,3):
+    box('Foyer daylight glazing',(x,-18.05,2.8),(1.88,.075,3.05),glass)
+    for z in (1.28,2.18,4.32):box('Foyer glazing rail',(x,-17.99,z),(1.95,.09,.065),silver)
+    for xx in (x-.95,x+.95):box('Foyer glazing mullion',(xx,-17.98,2.8),(.065,.09,3.12),silver)
+for x in [-3.6,-2.4,-1.2,0,1.2,2.4,3.6]:box('Foyer tile seam',(x,-15.1,.008),(.016,6.2,.006),joint)
+for y in (-12.55,-13.75,-14.95,-16.15,-17.35):box('Foyer tile seam',(0,y,.008),(8.35,.016,.006),joint)
+entry_blue=mat('Entrance sign blue',(.022,.19,.43),.48,0,.20)
+exit_green=mat('Exit sign green',(.018,.31,.12),.45,0,.20)
+door_glass=mat('Door glass blue',(.24,.49,.58),.16,.08,.12)
+for cx,label,sign_mat in [(2.1,'ENTRANCE',entry_blue),(-2.1,'EXIT',exit_green)]:
+    # Aluminum jambs and header around the clear doorway.
+    for side in (-1,1):
+        xx=cx+side*1.27
+        box(label+' door jamb',(xx,-11.92,1.46),(.105,.32,2.92),silver,True)
+        # Open double doors: each leaf sits along the side of the walkable passage.
+        leafx=cx+side*1.17
+        box(label+' open door glass',(leafx,-12.49,1.53),(.045,1.02,2.36),door_glass,True)
+        for yy in (-12.00,-13.00):box(label+' open leaf stile',(leafx,yy,1.53),(.085,.065,2.48),silver)
+        for z in (.30,1.06,2.76):box(label+' open leaf rail',(leafx,-12.50,z),(.088,1.08,.074),silver)
+        box(label+' pull handle',(leafx-side*.09,-12.87,1.16),(.12,.075,.38),dark)
+    box(label+' door header',(cx,-11.92,2.87),(2.67,.34,.12),silver)
+    box(label+' door threshold',(cx,-11.94,.027),(2.42,.35,.035),silver)
+    box(label+' illuminated sign',(cx,-11.92,3.12),(2.42,.31,.32),sign_mat)
+    text(label+' sign foyer side',label,(cx,-12.09,3.12),.22,white)
+    text(label+' sign lobby side',label,(cx,-11.75,3.12),.22,white,angle=pi)
+    box(label+' foyer floor marker',(cx,-13.95,.024),(1.54,.16,.015),sign_mat)
+    box(label+' lobby floor marker',(cx,-10.93,.035),(1.54,.16,.015),sign_mat)
+    box(label+' overhead downlight',(cx,-13.70,4.95),(.72,.22,.05),lightmat)
+
 for x in (-9.73,9.73):box('Side base trim',(x,0,.10),(.13,23.6,.20),wooddark)
 # Upper clerestory glass in wall bays.
 def side_window(x,y,w=2.65):
@@ -234,6 +275,8 @@ scene=bpy.context.scene
 scene.render.engine='CYCLES';scene.cycles.samples=52;scene.cycles.use_denoising=False
 scene.world.color=(.065,.065,.065)
 scene.view_settings.view_transform='AgX';scene.view_settings.look='AgX - Medium High Contrast';scene.view_settings.exposure=.15
+for x in (-2.1,2.1):
+    bpy.ops.object.light_add(type='AREA',location=(x,-13.75,4.73));o=bpy.context.object;o.name='Foyer overhead light';o.data.energy=200;o.data.shape='RECTANGLE';o.data.size=3;o.data.size_y=2.2
 for x in (-6.8,0,6.8):
     for y in (-8,0,8):
         bpy.ops.object.light_add(type='AREA',location=(x,y,4.65));o=bpy.context.object;o.name='Soft ceiling lighting';o.data.energy=185;o.data.shape='RECTANGLE';o.data.size=3;o.data.size_y=2.4
@@ -241,10 +284,10 @@ for loc,target in [((-9.3,-6,4.05),(0,-1,1.0)),((9.3,-7,4.05),(0,0,1.0)),((0,-11
     bpy.ops.object.light_add(type='AREA',location=loc);o=bpy.context.object;o.name='Soft clerestory daylight';o.data.energy=210;o.data.shape='RECTANGLE';o.data.size=4;o.data.size_y=1.1;o.rotation_euler=(Vector(target)-o.location).to_track_quat('-Z','Y').to_euler()
 bpy.ops.object.camera_add(location=(2.2,-9.8,1.78));cam=bpy.context.object;cam.name='Photo-inspired lobby preview';cam.rotation_euler=(Vector((.2,6.3,2.25))-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.lens=21;scene.camera=cam
 scene.render.resolution_x=960;scene.render.resolution_y=540;scene.render.resolution_percentage=100;scene.render.image_settings.file_format='JPEG';scene.render.image_settings.quality=88
-# Collision area is deliberately illustrative; the tour remains in one public room.
-scene['tour_bounds']=json.dumps([-9.45,-11.40,9.45,11.40])
-scene['tour_spawn']=json.dumps([2.2,9.8,-.12])
-scene['tour_zones']=json.dumps([{'name':'Civic feature wall','bounds':[-4.8,-11.3,4.8,-8.5]},{'name':'Festive centerpiece','bounds':[-6,-.5,-1,5]},{'name':'Public waiting area','bounds':[-9.4,-9,-7.2,9]},{'name':'Gallery and waiting area','bounds':[7.2,-9,9.4,9]}])
+# The entrance and exit are fictional, not a representation of real access.
+scene['tour_bounds']=json.dumps([-9.45,-11.40,9.45,17.90])
+scene['tour_spawn']=json.dumps([2.1,14.65,0])
+scene['tour_zones']=json.dumps([{'name':'Exit foyer','bounds':[-3.85,13.1,-.50,17.90],'action':'exit'},{'name':'Entrance foyer','bounds':[.50,12.05,3.85,17.90]},{'name':'Foyer','bounds':[-4.0,12.05,4.0,17.90]},{'name':'Entrance doorway','bounds':[.8,10.5,3.4,12.05]},{'name':'Exit doorway','bounds':[-3.4,10.5,-.8,12.05]},{'name':'Civic feature wall','bounds':[-4.8,-11.3,4.8,-8.5]},{'name':'Festive centerpiece','bounds':[-6,-.5,-1,5]},{'name':'Public waiting area','bounds':[-9.4,-9,-7.2,9]},{'name':'Gallery and waiting area','bounds':[7.2,-9,9.4,9]}])
 scene.render.filepath='//city-hall-tour-preview.jpg'
 bpy.ops.wm.save_as_mainfile(filepath=str(OUT/'city-hall-interior.blend'),compress=True)
 os.environ['CITY_HALL_OUTPUT']=str(OUT)
