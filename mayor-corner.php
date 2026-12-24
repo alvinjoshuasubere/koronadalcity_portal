@@ -29,7 +29,7 @@ function mcInitials($name) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#122b50">
+    <meta name="theme-color" content="#ffffff">
     <title>Mayor's Corner — Koronadal City</title>
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,24 +39,29 @@ function mcInitials($name) {
 
   <link rel="stylesheet" href="city-portal.css?v=20261120-9" />
   <link rel="stylesheet" href="portal-theme.css?v=20261223-8">
+  <link rel="stylesheet" href="gateway-layout.css?v=20261225-1">
 </head>
 <body class="mc-page">
 
 <!-- Navbar -->
-<nav class="nav kd-rounded-header" id="nav" aria-label="Portal navigation">
-    <div class="kd-header-frame">
-    <a href="./" class="nav-brand">
-        <img src="Logo.png" alt="Koronadal City">
-        <div class="nav-brand-text">
-            <strong>City of Koronadal</strong>
-            <small>Government Services Portal</small>
-        </div>
-    </a>
-    <div class="mc-nav-links" role="navigation" aria-label="Main navigation">
-      <a href="./"><i class="fas fa-house" aria-hidden="true"></i><span>Home</span></a><a href="./#services"><i class="fas fa-grip" aria-hidden="true"></i><span>Services</span></a><a href="mayor-corner" class="active" aria-current="page"><i class="fas fa-landmark" aria-hidden="true"></i><span>Mayor's Corner</span></a><a href="city-officials"><i class="fas fa-users" aria-hidden="true"></i><span>Leadership</span></a><a href="emergency-contacts" class="kd-nav-emergency"><i class="fas fa-phone-volume" aria-hidden="true"></i><span>Emergency</span></a>
-    </div>
-    <label class="kd-page-select"><i class="fas fa-compass" aria-hidden="true"></i><span class="kd-sr-only">Go to page</span><select aria-label="Go to page" onchange="if(this.value) window.location.href=this.value"><option value="">Go to page</option><option value="./">Home</option><option value="./#services">Online Services</option><option value="mayor-corner" selected>Mayor's Corner</option><option value="city-officials">City Leadership</option><option value="emergency-contacts">Emergency Contacts</option><option value="./#city-info">City &amp; Barangay Info</option></select></label>
-    </div>
+<header class="kd-site-header" id="nav">
+  <div class="kd-site-header-inner">
+    <a class="kd-site-brand" href="./"><img src="Logo.png" alt="City of Koronadal seal" width="64" height="64"><span><strong>Koronadal Digital Gateway</strong><small>City of Koronadal Online Services</small></span></a>
+    <nav class="kd-site-nav" aria-label="Main navigation">
+      <a href="./"><i class="fas fa-house" aria-hidden="true"></i><span>Home</span></a>
+      <a href="./#services"><i class="fas fa-grip" aria-hidden="true"></i><span>Services</span></a>
+      <a href="mayor-corner" class="active" aria-current="page"><i class="fas fa-landmark" aria-hidden="true"></i><span>Mayor's Corner</span></a>
+      <a href="city-officials"><i class="fas fa-users" aria-hidden="true"></i><span>Leadership</span></a>
+      <a href="emergency-contacts" class="kd-emergency-link"><i class="fas fa-phone-volume" aria-hidden="true"></i><span>Emergency</span></a>
+    </nav>
+  </div>
+</header>
+<nav class="kd-mobile-nav" aria-label="Mobile navigation">
+      <a href="./"><i class="fas fa-house" aria-hidden="true"></i><span>Home</span></a>
+      <a href="./#services"><i class="fas fa-grip" aria-hidden="true"></i><span>Services</span></a>
+      <a href="mayor-corner" class="active" aria-current="page"><i class="fas fa-landmark" aria-hidden="true"></i><span>Mayor's Corner</span></a>
+      <a href="city-officials"><i class="fas fa-users" aria-hidden="true"></i><span>Leadership</span></a>
+      <a href="emergency-contacts" class="kd-emergency-link"><i class="fas fa-phone-volume" aria-hidden="true"></i><span>Emergency</span></a>
 </nav>
 
 <!-- Mayor's Corner signature banner -->

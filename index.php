@@ -39,7 +39,7 @@ if (is_array($officialsData)) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#122b50" />
+  <meta name="theme-color" content="#ffffff" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Koronadal City" />
@@ -56,6 +56,7 @@ if (is_array($officialsData)) {
 <link rel="stylesheet" href="city-portal.css?v=20261119-17" />
   <link rel="stylesheet" href="civic-redesign.css?v=20261223-15" />
   <link rel="stylesheet" href="portal-theme.css?v=20261223-9">
+  <link rel="stylesheet" href="gateway-layout.css?v=20261225-1">
 </head>
 
 <body class="portal-home-page civic-v2">
@@ -67,63 +68,47 @@ if (is_array($officialsData)) {
           id="kdLiveTime" class="kd-header-time">--:-- --</time></div>
     </div>
   </div>
-  <header class="portal-header kd-rounded-header" id="portalHeader">
-    <div class="header-inner kd-header-frame"><a class="brand" href="#home"><img src="Logo.png"
-          alt="City of Koronadal official seal"><span><strong>Koronadal Digital Gateway</strong><small>City of Koronadal
-            Online Services</small></span></a>
-      <nav class="desktop-nav" id="desktopNav" aria-label="Main navigation"><a href="#home" class="active"
-          aria-current="location"><i class="fas fa-house" aria-hidden="true"></i><span>Home</span></a><a href="#services"><i
-            class="fas fa-grip" aria-hidden="true"></i><span>Services</span></a><a href="mayor-corner"><i
-            class="fas fa-landmark" aria-hidden="true"></i><span>Mayor's Corner</span></a><a href="city-officials"><i
-            class="fas fa-users" aria-hidden="true"></i><span>Leadership</span></a><a class="kd-nav-emergency"
-          href="emergency-contacts"><i class="fas fa-phone-volume" aria-hidden="true"></i><span>Emergency</span></a>
-      </nav>
-      <label class="kd-page-select"><i class="fas fa-compass" aria-hidden="true"></i><span class="kd-sr-only">Go to
-          page</span><select aria-label="Go to page" onchange="if(this.value) window.location.href=this.value">
-          <option value="" selected>Go to page</option>
-          <option value="./">Home</option>
-          <option value="./#services">Online Services</option>
-          <option value="mayor-corner">Mayor's Corner</option>
-          <option value="city-officials">City Leadership</option>
-          <option value="emergency-contacts">Emergency Contacts</option>
-          <option value="./#city-info">City &amp; Barangay Info</option>
-        </select></label>
-      <div class="header-actions"><button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation"
-          aria-controls="desktopNav" aria-expanded="false"><i class="fas fa-bars"></i></button></div>
-    </div>
-  </header>
+  <header class="kd-site-header" id="portalHeader">
+  <div class="kd-site-header-inner">
+    <a class="kd-site-brand" href="#home"><img src="Logo.png" alt="City of Koronadal seal" width="64" height="64"><span><strong>Koronadal Digital Gateway</strong><small>City of Koronadal Online Services</small></span></a>
+    <nav class="kd-site-nav" id="desktopNav" aria-label="Main navigation">
+      <a href="#home" class="active" aria-current="location"><i class="fas fa-house" aria-hidden="true"></i><span>Home</span></a>
+      <a href="#services"><i class="fas fa-grip" aria-hidden="true"></i><span>Services</span></a>
+      <a href="mayor-corner"><i class="fas fa-landmark" aria-hidden="true"></i><span>Mayor's Corner</span></a>
+      <a href="city-officials"><i class="fas fa-users" aria-hidden="true"></i><span>Leadership</span></a>
+      <a href="emergency-contacts" class="kd-emergency-link"><i class="fas fa-phone-volume" aria-hidden="true"></i><span>Emergency</span></a>
+    </nav>
+  </div>
+</header>
+<nav class="kd-mobile-nav" aria-label="Mobile navigation">
+      <a href="#home" class="active" aria-current="location"><i class="fas fa-house" aria-hidden="true"></i><span>Home</span></a>
+      <a href="#services"><i class="fas fa-grip" aria-hidden="true"></i><span>Services</span></a>
+      <a href="mayor-corner"><i class="fas fa-landmark" aria-hidden="true"></i><span>Mayor's Corner</span></a>
+      <a href="city-officials"><i class="fas fa-users" aria-hidden="true"></i><span>Leadership</span></a>
+      <a href="emergency-contacts" class="kd-emergency-link"><i class="fas fa-phone-volume" aria-hidden="true"></i><span>Emergency</span></a>
+</nav>
   <main class="portal-shell" id="home">
     <section class="civic-hero" aria-labelledby="gatewayHeading">
       <div class="civic-hero-inner">
         <div class="civic-hero-copy">
-          <p class="civic-welcome">Maayong Adlaw, Koronadaleño</p>
-          <h1 id="gatewayHeading"><span class="civic-title-line">Explore, Transact and Connect with</span> <span class="civic-title-city">Koronadal</span></h1>
+          <p class="civic-welcome">Maayong Adlaw, Koronadaleño!</p>
+          <h1 id="gatewayHeading"><span class="kd-title-first">Explore, Transact and</span> <span class="kd-title-second">Connect with <span class="kd-title-city">Koronadal</span></span></h1>
           <div class="civic-search" role="search">
+            <i class="fas fa-magnifying-glass kd-search-icon" aria-hidden="true"></i>
             <input id="serviceSearch" type="search" aria-label="Search city services" placeholder="Search city services..." autocomplete="off">
             <button id="clearSearch" type="button" aria-label="Clear search"><i class="fas fa-xmark" aria-hidden="true"></i></button>
             <button id="submitSearch" type="button" aria-label="Search"><i class="fas fa-magnifying-glass" aria-hidden="true"></i><span>Search</span></button>
           </div>
         </div>
-        <div class="civic-hero-art civic-hall-tour">
-          <article class="civic-tour-preview" aria-labelledby="cityHallTourTitle">
-            <div class="civic-tour-photo">
-              <div class="civic-tour-viewport" id="cityHallPreviewView">
-                <img src="koronadal_city.png" alt="Exterior of Koronadal City Hall" decoding="async">
-                <span class="civic-tour-light" aria-hidden="true"></span>
-              </div>
-              
-            </div>
-            <a class="civic-tour-overlay" href="city-hall-tour">
-              <span class="civic-tour-copy"><strong id="cityHallTourTitle">Explore 3D City Hall</strong><small>Explore the virtual City Hall tour</small></span>
-              <span class="civic-tour-action" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
-            </a>
-          </article>
+        <div class="kd-hero-photo">
+          <img src="city-hall-sky.png" alt="Exterior of Koronadal City Hall" fetchpriority="high" decoding="async">
+          <a class="kd-tour-link" href="city-hall-tour">Explore 3D City Hall <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
         </div>
       </div>
     </section>
     <section class="civic-quick-panel" aria-labelledby="civicQuickHeading">
       <div class="civic-section-top">
-        <h2 id="civicQuickHeading"><span class="civic-desktop-text">Featured Services</span><span class="civic-mobile-text">Popular Services</span></h2>
+        <h2 id="civicQuickHeading">Featured Services</h2>
         <a class="civic-all-link" href="#services">All services <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
       </div>
       <nav class="civic-shortcuts" aria-label="Popular city services">
@@ -376,23 +361,6 @@ if (is_array($officialsData)) {
     <?php include __DIR__ . '/city-live-panel.php'; ?>
   </main>
   <?php include __DIR__ . '/shared-footer.php'; ?>
-  <nav class="bottom-nav civic-app-nav" aria-label="Portal navigation">
-    <a href="#home" class="active civic-app-tab" aria-current="location" aria-label="Home">
-      <i class="fas fa-house" aria-hidden="true"></i><span>Home</span>
-    </a>
-    <a href="city-officials" class="civic-app-tab" aria-label="City leadership">
-      <i class="fas fa-users" aria-hidden="true"></i><span>Officials</span>
-    </a>
-    <a href="#services" class="civic-app-tab" aria-label="Services">
-      <i class="fas fa-grip" aria-hidden="true"></i><span>Services</span>
-    </a>
-    <a href="https://koronadal.gov.ph/" target="_blank" rel="noopener noreferrer" class="civic-app-tab" aria-label="City information">
-      <i class="fas fa-city" aria-hidden="true"></i><span>City</span>
-    </a>
-    <a href="emergency-contacts" class="civic-app-tab" aria-label="Emergency contacts">
-      <i class="fas fa-phone-volume" aria-hidden="true"></i><span>Help</span>
-    </a>
-  </nav>
   <div class="kd-floating-controls" aria-label="Display and assistant controls">
     <!-- Resolution adjuster hidden from the interface; code retained for future use. -->
     <div class="view-switcher" id="viewSwitcher" hidden aria-hidden="true">
@@ -469,8 +437,6 @@ if (is_array($officialsData)) {
         var welcomeBackdropObserver = new ResizeObserver(alignWelcomeBackdrop);
         welcomeBackdropObserver.observe(welcomeHeader);
       }
-      var menuBtn = document.getElementById('menuBtn');
-      menuBtn.onclick = function () { body.classList.toggle('header-collapsed'); var expanded = body.classList.contains('header-collapsed'); menuBtn.setAttribute('aria-expanded', String(expanded)); menuBtn.querySelector('i').className = expanded ? 'fas fa-xmark' : 'fas fa-bars' };
       var search = document.getElementById('serviceSearch'), empty = document.getElementById('searchEmpty');
       search.oninput = function () {
         var q = search.value.toLowerCase().trim().replace(/\s+/g, ' ');
@@ -489,12 +455,12 @@ if (is_array($officialsData)) {
       document.getElementById('clearSearch').onclick = function () { search.value = ''; search.oninput(); search.focus() };
       document.getElementById('submitSearch').onclick = function () { search.oninput(); document.getElementById('services').scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }) };
       search.addEventListener('keydown', function (event) { if (event.key === 'Enter') { event.preventDefault(); document.getElementById('submitSearch').click() } });
-      document.querySelectorAll('a[href^="#"]').forEach(function (a) { a.onclick = function (e) { var hash = a.getAttribute('href'); if (!hash || hash === '#') return; var t = document.getElementById(hash.slice(1)); if (t) { e.preventDefault(); t.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); if (body.classList.contains('header-collapsed')) menuBtn.click() } } });
+      document.querySelectorAll('a[href^="#"]').forEach(function (a) { a.onclick = function (e) { var hash = a.getAttribute('href'); if (!hash || hash === '#') return; var t = document.getElementById(hash.slice(1)); if (t) { e.preventDefault(); t.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); } } });
       // Exactly one current link in each navigation group. Update visual state and
       // aria-current together so the initial Home state never remains highlighted.
       var sectionIds = ['city-info', 'services', 'leadership', 'emergency'];
       var sectionLinks = {
-        'city-info': 'https://koronadal.gov.ph/',
+        'city-info': '#home',
         services: '#services', leadership: 'city-officials',
         emergency: 'emergency-contacts'
       };
@@ -527,7 +493,7 @@ if (is_array($officialsData)) {
         });
         var activeHref = sectionLinks[currentId] || '#home';
         setCurrentNavLink(document.getElementById('desktopNav'), activeHref);
-        setCurrentNavLink(document.querySelector('.bottom-nav'), activeHref);
+        setCurrentNavLink(document.querySelector('.kd-mobile-nav'), activeHref);
       }
       var navScrollQueued = false;
       function queueNavigationSync() {
@@ -556,8 +522,6 @@ if (is_array($officialsData)) {
       function setView(mode) {
         if (!['auto', 'mobile', 'desktop'].includes(mode)) mode = 'auto';
         body.classList.remove('force-mobile', 'force-desktop', 'header-collapsed');
-        menuBtn.setAttribute('aria-expanded', 'false');
-        menuBtn.querySelector('i').className = 'fas fa-bars';
         if (mode !== 'auto') body.classList.add('force-' + mode);
         label.textContent = mode.charAt(0).toUpperCase() + mode.slice(1) + ' view';
         trigger.setAttribute('aria-label', 'Layout: ' + mode + '. Open view options');
