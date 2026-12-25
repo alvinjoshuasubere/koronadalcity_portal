@@ -272,24 +272,24 @@ html body.portal-home-page.civic-v2 .kd-hero-photo>img{
   width:100%!important;height:100%!important;object-fit:cover!important;
 }
 
-/* Emergency assistance: blue civic gradients, with red reserved for the directory link. */
+/* Emergency assistance: white background and blue text, with red reserved for the directory link. */
 html body.portal-home-page.civic-v2 #emergency.kd-emergency-banner{
-  background:radial-gradient(ellipse at 96% 0%,#338ee0a6 0%,transparent 58%),
-    linear-gradient(125deg,#092b58 0%,#10477f 48%,#1267b5 100%)!important;
-  border:1px solid #286ca8!important;border-radius:20px!important;
+  background:#fff!important;
+  color:#173b68!important;
+  border:1px solid #d5e4f5!important;border-radius:20px!important;
   box-shadow:0 12px 32px #123e731c!important;
   padding:clamp(20px,2.6vw,36px)!important;gap:clamp(14px,1.5vw,22px)!important;
 }
 html body.portal-home-page.civic-v2 #emergency .kd-emergency-label{
-  color:#daf0ff!important;background:#ffffff16!important;border:1px solid #a9d6ff50!important;
+  color:#0b438c!important;background:#e8f2ff!important;border:1px solid #d5e4f5!important;
   border-radius:999px!important;padding:7px 12px!important;font-weight:750!important;
 }
 html body.portal-home-page.civic-v2 #emergency #kdEmergencyTitle{
-  color:#fff!important;-webkit-text-fill-color:#fff!important;font-weight:800!important;
+  color:#0b438c!important;-webkit-text-fill-color:#0b438c!important;font-weight:800!important;
   font-size:clamp(24px,2.45vw,38px)!important;letter-spacing:-.035em!important;
 }
 html body.portal-home-page.civic-v2 #emergency .kd-emergency-heading-copy p{
-  color:#deeeff!important;
+  color:#173b68!important;
 }
 html body.portal-home-page.civic-v2 #emergency .kd-emergency-direct-grid .kd-direct-hotline{
   background:radial-gradient(ellipse at 100% 0%,#dceeff 0%,transparent 65%),linear-gradient(155deg,#fff 0%,#f4f9ff 100%)!important;
