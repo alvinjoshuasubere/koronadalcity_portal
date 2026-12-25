@@ -526,3 +526,63 @@ html body.mc-page #tab-profile .mc-bio-bullets>li>strong{color:var(--mc-rose-ink
   html body.mc-page #tab-profile .mc-bio-card{padding:19px!important}
   html body.mc-page #tab-profile .mc-bio-bullets{gap:12px!important;padding-left:19px!important}
 }
+
+/* Rose and government blue: a calmer, readable editorial Mayor's Corner. */
+html body.mc-page{
+  --mc-rose:#982b5c;--mc-rose-deep:#84254f;--mc-rose-ink:#173b68;
+  --mc-blush:#fff5f9;--mc-light:#f9e2ed;--mc-line:#e4cbd9;
+  --mc-text:#374963;--mc-blue:#174a88;
+  background:#fffafd!important;color:var(--mc-text)!important;
+}
+html body.mc-page .mc-mayor-banner{
+  background:radial-gradient(ellipse at 80% 30%,#ffffffb0 0%,transparent 58%),linear-gradient(114deg,#fff6fa,#f5cfe1 65%,#dce9fb)!important;
+  border-bottom:1px solid #e2c4d6!important;
+}
+html body.mc-page .mc-banner-copy{text-align:left!important}
+html body.mc-page .mc-banner-heading{text-align:left!important;color:#84254f!important;letter-spacing:.04em!important;text-transform:none!important;font-size:clamp(19px,1.7vw,26px)!important}
+html body.mc-page .mc-heart-ornament{justify-content:flex-start!important;margin-inline:0!important;color:#982b5c!important}
+html body.mc-page .mc-heart-ornament span:first-child{display:none!important}
+html body.mc-page .mc-heart-ornament i{color:#982b5c!important;font-size:20px!important}
+html body.mc-page .mc-banner-quote blockquote{text-align:left!important}
+html body.mc-page .mc-banner-lead{color:#173b68!important}
+html body.mc-page .mc-banner-lead span{color:#982b5c!important}
+html body.mc-page .mc-banner-tagline{color:#173b68!important}
+html body.mc-page .mc-banner-quote figcaption{align-items:flex-start!important;text-align:left!important}
+html body.mc-page .mc-banner-quote figcaption strong{color:#173b68!important}
+html body.mc-page .mc-banner-quote figcaption>span{color:#405471!important}
+html body.mc-page .mc-banner-portrait::after{background:linear-gradient(to bottom,transparent,#f9e7f166 90%,#f9e7f1)!important}
+html body.mc-page .mc-portrait-heart{color:#d487ad30!important}
+html body.mc-page .mc-portrait-outline{color:#b84f8640!important}
+html body.mc-page .tabs-section .tab-btn{color:#173b68!important;min-height:48px!important;font-weight:750!important}
+html body.mc-page .tabs-section .tab-btn:is(.active,[aria-selected="true"]){background:#174a88!important;border-color:#174a88!important;color:#fff!important}
+html body.mc-page .tabs-section .tab-btn:hover:not([aria-selected="true"]){background:#f9e2ed!important;color:#84254f!important}
+html body.mc-page .tabs-section .mc-bio-intro{background:linear-gradient(135deg,#f9e2ed,#fff 74%,#e8f1ff)!important}
+html body.mc-page .tabs-section .formal-quote{background:linear-gradient(115deg,#173b68,#274f80)!important;border-color:#173b68!important}
+html body.mc-page .tabs-section .formal-quote-attr{color:#f0f5ff!important}
+html body.mc-page .tabs-section .formal-heading-text .hl{color:#982b5c!important}
+html body.mc-page .tabs-section .mc-governance-section .epa-e{--pillar-dark:#174a88;--pillar-light:#2e639c}
+html body.mc-page .tabs-section .mc-governance-section .epa-p{--pillar-dark:#84254f;--pillar-light:#a13e6b}
+html body.mc-page .tabs-section .mc-governance-section .epa-a{--pillar-dark:#173b68;--pillar-light:#315789}
+html body.mc-page .tabs-section .epa-letter-box{background:var(--pillar-dark,#174a88)!important}
+html body.mc-page .tabs-section .mc-sectors-section .sector-card .sector-icon i{color:#84254f!important}
+html body.mc-page .tabs-section :is(.tab-btn,a,button):focus-visible,html body.mc-page .tab-panel:focus-visible{
+  outline:3px solid #174a88!important;outline-offset:3px!important;
+}
+html body.mc-page .tab-panel[hidden]{display:none!important}
+html body.mc-page:not(.mc-tabs-ready) .tabs-nav{display:none!important}
+html body.mc-page:not(.mc-tabs-ready) .tab-panel{display:block!important;margin-bottom:28px!important}
+html body.mc-page #mayor-main{scroll-margin-top:105px}
+html body.mc-page :is(.tab-panel,button,a):focus{scroll-margin-block:110px 85px}
+html body.mc-page .kd-skip-link{
+  position:fixed;top:12px;left:12px;z-index:3000;padding:12px 18px;border-radius:8px;
+  background:#173b68;color:#fff;transform:translateY(-160%);text-decoration:none;font-weight:750;
+}
+html body.mc-page .kd-skip-link:focus{transform:none;outline:3px solid #d18caf}
+@media(max-width:700px){
+  html body.mc-page .mc-banner-copy{text-align:center!important}
+  html body.mc-page .mc-banner-heading,html body.mc-page .mc-banner-quote blockquote{text-align:center!important}
+  html body.mc-page .mc-heart-ornament{justify-content:center!important}
+  html body.mc-page .mc-banner-quote figcaption{align-items:center!important;text-align:center!important}
+  html body.mc-page .tabs-section .tab-btn{font-size:clamp(11px,2.8vw,14px)!important;min-height:48px!important;white-space:normal!important}
+}
+@media(prefers-reduced-motion:reduce){html body.mc-page .tabs-section :is(.tab-btn,.formal-card,.epa-card,.sector-card){animation:none!important;transition:none!important;transform:none!important}}

@@ -3,11 +3,11 @@ $officials = [];
 $dataFile = __DIR__ . '/data/officials.json';
 if (file_exists($dataFile)) {
     $decoded = json_decode(file_get_contents($dataFile), true);
-    if (is_array($decoded)) $officials = $decoded;
+    if (is_array($decoded)) $officials = array_values(array_filter($decoded, 'is_array'));
 }
 $mayorData = null;
 foreach ($officials as $off) {
-    $pos = strtolower($off['position'] ?? '');
+    $pos = strtolower((string)($off['position'] ?? ''));
     if (strpos($pos, 'mayor') !== false && strpos($pos, 'vice') === false) {
         $mayorData = $off;
         break;
@@ -31,6 +31,7 @@ function mcInitials($name) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#ffffff">
     <title>Mayor's Corner — Koronadal City</title>
+    <meta name="description" content="Learn about the City Mayor of Koronadal, public service journey, leadership and development priorities.">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,10 +39,11 @@ function mcInitials($name) {
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 
   <link rel="stylesheet" href="city-portal.css?v=20261226-3" />
-  <link rel="stylesheet" href="portal-theme.css?v=20261226-3">
-  <link rel="stylesheet" href="gateway-layout.css?v=20261226-3">
+  <link rel="stylesheet" href="portal-theme.css?v=20261226-4">
+  <link rel="stylesheet" href="gateway-layout.css?v=20261226-8">
   <link rel="stylesheet" href="portal-intro.css?v=2">
   <script src="portal-intro.js?v=1"></script>
+  <script src="portal-media.js?v=1"></script>
 </head>
 <body class="mc-page">
 <div class="kd-portal-intro" id="kdPortalIntro" role="status" aria-label="Welcome to Koronadal App">
@@ -54,6 +56,7 @@ function mcInitials($name) {
   <span class="kd-intro-progress" aria-hidden="true"></span>
 </div>
 
+<a class="kd-skip-link" href="#mayor-main">Skip to main content</a>
 <!-- Navbar -->
 <header class="kd-site-header" id="nav">
   <div class="kd-site-header-inner">
@@ -75,6 +78,7 @@ function mcInitials($name) {
       <a href="emergency-contacts" class="kd-emergency-link"><i class="fas fa-phone-volume" aria-hidden="true"></i><span>Emergency</span></a>
 </nav>
 
+<main id="mayor-main" tabindex="-1">
 <!-- Mayor's Corner signature banner -->
 <section class="mc-mayor-banner" aria-labelledby="mcBannerHeading">
     <div class="mc-banner-inner">
@@ -96,7 +100,7 @@ function mcInitials($name) {
             <span class="mc-portrait-heart" aria-hidden="true"><i class="fas fa-heart"></i></span>
             <span class="mc-portrait-outline" aria-hidden="true"><i class="far fa-heart"></i></span>
             <?php if (is_file(__DIR__ . '/Mayor.png')): ?>
-                <img class="mc-mayor-portrait-img" src="Mayor.png" alt="<?= htmlspecialchars($mayorData['name'] ?? 'City Mayor', ENT_QUOTES, 'UTF-8') ?>" fetchpriority="high" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                <img class="mc-mayor-portrait-img" src="Mayor.png" alt="<?= htmlspecialchars($mayorData['name'] ?? 'City Mayor', ENT_QUOTES, 'UTF-8') ?>" fetchpriority="high" data-kd-image-fallback>
                 <div class="mc-portrait-fallback" hidden><?= htmlspecialchars(mcInitials($mayorData['name'] ?? 'M'), ENT_QUOTES, 'UTF-8') ?></div>
             <?php else: ?>
                 <div class="mc-portrait-fallback"><?= htmlspecialchars(mcInitials($mayorData['name'] ?? 'M'), ENT_QUOTES, 'UTF-8') ?></div>
@@ -109,20 +113,20 @@ function mcInitials($name) {
 <div class="tabs-section">
     <div class="tabs-nav" id="tabsNav" role="tablist" aria-label="Mayor's Corner sections">
         <button type="button" class="tab-btn active" data-tab="profile" id="mc-tab-profile" role="tab" aria-selected="true" aria-controls="tab-profile" tabindex="0">
-            <i class="fas fa-user"></i> <span class="tab-label">Biography</span>
+            <i class="fas fa-user" aria-hidden="true"></i> <span class="tab-label">Biography</span>
         </button>
         <button type="button" class="tab-btn" data-tab="governance" id="mc-tab-governance" role="tab" aria-selected="false" aria-controls="tab-governance" tabindex="-1">
-            <i class="fas fa-shield-halved"></i> <span class="tab-label">Leadership</span>
+            <i class="fas fa-shield-halved" aria-hidden="true"></i> <span class="tab-label">Leadership</span>
         </button>
         <button type="button" class="tab-btn" data-tab="agenda" id="mc-tab-agenda" role="tab" aria-selected="false" aria-controls="tab-agenda" tabindex="-1">
-            <i class="fas fa-chart-line"></i> <span class="tab-label">Future Plans</span>
+            <i class="fas fa-chart-line" aria-hidden="true"></i> <span class="tab-label">Future Plans</span>
         </button>
     </div>
 
     <div class="tab-panels">
 
         <!-- ═══ TAB: PROFILE ═══ -->
-        <div class="tab-panel active" id="tab-profile" role="tabpanel" aria-labelledby="mc-tab-profile">
+        <div class="tab-panel active" id="tab-profile" role="tabpanel" aria-labelledby="mc-tab-profile" tabindex="0">
             <div class="mc-bio-intro">
                 <span class="mc-bio-eyebrow">MEET YOUR CITY MAYOR</span>
                 <h2>Biography and Public Service Journey</h2>
@@ -184,7 +188,7 @@ function mcInitials($name) {
         </div>
 
         <!-- ═══ TAB: GOVERNANCE ═══ -->
-        <div class="tab-panel" id="tab-governance" role="tabpanel" aria-labelledby="mc-tab-governance" hidden>
+        <div class="tab-panel" id="tab-governance" role="tabpanel" aria-labelledby="mc-tab-governance" tabindex="0">
             <div class="mc-bio-intro">
                 <span class="mc-bio-eyebrow">LEADERSHIP PRINCIPLES</span>
                 <h2>A People-Centered Approach to Governance</h2>
@@ -239,7 +243,7 @@ function mcInitials($name) {
         </div>
 
         <!-- ═══ TAB: AGENDA ═══ -->
-        <div class="tab-panel" id="tab-agenda" role="tabpanel" aria-labelledby="mc-tab-agenda" hidden>
+        <div class="tab-panel" id="tab-agenda" role="tabpanel" aria-labelledby="mc-tab-agenda" tabindex="0">
             <div class="mc-bio-intro">
                 <span class="mc-bio-eyebrow">MOVING KORONADAL FORWARD</span>
                 <h2>Vision and Future Development Priorities</h2>
@@ -299,50 +303,12 @@ function mcInitials($name) {
     </div>
 </div>
 
-<!-- App Footer -->
+<!-- City information -->
 <?php include __DIR__ . '/city-live-panel.php'; ?>
+</main>
+<!-- App Footer -->
 <?php include __DIR__ . '/shared-footer.php'; ?>
 
-<script>
-document.addEventListener('DOMContentLoaded', function () {
-    const nav = document.getElementById('nav');
-    const tabs = Array.from(document.querySelectorAll('#tabsNav [role="tab"]'));
-    const panels = Array.from(document.querySelectorAll('.tab-panels [role="tabpanel"]'));
-    if (nav) {
-        window.addEventListener('scroll', function () {
-            nav.classList.toggle('scrolled', window.scrollY > 30);
-        }, {passive: true});
-    }
-    function activateTab(tab, focus) {
-        if (!tab) return;
-        tabs.forEach(function(button) {
-            const active = button === tab;
-            button.classList.toggle('active', active);
-            button.setAttribute('aria-selected', String(active));
-            button.tabIndex = active ? 0 : -1;
-        });
-        panels.forEach(function(panel) {
-            const active = panel.id === 'tab-' + tab.dataset.tab;
-            panel.classList.toggle('active', active);
-            panel.hidden = !active;
-        });
-        if (focus) tab.focus();
-    }
-    tabs.forEach(function(tab, index) {
-        tab.addEventListener('click', function() { activateTab(tab, false); });
-        tab.addEventListener('keydown', function(event) {
-            let next = index;
-            if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
-            else if (event.key === 'ArrowLeft') next = (index + tabs.length - 1) % tabs.length;
-            else if (event.key === 'Home') next = 0;
-            else if (event.key === 'End') next = tabs.length - 1;
-            else return;
-            event.preventDefault();
-            activateTab(tabs[next], true);
-        });
-    });
-    activateTab(document.querySelector('#tabsNav .tab-btn.active') || tabs[0], false);
-});
-</script>
+<script src="mayor-corner.js?v=1"></script>
 </body>
 </html>

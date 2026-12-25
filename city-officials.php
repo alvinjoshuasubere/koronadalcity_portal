@@ -45,8 +45,8 @@ function officialPhoto(array $official): string {
   }
   $photo = trim((string)($official['image'] ?? ''));
   if ($photo !== '') {
-    if (preg_match('~^https://~i', $photo)) return $photo;
-    if (!preg_match('~^(?:/|[a-z]+:)~i', $photo) && is_file(__DIR__ . '/' . $photo)) return $photo;
+    if (preg_match('~^https://(?:i[0-3]\.wp\.com/koronadal\.gov\.ph|koronadal\.gov\.ph)/~i', $photo)) return $photo;
+    if (preg_match('~^static/officials/[a-z0-9_.-]+\.(?:png|jpe?g|webp|gif)$~i', $photo) && is_file(__DIR__ . '/' . $photo)) return $photo;
   }
   $fallback = trim((string)($official['fallback_image'] ?? ''));
   return preg_match('~^https://(?:i[0-3]\\.wp\\.com/koronadal\\.gov\\.ph|koronadal\\.gov\\.ph)/~i', $fallback) ? $fallback : '';
@@ -67,6 +67,7 @@ function officialPhoto(array $official): string {
   <link rel="stylesheet" href="gateway-layout.css?v=20261226-3">
   <link rel="stylesheet" href="portal-intro.css?v=2">
   <script src="portal-intro.js?v=1"></script>
+  <script src="portal-media.js?v=1"></script>
 </head>
 <body class="officials-page civic-government-page">
 <div class="kd-portal-intro" id="kdPortalIntro" role="status" aria-label="Welcome to Koronadal App">
@@ -118,7 +119,7 @@ function officialPhoto(array $official): string {
       <article class="cg-official cg-featured">
         <div class="cg-photo">
           <?php $leaderPhoto = officialPhoto($leader); ?>
-          <?php if ($leaderPhoto !== ''): ?><img src="<?= officialEsc($leaderPhoto) ?>" alt="Portrait of <?= officialEsc($leader['name'] ?? 'City official') ?>" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><?php endif; ?>
+          <?php if ($leaderPhoto !== ''): ?><img src="<?= officialEsc($leaderPhoto) ?>" alt="Portrait of <?= officialEsc($leader['name'] ?? 'City official') ?>" loading="lazy" referrerpolicy="no-referrer" data-kd-image-fallback><?php endif; ?>
           <span class="cg-photo-fallback" <?= $leaderPhoto !== '' ? 'hidden' : '' ?>><i class="fas fa-user-tie" aria-hidden="true"></i></span>
         </div>
         <div class="cg-official-info"><span class="cg-official-role"><?= officialEsc($leader['position'] ?? '') ?></span><h3><?= officialEsc($leader['name'] ?? '') ?></h3>
@@ -136,7 +137,7 @@ function officialPhoto(array $official): string {
       <article class="cg-official cg-council-member">
         <div class="cg-photo">
           <?php $memberPhoto = officialPhoto($official); ?>
-          <?php if ($memberPhoto !== ''): ?><img src="<?= officialEsc($memberPhoto) ?>" alt="Portrait of <?= officialEsc($official['name'] ?? 'Council member') ?>" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><?php endif; ?>
+          <?php if ($memberPhoto !== ''): ?><img src="<?= officialEsc($memberPhoto) ?>" alt="Portrait of <?= officialEsc($official['name'] ?? 'Council member') ?>" loading="lazy" referrerpolicy="no-referrer" data-kd-image-fallback><?php endif; ?>
           <span class="cg-photo-fallback" <?= $memberPhoto !== '' ? 'hidden' : '' ?>><i class="fas fa-user" aria-hidden="true"></i></span>
         </div>
         <div class="cg-official-info"><span class="cg-official-role"><?= officialEsc($official['position'] ?? '') ?></span><h3><?= officialEsc($official['name'] ?? '') ?></h3></div>

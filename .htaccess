@@ -1,7 +1,11 @@
 # City of Koronadal public page routing (supports root and localhost subfolders).
-Options -MultiViews
+Options -MultiViews -Indexes
 DirectoryIndex index.php
 RewriteEngine On
+
+# Do not expose dotfiles, source assets, or PHP-only data files through the web server.
+RewriteRule (^|/)\.(?!well-known(?:/|$)) - [F,L,NC]
+RewriteRule ^data/(?:officials|emergency_contacts|service_status)\.json$ - [F,L,NC]
 
 # Redirect direct browser GET requests to clean public page URLs only.
 # Do not redirect API endpoints, AJAX requests, PHP includes, or form submissions.
@@ -33,3 +37,18 @@ RewriteRule ^(city-officials|mayor-corner|emergency-contacts)/?$ $1.php [L,QSA,N
 <FilesMatch "^(?:\.env|composer\.(?:json|lock))$">
     Require all denied
 </FilesMatch>
+
+<FilesMatch "(?i)\.(?:blend|py|md|sql|log|bak|old|ini|env)$">
+    Require all denied
+</FilesMatch>
+
+# Apache 2.4 headers (enable mod_headers on the production host).
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), fullscreen=(self)"
+    Header always set X-XSS-Protection "0"
+    Header always set Strict-Transport-Security "max-age=31536000" "expr=%{HTTPS} == 'on'"
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' https://unpkg.com; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://unpkg.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' https: data: blob:; connect-src 'self' https:; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+</IfModule>

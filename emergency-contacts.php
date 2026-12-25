@@ -158,24 +158,7 @@ $typeConfig = [
         </div>
     </section>
 
-    <script>
-      (function () {
-        const field = document.getElementById('emergencySearch');
-        const cards = Array.from(document.querySelectorAll('#emergencyContactGrid .contact-card'));
-        const empty = document.getElementById('emergencySearchEmpty');
-        if (!field || !empty) return;
-        field.addEventListener('input', function () {
-          const term = field.value.toLocaleLowerCase().trim();
-          let count = 0;
-          cards.forEach(function (card) {
-            const match = !term || (card.dataset.contactSearch || '').includes(term);
-            card.hidden = !match;
-            if (match) count++;
-          });
-          empty.hidden = !term || count > 0;
-        });
-      })();
-    </script>
+    <script src="emergency-contacts.js?v=1"></script>
 
     <!-- Footer -->
     <?php include __DIR__ . '/city-live-panel.php'; ?>

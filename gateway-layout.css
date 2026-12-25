@@ -411,3 +411,34 @@ html body.portal-home-page.civic-v2.force-mobile .civic-quick-panel .civic-short
 html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut[href="emergency-contacts"] .civic-shortcut-icon{color:var(--app-color)!important;background:#f3f5f8!important}
 html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut[href="emergency-contacts"] .civic-shortcut-label{color:#172f50!important}
 html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut[href="emergency-contacts"]:is(:hover,:focus-visible){background:#f8fafc!important;border-color:#ccd6e3!important}
+
+/* Homepage Mayor's Corner: rose accents paired with the gateway's deep blue. */
+html body.portal-home-page.civic-v2 #leadership.civic-leadership{
+  overflow:hidden!important;border:1px solid #e7c7da!important;border-radius:20px!important;
+  background:linear-gradient(112deg,#fff7fa 0%,#fce5ef 52%,#e4efff 100%)!important;
+  box-shadow:0 7px 24px #173b6812!important;
+}
+html body.portal-home-page.civic-v2 #leadership .civic-leadership-copy{
+  color:#173b68!important;padding:clamp(26px,3.4vw,54px)!important;
+}
+html body.portal-home-page.civic-v2 #leadership .civic-caption{color:#8b2656!important;font-weight:800!important}
+html body.portal-home-page.civic-v2 #leadership #civicMayorHeading{
+  color:#173b68!important;-webkit-text-fill-color:#173b68!important;line-height:1.18!important;overflow-wrap:anywhere;
+}
+html body.portal-home-page.civic-v2 #leadership .civic-leadership-copy>p:not(.civic-caption){color:#374963!important}
+html body.portal-home-page.civic-v2 #leadership .civic-button{
+  color:#fff!important;background:#174a88!important;border:1px solid #174a88!important;border-radius:12px!important;
+  min-height:48px!important;line-height:1.4!important;white-space:normal!important;
+}
+html body.portal-home-page.civic-v2 #leadership .civic-button:is(:hover,:focus-visible){background:#103766!important;color:#fff!important}
+html body.portal-home-page.civic-v2 #leadership .civic-leadership-art{
+  background:radial-gradient(ellipse at 56% 47%,#fff4f9 0%,#f2c8dc 55%,#c7dcf6 100%)!important;
+}
+html body.portal-home-page.civic-v2 #leadership .civic-leadership-art img:not([hidden]){
+  display:block!important;visibility:visible!important;opacity:1!important;object-fit:contain!important;object-position:center bottom!important;
+}
+html body.portal-home-page.civic-v2 #leadership .civic-leadership-art img[hidden],
+html body.portal-home-page.civic-v2 #leadership .kd-mayor-portrait-fallback[hidden]{display:none!important}
+html body.portal-home-page.civic-v2 #leadership .kd-mayor-portrait-fallback{
+  align-self:center;color:#173b68!important;font-weight:800;text-align:center;padding:20px;
+}
