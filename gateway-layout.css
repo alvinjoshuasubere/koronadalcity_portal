@@ -442,3 +442,78 @@ html body.portal-home-page.civic-v2 #leadership .kd-mayor-portrait-fallback[hidd
 html body.portal-home-page.civic-v2 #leadership .kd-mayor-portrait-fallback{
   align-self:center;color:#173b68!important;font-weight:800;text-align:center;padding:20px;
 }
+
+/* Center online service names on phone layouts and give the mayor's portrait more space. */
+html body.portal-home-page.civic-v2 #leadership.civic-leadership {
+  grid-template-columns:minmax(0,53%) minmax(0,47%)!important;
+  min-height:clamp(340px,28vw,460px)!important;
+}
+html body.portal-home-page.civic-v2 #leadership .civic-leadership-art {
+  min-height:clamp(340px,28vw,460px)!important;
+}
+html body.portal-home-page.civic-v2 #leadership .civic-leadership-art img:not([hidden]) {
+  width:100%!important;
+  height:clamp(340px,28vw,460px)!important;
+  max-width:none!important;
+  max-height:none!important;
+}
+@media (max-width:760px) {
+  html body.portal-home-page.civic-v2 #serviceGrid .kd-aborlan-card-heading {
+    flex-direction:column!important;
+    align-items:center!important;
+    justify-content:center!important;
+    text-align:center!important;
+    gap:9px!important;
+    min-height:0!important;
+    width:100%!important;
+  }
+  html body.portal-home-page.civic-v2 #serviceGrid .kd-aborlan-card-heading strong {
+    width:100%!important;
+    max-width:100%!important;
+    text-align:center!important;
+    white-space:normal!important;
+    overflow-wrap:anywhere!important;
+  }
+  html body.portal-home-page.civic-v2 #leadership.civic-leadership {
+    display:flex!important;
+    flex-direction:column!important;
+    min-height:0!important;
+  }
+  html body.portal-home-page.civic-v2 #leadership .civic-leadership-art {
+    order:-1!important;
+    min-height:0!important;
+    height:clamp(285px,85vw,410px)!important;
+  }
+  html body.portal-home-page.civic-v2 #leadership .civic-leadership-art img:not([hidden]) {
+    height:100%!important;
+  }
+}
+html body.portal-home-page.civic-v2.force-mobile #serviceGrid .kd-aborlan-card-heading {
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  text-align:center!important;
+  gap:9px!important;
+  min-height:0!important;
+  width:100%!important;
+}
+html body.portal-home-page.civic-v2.force-mobile #serviceGrid .kd-aborlan-card-heading strong {
+  width:100%!important;
+  max-width:100%!important;
+  text-align:center!important;
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
+}
+html body.portal-home-page.civic-v2.force-mobile #leadership.civic-leadership {
+  display:flex!important;
+  flex-direction:column!important;
+  min-height:0!important;
+}
+html body.portal-home-page.civic-v2.force-mobile #leadership .civic-leadership-art {
+  order:-1!important;
+  min-height:0!important;
+  height:clamp(285px,85vw,410px)!important;
+}
+html body.portal-home-page.civic-v2.force-mobile #leadership .civic-leadership-art img:not([hidden]) {
+  height:100%!important;
+}
