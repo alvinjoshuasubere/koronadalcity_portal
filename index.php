@@ -50,13 +50,13 @@ if (is_array($officialsData)) {
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
 
-<link rel="stylesheet" href="city-portal.css?v=20261119-17" />
-  <link rel="stylesheet" href="civic-redesign.css?v=20261223-15" />
-  <link rel="stylesheet" href="portal-theme.css?v=20261223-9">
-  <link rel="stylesheet" href="gateway-layout.css?v=20261226-2">
+<link rel="stylesheet" href="city-portal.css?v=20261226-3" />
+  <link rel="stylesheet" href="civic-redesign.css?v=20261226-3" />
+  <link rel="stylesheet" href="portal-theme.css?v=20261226-3">
+  <link rel="stylesheet" href="gateway-layout.css?v=20261226-3">
 </head>
 
 <body class="portal-home-page civic-v2">
@@ -92,7 +92,7 @@ if (is_array($officialsData)) {
       <div class="civic-hero-inner">
         <div class="civic-hero-copy">
           <p class="civic-welcome">Maayong Adlaw, Koronadaleño!</p>
-          <h1 id="gatewayHeading"><span class="kd-title-first">Explore, Transact and</span> <span class="kd-title-second">Connect with <span class="kd-title-city">Koronadal</span></span></h1>
+          <h1 id="gatewayHeading"><span class="kd-title-first">Explore, Transact and</span> <span class="kd-title-second">Connect with <span class="kd-title-city">KORONADAL</span></span></h1>
           <div class="civic-search" role="search">
             <i class="fas fa-magnifying-glass kd-search-icon" aria-hidden="true"></i>
             <input id="serviceSearch" type="search" aria-label="Search city services" placeholder="Search city services..." autocomplete="off">
@@ -102,7 +102,7 @@ if (is_array($officialsData)) {
         </div>
         <div class="kd-hero-photo">
           <img src="city-hall-hero.png" alt="Exterior of Koronadal City Hall" fetchpriority="high" decoding="async">
-          <a class="kd-tour-link" href="city-hall-tour">Explore 3D City Hall <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="kd-tour-link" href="city-hall-tour"><i class="fas fa-cube" aria-hidden="true"></i><span>Explore 3D City Hall</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
         </div>
       </div>
     </section>

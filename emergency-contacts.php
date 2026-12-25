@@ -37,12 +37,12 @@ $typeConfig = [
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 
-  <link rel="stylesheet" href="city-portal.css?v=20261120-9" />
-  <link rel="stylesheet" href="portal-theme.css?v=20261223-8">
-  <link rel="stylesheet" href="gateway-layout.css?v=20261226-2">
+  <link rel="stylesheet" href="city-portal.css?v=20261226-3" />
+  <link rel="stylesheet" href="portal-theme.css?v=20261226-3">
+  <link rel="stylesheet" href="gateway-layout.css?v=20261226-3">
 </head>
 
 <body class="emergency-page">

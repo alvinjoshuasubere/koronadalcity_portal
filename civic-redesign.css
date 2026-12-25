@@ -14,7 +14,7 @@ html body.portal-home-page.civic-v2 {
   --civic-max:1600px;
   background:var(--civic-canvas)!important;
   color:var(--civic-text)!important;
-  font-family:Sora,system-ui,sans-serif!important;
+  font-family:"Plus Jakarta Sans",system-ui,sans-serif!important;
 }
 .civic-v2 *, .civic-v2 *::before, .civic-v2 *::after {box-sizing:border-box}
 html body.civic-v2 [hidden] {display:none!important}
@@ -460,7 +460,7 @@ html body.portal-home-page.civic-v2 .civic-tour-photo.is-dragging .civic-tour-vi
 .civic-v2 .civic-tour-hint {
   display:flex;align-items:center;gap:6px;padding:9px 10px;color:#fff;
   background:#0d2345ed;border:1px solid #b3d0ed55;border-radius:10px;
-  font:650 clamp(10px,1vw,12px)/1.25 Sora,system-ui,sans-serif;white-space:nowrap;
+  font:650 clamp(10px,1vw,12px)/1.25 "Plus Jakarta Sans",system-ui,sans-serif;white-space:nowrap;
 }
 .civic-v2 .civic-tour-control-buttons {
   display:flex;align-items:center;gap:3px;padding:3px;border-radius:12px;
