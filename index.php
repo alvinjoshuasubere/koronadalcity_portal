@@ -56,7 +56,7 @@ if (is_array($officialsData)) {
 <link rel="stylesheet" href="city-portal.css?v=20261226-3" />
   <link rel="stylesheet" href="civic-redesign.css?v=20261226-3" />
   <link rel="stylesheet" href="portal-theme.css?v=20261226-3">
-  <link rel="stylesheet" href="gateway-layout.css?v=20261226-3">
+  <link rel="stylesheet" href="gateway-layout.css?v=20261226-4">
 </head>
 
 <body class="portal-home-page civic-v2">
@@ -355,7 +355,7 @@ if (is_array($officialsData)) {
         <?php endforeach; ?>
       </div>
       <a class="kd-emergency-all" href="emergency-contacts"><i class="fas fa-address-book"
-          aria-hidden="true"></i><span>View all emergency contacts</span><i class="fas fa-arrow-right"
+          aria-hidden="true"></i><span>View All Emergency Hotlines</span><i class="fas fa-arrow-right"
           aria-hidden="true"></i></a>
     </section>
     <?php include __DIR__ . '/city-live-panel.php'; ?>
