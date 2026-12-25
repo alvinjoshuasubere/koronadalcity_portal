@@ -1,0 +1,34 @@
+/* First-visit welcome, deliberately isolated from the older portal styles. */
+.kd-portal-intro{display:none!important}
+html.kd-intro-active .kd-portal-intro{
+  display:flex!important;position:fixed!important;inset:0!important;z-index:2147483647!important;
+  flex-direction:column;align-items:center;justify-content:center;gap:16px;
+  padding:24px;background:#f8f8f8;color:#252525;text-align:center;
+  font-family:"Plus Jakarta Sans",system-ui,sans-serif;
+  opacity:1;transition:opacity .32s ease;box-sizing:border-box;
+}
+html.kd-intro-active,html.kd-intro-active body{overflow:hidden!important}
+html.kd-intro-active .kd-portal-intro img{
+  display:block!important;visibility:visible!important;opacity:1!important;
+  width:clamp(80px,12vw,112px)!important;height:clamp(80px,12vw,112px)!important;object-fit:contain!important;
+  animation:kdIntroLogo .65s cubic-bezier(.2,.75,.3,1) both;
+}
+.kd-intro-title{
+  display:block;font-size:clamp(24px,4.3vw,39px);line-height:1.2;font-weight:800;letter-spacing:-.04em;
+  animation:kdIntroText .6s .14s ease both;
+}
+.kd-intro-progress{
+  display:block;width:104px;height:4px;border-radius:999px;overflow:hidden;background:#dadada;
+  margin-top:7px;
+}
+.kd-intro-progress::after{
+  display:block;content:"";height:100%;width:100%;border-radius:inherit;background:#454545;
+  transform-origin:left;animation:kdIntroProgress 2.2s linear both;
+}
+html.kd-intro-active.kd-intro-leaving .kd-portal-intro{opacity:0;pointer-events:none}
+@keyframes kdIntroLogo{from{opacity:0;transform:translateY(12px) scale(.88)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes kdIntroText{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@keyframes kdIntroProgress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){
+  html.kd-intro-active .kd-portal-intro,.kd-portal-intro *,.kd-intro-progress::after{animation:none!important;transition:none!important}
+}

@@ -64,3 +64,38 @@ html body.kd-tour-page .tour-footer{background:#fff!important;color:#52657d!impo
 html body.kd-tour-page .tour-stage{box-shadow:0 8px 24px #122b5014}
 html body.kd-tour-page .tour-overlay{color:#fff}
 html body.kd-tour-page .tour-overlay h2{color:#fff}
+
+/* Formal, neutral public-facing tour UI. The actual 3D scene remains unchanged. */
+html body.kd-tour-page{background:#fff!important;color:#262626!important}
+html body.kd-tour-page .tour-main{color:#262626!important}
+html body.kd-tour-page .tour-heading h1{color:#242424;font-weight:800;letter-spacing:-.035em}
+html body.kd-tour-page .tour-heading p,html body.kd-tour-page .tour-instructions{color:#545454!important}
+html body.kd-tour-page .tour-floor-label{color:#424242!important}
+html body.kd-tour-page #floorSelect{color:#252525!important;background:#fafafa!important;border-color:#c8c8c8!important;box-shadow:0 2px 5px #0000000a}
+html body.kd-tour-page .tour-stage{border-color:#d6d6d6!important;box-shadow:0 5px 20px #00000010!important}
+html body.kd-tour-page .tour-button,
+html body.kd-tour-page .move-pad button,
+html body.kd-tour-page .look-pad button{background:#303030e8!important;border-color:#ffffff70!important;color:#fff!important}
+html body.kd-tour-page .tour-button:hover,
+html body.kd-tour-page .tour-button:active,
+html body.kd-tour-page .move-pad button:is(:active,.pressed),
+html body.kd-tour-page .look-pad button:is(:active,.pressed){background:#575757!important;border-color:#e4e4e4!important}
+html body.kd-tour-page .tour-location{background:#2d2d2de8!important;border-color:#ffffff55!important;color:#fff!important}
+html body.kd-tour-page .location-dot{background:#dedede!important;box-shadow:none!important}
+html body.kd-tour-page .tour-overlay{background:#171717a6!important;color:#fff!important}
+html body.kd-tour-page .tour-overlay>div{background:#2b2b2bf5!important;border-color:#ffffff38!important}
+html body.kd-tour-page .tour-overlay p,html body.kd-tour-page .tour-overlay a{color:#f1f1f1!important}
+html body.kd-tour-page .tour-future-tag{background:#515151!important;color:#fff!important}
+html body.kd-tour-page .tour-exit-link{background:#353535!important;border-color:#d9d9d9!important;color:#fff!important}
+html body.kd-tour-page .tour-exit-link:hover{background:#515151!important}
+html body.kd-tour-page .tour-footer{background:#fff!important;color:#666!important;border-color:#dedede!important}
+html body.kd-tour-page .kd-site-brand strong{color:#222!important}
+html body.kd-tour-page .kd-site-brand small{color:#666!important}
+html body.kd-tour-page .kd-site-brand>span{border-color:#b0b0b0!important}
+html body.kd-tour-page .kd-site-nav>a,html body.kd-tour-page .kd-mobile-nav>a{color:#3c3c3c!important}
+html body.kd-tour-page .kd-site-nav>a:hover,html body.kd-tour-page .kd-site-nav>a[aria-current],
+html body.kd-tour-page .kd-mobile-nav>a[aria-current],html body.kd-tour-page .kd-site-nav>a.kd-emergency-link,
+html body.kd-tour-page .kd-mobile-nav>a.kd-emergency-link[aria-current]{background:#383838!important;color:#fff!important}
+html body.kd-tour-page .kd-site-nav>a.kd-emergency-link:hover{background:#565656!important}
+html body.kd-tour-page .kd-mobile-nav>a.kd-emergency-link:not([aria-current]){color:#383838!important}
+html body.kd-tour-page :is(a,button,select,canvas):focus-visible{outline-color:#777!important}
