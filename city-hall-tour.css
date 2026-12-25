@@ -1,6 +1,6 @@
-:root{color-scheme:dark;--navy:#122b50;--deep:#0b1930;--line:#ffffff26;--ink:#f2f6fc}
+:root{color-scheme:light;--navy:#122b50;--deep:#0b1930;--line:#dce5ef;--ink:#122b50}
 *{box-sizing:border-box}
-html,body{margin:0;min-height:100%;background:#101e33;color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+html,body{margin:0;min-height:100%;background:#fff;color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 button,a{-webkit-tap-highlight-color:transparent}
 button:focus-visible,a:focus-visible,canvas:focus-visible{outline:3px solid #73bdff;outline-offset:3px}
 [hidden]{display:none!important}
@@ -9,21 +9,21 @@ button:focus-visible,a:focus-visible,canvas:focus-visible{outline:3px solid #73b
 .tour-brand img{object-fit:contain;flex:none}
 .tour-brand strong{display:block;font-size:17px;line-height:1.3;font-weight:750}
 .tour-brand small{display:block;font-size:12px;color:#c3d6eb;margin-top:2px}
-.back-link,.tour-button,.model-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:11px 16px;background:#1e416a;color:white;border:1px solid #49739e;border-radius:8px;font:inherit;font-size:13px;font-weight:700;text-decoration:none;cursor:pointer}
+.back-link,.tour-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:11px 16px;background:#1e416a;color:white;border:1px solid #49739e;border-radius:8px;font:inherit;font-size:13px;font-weight:700;text-decoration:none;cursor:pointer}
 .back-link{white-space:nowrap;background:#ffffff12;border-color:#ffffff3a}
-.tour-button:hover,.back-link:hover,.model-link:hover{background:#2a5888}
+.tour-button:hover,.back-link:hover{background:#2a5888}
 .tour-main{width:min(100% - 40px,1450px);margin:24px auto 36px}
 .tour-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}
 h1{font-size:clamp(24px,3vw,36px);line-height:1.15;margin:0 0 7px;letter-spacing:-.025em}
-.tour-heading p{margin:0;color:#c1d1e3;line-height:1.5;font-size:14px}
-.tour-stage{position:relative;min-height:400px;height:min(70vh,760px);overflow:hidden;isolation:isolate;border:1px solid #41638a;border-radius:14px;background:#14293e url('city-hall-tour-preview.jpg') center/cover}
+.tour-heading p{margin:0;color:#52657d;line-height:1.5;font-size:14px}
+.tour-stage{position:relative;min-height:400px;height:min(70vh,760px);overflow:hidden;isolation:isolate;border:1px solid #d3dfed;border-radius:14px;background:#14293e url('city-hall-tour-preview.jpg') center/cover}
 #tourCanvas{display:block;width:100%;height:100%;outline-offset:-3px;touch-action:none;cursor:grab}
 #tourCanvas:active{cursor:grabbing}
 .tour-stage>#fullscreen{position:absolute;right:16px;top:16px;z-index:2;background:#102b4bdf}
 .tour-location{position:absolute;top:16px;left:16px;display:flex;align-items:center;gap:9px;max-width:calc(100% - 32px);padding:10px 14px;border-radius:9px;background:#0d2346dd;border:1px solid #769bc150;color:#fff;font-weight:650;font-size:13px;pointer-events:none}
 .location-dot{width:9px;height:9px;border-radius:50%;background:#84db9a;box-shadow:0 0 8px #77ffb150}
 .tour-reticle{position:absolute;width:6px;height:6px;border:1px solid #ffffffc5;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none}
-.tour-overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:25px;background:#0b1930b8;text-align:center}
+.tour-overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:25px;background:#0b1930b8;color:#fff;text-align:center}
 .tour-overlay>div{max-width:440px;padding:24px;border-radius:14px;background:#102440e8;border:1px solid #ffffff2b}
 .tour-overlay h2{margin:0 0 8px;font-size:22px}.tour-overlay p{color:#d9e7f6;line-height:1.5;margin:0 0 12px}.tour-overlay a{color:#a9daff}
 .tour-hud{position:absolute;left:18px;right:18px;bottom:18px;display:flex;align-items:flex-end;justify-content:space-between;gap:14px;pointer-events:none}
@@ -32,9 +32,8 @@ h1{font-size:clamp(24px,3vw,36px);line-height:1.15;margin:0 0 7px;letter-spacing
 .move-pad button:active,.move-pad button.pressed,.look-pad button:active,.look-pad button.pressed{background:#3676b6;border-color:#aad8ff}
 .move-up{grid-column:2;grid-row:1}.move-left{grid-column:1;grid-row:2}.move-down{grid-column:2;grid-row:2}.move-right{grid-column:3;grid-row:2}
 .tour-tools{display:grid;gap:7px;justify-items:end;pointer-events:auto}.look-pad{display:flex;gap:7px}.look-pad button{width:49px;height:49px}.tour-tools .tour-button{background:#112b50dc}
-.tour-instructions{display:flex;flex-wrap:wrap;gap:8px 24px;color:#c7d6e5;margin:15px 0 18px;font-size:13px;line-height:1.6}.tour-instructions p{margin:0}
+.tour-instructions{display:flex;flex-wrap:wrap;gap:8px 24px;color:#52657d;margin:15px 0 18px;font-size:13px;line-height:1.6}.tour-instructions p{margin:0}
 .tour-stage:fullscreen{width:100%;height:100%;min-height:0;border:0;border-radius:0}
-.model-link{background:#102440;font-size:13px}
 @media(max-width:640px){
  .tour-header{padding:10px 12px;gap:9px}.tour-brand strong{font-size:14px}.tour-brand small{font-size:11px}.tour-brand img{width:36px;height:36px}.back-link{font-size:11px;padding:9px 10px}
  .tour-main{width:calc(100% - 24px);margin:16px auto calc(24px + env(safe-area-inset-bottom,0px))}
@@ -52,9 +51,16 @@ h1{font-size:clamp(24px,3vw,36px);line-height:1.15;margin:0 0 7px;letter-spacing
 @media(max-width:640px){.tour-exit-link{top:60px;font-size:12px;padding:9px 13px}}
 
 /* Floor navigation and the player camera switch. */
-.tour-floor-label{display:grid;gap:5px;flex:0 0 auto;font-size:12px;color:#c1d1e3;font-weight:650}
-#floorSelect{max-width:100%;min-height:44px;font:inherit;font-size:14px;color:#fff;background:#1e416a;border:1px solid #49739e;border-radius:8px;padding:10px 12px}
+.tour-floor-label{display:grid;gap:5px;flex:0 0 auto;font-size:12px;color:#173b68;font-weight:650}
+#floorSelect{max-width:100%;min-height:44px;font:inherit;font-size:14px;color:#173b68;background:#fff;border:1px solid #c0d2e7;border-radius:8px;padding:10px 12px}
 .tour-floor-notice{z-index:5}
 .tour-future-tag{display:inline-block;margin-bottom:12px;padding:5px 10px;border-radius:6px;background:#214b70;color:#c9e7ff;font-size:12px;font-weight:700}
 .tour-floor-notice button{margin-top:8px}
 @media(max-width:640px){.tour-heading{flex-wrap:wrap}.tour-floor-label{width:100%}#floorSelect{width:100%}.tour-tools{gap:5px}.tour-tools .tour-button{min-height:40px}}
+
+/* Light portal page; retain contrast inside the interactive 3D scene. */
+html body.kd-tour-page{background:#fff!important;color:#122b50!important;color-scheme:light}
+html body.kd-tour-page .tour-footer{background:#fff!important;color:#52657d!important;border-top:1px solid #dce5ef!important}
+html body.kd-tour-page .tour-stage{box-shadow:0 8px 24px #122b5014}
+html body.kd-tour-page .tour-overlay{color:#fff}
+html body.kd-tour-page .tour-overlay h2{color:#fff}
