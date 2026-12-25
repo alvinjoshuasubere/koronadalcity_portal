@@ -56,7 +56,7 @@ if (is_array($officialsData)) {
 <link rel="stylesheet" href="city-portal.css?v=20261226-3" />
   <link rel="stylesheet" href="civic-redesign.css?v=20261226-3" />
   <link rel="stylesheet" href="portal-theme.css?v=20261226-3">
-  <link rel="stylesheet" href="gateway-layout.css?v=20261226-4">
+  <link rel="stylesheet" href="gateway-layout.css?v=20261226-5">
 </head>
 
 <body class="portal-home-page civic-v2">
