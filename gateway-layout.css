@@ -62,7 +62,7 @@ html body.portal-home-page.civic-v2 .portal-shell>.civic-hero::before{
 }
 html body.portal-home-page.civic-v2 .civic-hero-inner{
   position:relative!important;display:flex!important;align-items:stretch!important;isolation:auto!important;
-  width:min(calc(100% - 8.5vw),1680px)!important;min-height:clamp(340px,27.4vw,500px)!important;margin-inline:auto!important;
+  width:min(calc(100% - 8.5vw),1680px)!important;min-height:clamp(340px,30.8vw,560px)!important;margin-inline:auto!important;
 }
 html body.portal-home-page.civic-v2 .civic-hero-copy{
   width:49%;min-width:0;z-index:3;padding:clamp(42px,3.6vw,72px) 0 clamp(85px,7vw,132px)!important;
@@ -80,14 +80,14 @@ html body.portal-home-page.civic-v2 .civic-hero h1{
 .kd-title-first,.kd-title-second{display:block}
 .kd-title-city{color:var(--kd-gateway-gold)}
 html body.portal-home-page.civic-v2 .kd-hero-photo{
-  position:absolute;z-index:1;top:0;bottom:0;left:44%;right:calc((100% - 100vw)/2);
+  position:absolute;z-index:1;top:0;bottom:0;left:calc((100% - 100vw)/2);right:calc((100% - 100vw)/2);
   overflow:hidden;display:block;min-width:0;background:#126cc3;
 }
 .kd-hero-photo>img{
-  display:block;width:100%;height:100%;object-fit:cover;object-position: center 53%;
-  mask-image:linear-gradient(90deg,transparent 0%,#000 19%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 19%);
+  display:block;width:100%;height:100%;object-fit:cover;object-position:right 45%;
+  mask-image:none;-webkit-mask-image:none;
 }
-.kd-hero-photo::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#073a78 0%,transparent 23%), linear-gradient(0deg,#093a7960,transparent 33%)}
+.kd-hero-photo::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#06255222 0%,transparent 47%), linear-gradient(0deg,#093a7933,transparent 20%)}
 .kd-tour-link{
   position:absolute;right:clamp(14px,4.25vw,76px);bottom:clamp(64px,5.4vw,98px);z-index:2;
   display:inline-flex;align-items:center;gap:9px;padding:10px 15px;min-height:44px;
@@ -188,7 +188,7 @@ html body.portal-home-page.civic-v2 .civic-hero h1{font-size:clamp(28px,7.4vw,43
 html body.portal-home-page.civic-v2 .kd-title-first,html body.portal-home-page.civic-v2 .kd-title-second{display:inline}
 html body.portal-home-page.civic-v2 .civic-search{margin-top:20px!important}
 html body.portal-home-page.civic-v2 .kd-hero-photo{position:relative!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;width:100%!important;height:clamp(218px,53vw,340px)!important}
-html body.portal-home-page.civic-v2 .kd-hero-photo>img{mask-image:linear-gradient(180deg,transparent 0%,#000 15%)!important;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 15%)!important;object-position:center 56%}
+html body.portal-home-page.civic-v2 .kd-hero-photo>img{mask-image:linear-gradient(180deg,transparent 0%,#000 15%)!important;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 15%)!important;object-position:right 53%}
 html body.portal-home-page.civic-v2 .kd-hero-photo::after{background:linear-gradient(180deg,#073a78 0%,transparent 21%)!important}
 html body.portal-home-page.civic-v2 .kd-tour-link{bottom:43px!important;right:14px!important;font-size:11px!important;padding:8px 12px!important}
 html body.portal-home-page.civic-v2 .civic-hero-inner::after{left:0!important;right:0!important;height:49px!important}
@@ -237,7 +237,7 @@ html body.portal-home-page.civic-v2.force-mobile .civic-hero h1{font-size:clamp(
 html body.portal-home-page.civic-v2.force-mobile .kd-title-first,html body.portal-home-page.civic-v2.force-mobile .kd-title-second{display:inline}
 html body.portal-home-page.civic-v2.force-mobile .civic-search{margin-top:20px!important}
 html body.portal-home-page.civic-v2.force-mobile .kd-hero-photo{position:relative!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;width:100%!important;height:clamp(218px,53vw,340px)!important}
-html body.portal-home-page.civic-v2.force-mobile .kd-hero-photo>img{mask-image:linear-gradient(180deg,transparent 0%,#000 15%)!important;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 15%)!important;object-position:center 56%}
+html body.portal-home-page.civic-v2.force-mobile .kd-hero-photo>img{mask-image:linear-gradient(180deg,transparent 0%,#000 15%)!important;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 15%)!important;object-position:right 53%}
 html body.portal-home-page.civic-v2.force-mobile .kd-hero-photo::after{background:linear-gradient(180deg,#073a78 0%,transparent 21%)!important}
 html body.portal-home-page.civic-v2.force-mobile .kd-tour-link{bottom:43px!important;right:14px!important;font-size:11px!important;padding:8px 12px!important}
 html body.portal-home-page.civic-v2.force-mobile .civic-hero-inner::after{left:0!important;right:0!important;height:49px!important}

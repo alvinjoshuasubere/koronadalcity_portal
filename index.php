@@ -56,7 +56,7 @@ if (is_array($officialsData)) {
 <link rel="stylesheet" href="city-portal.css?v=20261119-17" />
   <link rel="stylesheet" href="civic-redesign.css?v=20261223-15" />
   <link rel="stylesheet" href="portal-theme.css?v=20261223-9">
-  <link rel="stylesheet" href="gateway-layout.css?v=20261225-1">
+  <link rel="stylesheet" href="gateway-layout.css?v=20261226-1">
 </head>
 
 <body class="portal-home-page civic-v2">
@@ -101,7 +101,7 @@ if (is_array($officialsData)) {
           </div>
         </div>
         <div class="kd-hero-photo">
-          <img src="city-hall-sky.png" alt="Exterior of Koronadal City Hall" fetchpriority="high" decoding="async">
+          <img src="city-hall-hero.png" alt="Exterior of Koronadal City Hall" fetchpriority="high" decoding="async">
           <a class="kd-tour-link" href="city-hall-tour">Explore 3D City Hall <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
         </div>
       </div>
