@@ -56,7 +56,7 @@ if (is_array($officialsData)) {
 <link rel="stylesheet" href="city-portal.css?v=20261226-3" />
   <link rel="stylesheet" href="civic-redesign.css?v=20261226-3" />
   <link rel="stylesheet" href="portal-theme.css?v=20261226-3">
-  <link rel="stylesheet" href="gateway-layout.css?v=20261226-5">
+  <link rel="stylesheet" href="gateway-layout.css?v=20261226-6">
 </head>
 
 <body class="portal-home-page civic-v2">
@@ -139,6 +139,21 @@ if (is_array($officialsData)) {
             <span class="civic-shortcut-icon"><i class="fas fa-motorcycle"
                 aria-hidden="true"></i></span>
             <span class="civic-shortcut-label">Transport</span><span class="civic-shortcut-description">Verify MTOP and transport permits</span><?php if (cityServiceUnavailable('mtop-verification', $serviceStatus)): ?><small>Unavailable</small><?php endif; ?>
+          </a>
+          <a class="civic-shortcut<?= cityServiceUnavailable('permit-verification', $serviceStatus) ? ' civic-shortcut-unavailable' : '' ?>"
+            <?= cityServiceUnavailable('permit-verification', $serviceStatus) ? 'aria-disabled="true" tabindex="-1"' : 'href="https://bplo.koronadalcityonlineservices.com/" target="_blank" rel="noopener noreferrer"' ?>>
+            <span class="civic-shortcut-icon"><i class="fas fa-file-circle-check" aria-hidden="true"></i></span>
+            <span class="civic-shortcut-label">Verify Permits</span><span class="civic-shortcut-description">Verify business permit information</span><?php if (cityServiceUnavailable('permit-verification', $serviceStatus)): ?><small>Unavailable</small><?php endif; ?>
+          </a>
+          <a class="civic-shortcut<?= cityServiceUnavailable('lgu-recruitment', $serviceStatus) ? ' civic-shortcut-unavailable' : '' ?>"
+            <?= cityServiceUnavailable('lgu-recruitment', $serviceStatus) ? 'aria-disabled="true" tabindex="-1"' : 'href="https://careers.koronadalcityonlineservices.com/" target="_blank" rel="noopener noreferrer"' ?>>
+            <span class="civic-shortcut-icon"><i class="fas fa-user-tie" aria-hidden="true"></i></span>
+            <span class="civic-shortcut-label">LGU Recruitment</span><span class="civic-shortcut-description">Apply for city government jobs</span><?php if (cityServiceUnavailable('lgu-recruitment', $serviceStatus)): ?><small>Unavailable</small><?php endif; ?>
+          </a>
+          <a class="civic-shortcut<?= cityServiceUnavailable('online-assistance', $serviceStatus) ? ' civic-shortcut-unavailable' : '' ?>"
+            <?= cityServiceUnavailable('online-assistance', $serviceStatus) ? 'aria-disabled="true" tabindex="-1"' : 'href="https://assistance.koronadalcityonlineservices.com/" target="_blank" rel="noopener noreferrer"' ?>>
+            <span class="civic-shortcut-icon"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i></span>
+            <span class="civic-shortcut-label">Online Assistance</span><span class="civic-shortcut-description">Access social assistance services</span><?php if (cityServiceUnavailable('online-assistance', $serviceStatus)): ?><small>Unavailable</small><?php endif; ?>
           </a>
           <a class="civic-shortcut" href="emergency-contacts">
             <span class="civic-shortcut-icon"><i class="fas fa-phone-volume" aria-hidden="true"></i></span>
