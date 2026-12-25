@@ -43,14 +43,18 @@ $typeConfig = [
   <link rel="stylesheet" href="city-portal.css?v=20261226-3" />
   <link rel="stylesheet" href="portal-theme.css?v=20261226-3">
   <link rel="stylesheet" href="gateway-layout.css?v=20261226-3">
-  <link rel="stylesheet" href="portal-intro.css?v=1">
+  <link rel="stylesheet" href="portal-intro.css?v=2">
   <script src="portal-intro.js?v=1"></script>
 </head>
 
 <body class="emergency-page">
 <div class="kd-portal-intro" id="kdPortalIntro" role="status" aria-label="Welcome to Koronadal App">
-  <img src="./Logo.png" alt="" width="108" height="108" fetchpriority="high">
-  <span class="kd-intro-title">Welcome to Koronadal App</span>
+  <div class="kd-intro-emblem" aria-hidden="true">
+    <span class="kd-intro-orbit"></span>
+    <span class="kd-intro-orbit kd-intro-orbit-secondary"></span>
+    <div class="kd-intro-seal"><img src="./Logo.png" alt="" width="108" height="108" fetchpriority="high"></div>
+  </div>
+  <div class="kd-intro-title"><span>Welcome to</span><strong>Koronadal App</strong></div>
   <span class="kd-intro-progress" aria-hidden="true"></span>
 </div>
 

@@ -326,7 +326,7 @@ html body.portal-home-page.civic-v2 #emergency :is(.kd-direct-call,.kd-emergency
   color:inherit!important;
 }
 
-/* Featured services: solid app-style tiles, with three columns on every screen. */
+/* Featured services: simple white app tiles with colored icons. */
 html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcuts{
   display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
   gap:clamp(10px,1.25vw,22px)!important;align-items:stretch!important;
@@ -336,7 +336,7 @@ html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut{
   position:relative!important;display:flex!important;flex-direction:column!important;
   align-items:center!important;justify-content:center!important;gap:clamp(10px,1vw,16px)!important;
   min-height:clamp(128px,10.8vw,190px)!important;min-width:0!important;padding:clamp(12px,1.4vw,24px)!important;
-  background:var(--app-color)!important;color:#fff!important;border:1px solid transparent!important;
+  background:#fff!important;color:#172f50!important;border:1px solid #e2e7ef!important;
   border-radius:clamp(17px,1.5vw,25px)!important;box-shadow:0 5px 15px #102f541c!important;
   text-align:center!important;text-decoration:none!important;
   transition:transform .16s ease,box-shadow .16s ease,background .16s ease!important;
@@ -349,35 +349,35 @@ html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut:nth-child
 html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut:nth-child(7){--app-color:#6a419b;--app-hover:#523178}
 html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut:nth-child(8){--app-color:#087c83;--app-hover:#06636a}
 html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut[href="emergency-contacts"]{
-  --app-color:#c31032;--app-hover:#a10b27;background:var(--app-color)!important;
+  --app-color:#c31032;--app-hover:#a10b27;background:#fff!important;border-color:#e2e7ef!important;
 }
 html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut-icon{
   display:grid!important;place-items:center!important;
   width:clamp(52px,5vw,80px)!important;height:clamp(52px,5vw,80px)!important;flex:none!important;
   margin:0!important;border-radius:clamp(14px,1.25vw,20px)!important;
-  color:#fff!important;background:#ffffff20!important;font-size:clamp(26px,2.85vw,47px)!important;
+  color:var(--app-color)!important;background:#f3f5f8!important;font-size:clamp(26px,2.85vw,47px)!important;
 }
 html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut-icon>i{color:inherit!important}
 html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut-label{
-  color:#fff!important;font-size:clamp(15px,1.4vw,23px)!important;font-weight:800!important;
+  color:#172f50!important;font-size:clamp(15px,1.4vw,23px)!important;font-weight:800!important;
   line-height:1.25!important;letter-spacing:-.02em!important;white-space:normal!important;overflow-wrap:anywhere!important;
 }
 html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut-description{display:none!important}
 html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut:not([aria-disabled="true"]):is(:hover,:focus-visible){
-  background:var(--app-hover)!important;border-color:transparent!important;
+  background:#f8fafc!important;border-color:#ccd6e3!important;
   transform:translateY(-3px)!important;box-shadow:0 9px 20px #102f5433!important;
 }
 html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut:not([aria-disabled="true"]):active{
   transform:scale(.97)!important;box-shadow:0 2px 6px #102f5422!important;
 }
 html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut[aria-disabled="true"]{
-  background:#65768a!important;color:#fff!important;opacity:.85!important;
+  background:#f7f8fa!important;color:#586879!important;border-color:#e2e7ef!important;opacity:.85!important;
 }
 html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut[aria-disabled="true"] .civic-shortcut-icon{
-  background:#ffffff20!important;color:#fff!important;
+  background:#eceff3!important;color:#8492a2!important;
 }
 html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut small{
-  color:#fff!important;font-size:11px!important;line-height:1.2!important;margin:0!important;
+  color:#52647a!important;font-size:11px!important;line-height:1.2!important;margin:0!important;
 }
 html body.portal-home-page.civic-v2 .civic-quick-panel .civic-all-link{
   background:#e7f1ff!important;border:1px solid #c4d9f5!important;border-radius:999px!important;
@@ -406,3 +406,8 @@ html body.portal-home-page.civic-v2.force-mobile .civic-quick-panel .civic-short
 @media(prefers-reduced-motion:reduce){
   html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut{transition:none!important;transform:none!important}
 }
+
+/* Emergency retains its red icon only; the surface and label match the other apps. */
+html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut[href="emergency-contacts"] .civic-shortcut-icon{color:var(--app-color)!important;background:#f3f5f8!important}
+html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut[href="emergency-contacts"] .civic-shortcut-label{color:#172f50!important}
+html body.portal-home-page.civic-v2 .civic-quick-panel .civic-shortcut[href="emergency-contacts"]:is(:hover,:focus-visible){background:#f8fafc!important;border-color:#ccd6e3!important}
