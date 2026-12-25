@@ -257,3 +257,14 @@ html body.portal-home-page.civic-v2.force-mobile .civic-shortcuts{max-width:600p
 html body.portal-home-page.civic-v2 #home{scroll-margin-top:var(--kd-home-nav-offset,105px)!important}
 @media(max-width:1100px){html body.portal-home-page.civic-v2 .kd-shared-footer{padding-bottom:24px!important}}
 html body.portal-home-page.civic-v2.force-mobile .kd-shared-footer{padding-bottom:24px!important}
+
+/* The older portal stylesheet hides all IMG elements with !important.
+   Explicitly restore the shared brand seal and the homepage photo only. */
+html body .kd-site-header .kd-site-brand>img{
+  display:block!important;visibility:visible!important;opacity:1!important;
+  flex-shrink:0!important;object-fit:contain!important;
+}
+html body.portal-home-page.civic-v2 .kd-hero-photo>img{
+  display:block!important;visibility:visible!important;opacity:1!important;
+  width:100%!important;height:100%!important;object-fit:cover!important;
+}

@@ -42,7 +42,7 @@ $typeConfig = [
 
   <link rel="stylesheet" href="city-portal.css?v=20261120-9" />
   <link rel="stylesheet" href="portal-theme.css?v=20261223-8">
-  <link rel="stylesheet" href="gateway-layout.css?v=20261225-1">
+  <link rel="stylesheet" href="gateway-layout.css?v=20261226-2">
 </head>
 
 <body class="emergency-page">
@@ -50,7 +50,7 @@ $typeConfig = [
     <!-- Portal navigation -->
     <header class="kd-site-header">
   <div class="kd-site-header-inner">
-    <a class="kd-site-brand" href="./"><img src="Logo.png" alt="City of Koronadal seal" width="64" height="64"><span><strong>Koronadal Digital Gateway</strong><small>City of Koronadal Online Services</small></span></a>
+    <a class="kd-site-brand" href="./"><img src="./Logo.png" alt="City of Koronadal seal" width="64" height="64"><span><strong>Koronadal Digital Gateway</strong><small>City of Koronadal Online Services</small></span></a>
     <nav class="kd-site-nav" aria-label="Main navigation">
       <a href="./"><i class="fas fa-house" aria-hidden="true"></i><span>Home</span></a>
       <a href="./#services"><i class="fas fa-grip" aria-hidden="true"></i><span>Services</span></a>

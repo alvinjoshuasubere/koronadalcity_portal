@@ -56,7 +56,7 @@ if (is_array($officialsData)) {
 <link rel="stylesheet" href="city-portal.css?v=20261119-17" />
   <link rel="stylesheet" href="civic-redesign.css?v=20261223-15" />
   <link rel="stylesheet" href="portal-theme.css?v=20261223-9">
-  <link rel="stylesheet" href="gateway-layout.css?v=20261226-1">
+  <link rel="stylesheet" href="gateway-layout.css?v=20261226-2">
 </head>
 
 <body class="portal-home-page civic-v2">
@@ -70,7 +70,7 @@ if (is_array($officialsData)) {
   </div>
   <header class="kd-site-header" id="portalHeader">
   <div class="kd-site-header-inner">
-    <a class="kd-site-brand" href="#home"><img src="Logo.png" alt="City of Koronadal seal" width="64" height="64"><span><strong>Koronadal Digital Gateway</strong><small>City of Koronadal Online Services</small></span></a>
+    <a class="kd-site-brand" href="#home"><img src="./Logo.png" alt="City of Koronadal seal" width="64" height="64"><span><strong>Koronadal Digital Gateway</strong><small>City of Koronadal Online Services</small></span></a>
     <nav class="kd-site-nav" id="desktopNav" aria-label="Main navigation">
       <a href="#home" class="active" aria-current="location"><i class="fas fa-house" aria-hidden="true"></i><span>Home</span></a>
       <a href="#services"><i class="fas fa-grip" aria-hidden="true"></i><span>Services</span></a>
